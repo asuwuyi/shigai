@@ -823,6 +823,7 @@ function renderWelcomeLogo(value) {
     window.clearTimeout(fadeTimer);
     if (video) media.pause();
     overlay.remove();
+    window.dispatchEvent(new CustomEvent("shi-gai:welcome-finished"));
     window.ShiGaiSceneRenderer?.refreshLivingEvents?.(homeElements.worldSceneRender);
     if (removeWelcomeOverlay === remove) removeWelcomeOverlay = null;
   };
@@ -841,7 +842,10 @@ function renderWelcomeLogo(value) {
     if (!route) return;
     if (interaction.openMode === "new-tab") window.open(route, "_blank", "noopener"); else window.location.assign(route);
   }, { once: true });
-  control.append(media); overlay.append(control); document.body.append(overlay);
+  control.append(media); overlay.append(control);
+  const discovery=window.ShiGaiDiscoveryConfig||window.ShiGaiDiscovery.normalize();
+  if(discovery.skipWelcome){const skip=document.createElement('button');skip.type='button';skip.className='home-welcome-skip';skip.textContent=discovery.skipLabel;skip.addEventListener('click',event=>{event.stopPropagation();dismiss();},{once:true});overlay.append(skip);}
+  document.body.append(overlay);
   if (video) { media.addEventListener("error", dismiss, { once: true }); media.play().catch(dismiss); }
   durationTimer = window.setTimeout(dismiss, Math.max(.5, Math.min(30, Number(welcome.duration) || 3)) * 1000);
 }

@@ -5,6 +5,7 @@ const mobileWorksQuery = matchMedia("(max-width: 767px)");
 const state = { works: [], characters: [], categories: [], frames: [], filteredWorks: [], page: 1, pageSize: mobileWorksQuery.matches ? mobileWorksPerPage : desktopWorksPerPage, showFirstPage: true, showPreviousPage: true, showPagePicker: true, showNextPage: true, showLastPage: true, copy: { archiveLabel: "SHI-GAI ARCHIVE", menuTitle: "作品瀏覽", navigationLabel: "前往", searchLabel: "尋找作品", searchPlaceholder: "搜尋作品、角色或標籤", allCharacters: "全部角色", allCategories: "全部分類", allYears: "全部年份", clearFilters: "清除篩選", quickPageLabel: "快速換頁", firstPage: "第一頁", previousPage: "← 上一頁", nextPage: "下一頁 →", lastPage: "最後一頁", emptyTitle: "作品正在創作中。", emptyBody: "很快就會有新的故事來這裡報到。", noResultsTitle: "沒有符合條件的作品。", noResultsBody: "試試看不同的搜尋或篩選條件。", errorTitle: "作品資料暫時無法載入。", errorBody: "請確認網站是透過本機或網站伺服器開啟。" } };
 const exhibitionWallpapers = ["burgundy-01", "sage-02", "navy-03", "ochre-04"];
 let publishedCorridorScenes = [];
+let discoveryConfig = window.ShiGaiDiscovery.normalize(),activeExhibitId='';
 
 const elements = {
   grid: document.getElementById("worksGrid"), template: document.getElementById("workCardTemplate"),
@@ -182,6 +183,7 @@ function applyWorksCopy() {
 
 function restoreFilters() {
   const query = new URLSearchParams(window.location.search);
+  activeExhibitId = discoveryConfig.collections.some(c=>c.enabled&&c.id===query.get("exhibit"))?query.get("exhibit"):"";
   elements.search.value = query.get("q") || "";
   elements.characterFilter.value = query.get("character") || "";
   elements.categoryFilter.value = query.get("category") || "";
@@ -191,6 +193,7 @@ function restoreFilters() {
 
 function galleryQuery() {
   const query = new URLSearchParams();
+  if(activeExhibitId)query.set("exhibit",activeExhibitId);
   if (elements.search.value.trim()) query.set("q", elements.search.value.trim());
   if (elements.characterFilter.value) query.set("character", elements.characterFilter.value);
   if (elements.categoryFilter.value) query.set("category", elements.categoryFilter.value);
@@ -265,31 +268,19 @@ function layoutWorkGallery() {
 
 function getFilteredWorks() {
   const keyword = elements.search.value.trim().toLocaleLowerCase();
-  return window.ShiGaiWorkOrder.newestFirst(state.works.filter((work) => {
+  const collection=discoveryConfig.collections.find(c=>c.id===activeExhibitId&&c.enabled);
+  const pool=collection?window.ShiGaiDiscovery.select(collection,state.works):state.works;
+  const filtered=pool.filter((work) => {
     const searchable = [work.id, work.title, work.description, work.category, ...(work.characters || []), ...splitTags(work.tags), work.series].filter(Boolean).join(" ").toLocaleLowerCase();
     const date = work.publishDate || work.createDate || "";
     return (!keyword || searchable.includes(keyword))
       && (!elements.characterFilter.value || (work.characters || []).includes(elements.characterFilter.value))
       && (!elements.categoryFilter.value || work.category === elements.categoryFilter.value)
       && (!elements.yearFilter.value || date.startsWith(elements.yearFilter.value));
-  }));
+  });return collection?.mode==="manual"?filtered:window.ShiGaiWorkOrder.newestFirst(filtered);
 }
 
-function renderWorks() {
-  state.filteredWorks = getFilteredWorks();
-  const pageSize = currentWorksPerPage();
-  if (pageSize !== state.pageSize) {
-    const previousStart = (state.page - 1) * state.pageSize;
-    state.page = Math.floor(previousStart / pageSize) + 1;
-    state.pageSize = pageSize;
-  }
-  const pageCount = Math.max(1, Math.ceil(state.filteredWorks.length / pageSize));
-  state.page = Math.min(Math.max(1, state.page), pageCount);
-  const pageStart = (state.page - 1) * pageSize;
-  const visibleWorks = state.filteredWorks.slice(pageStart, pageStart + pageSize);
-  elements.grid.replaceChildren();
-  elements.empty.hidden = Boolean(state.works.length) && Boolean(state.filteredWorks.length);
-  elements.summary.textContent = state.works.length && state.filteredWorks.length ? `顯示 ${pageStart + 1}–${pageStart + visibleWorks.length}／${state.filteredWorks.length} 件作品` : "";
+function syncPagination(pageCount) {
   elements.pagination.hidden = pageCount <= 1 || ![state.showFirstPage, state.showPreviousPage, state.showPagePicker, state.showNextPage, state.showLastPage].some(Boolean);
   elements.menuPagination.hidden = pageCount <= 1 || ![state.showPreviousPage, state.showPagePicker, state.showNextPage].some(Boolean);
   elements.previousPage.hidden = !state.showPreviousPage;
@@ -318,6 +309,25 @@ function renderWorks() {
   elements.pageSelect.setAttribute("aria-label", `選擇作品頁碼，目前第 ${state.page} 頁，共 ${pageCount} 頁`);
   elements.menuPageSelect.setAttribute("aria-label", `快速選擇作品頁碼，目前第 ${state.page} 頁，共 ${pageCount} 頁`);
   elements.pageStatus.textContent = `${state.page}／${pageCount}`;
+}
+
+function renderWorks() {
+  const query=galleryQuery();history.replaceState(null,"",`works.html${query.toString()?"?"+query:""}`);
+  state.filteredWorks = getFilteredWorks();
+  const pageSize = currentWorksPerPage();
+  if (pageSize !== state.pageSize) {
+    const previousStart = (state.page - 1) * state.pageSize;
+    state.page = Math.floor(previousStart / pageSize) + 1;
+    state.pageSize = pageSize;
+  }
+  const pageCount = Math.max(1, Math.ceil(state.filteredWorks.length / pageSize));
+  state.page = Math.min(Math.max(1, state.page), pageCount);
+  const pageStart = (state.page - 1) * pageSize;
+  const visibleWorks = state.filteredWorks.slice(pageStart, pageStart + pageSize);
+  elements.grid.replaceChildren();
+  elements.empty.hidden = Boolean(state.works.length) && Boolean(state.filteredWorks.length);
+  elements.summary.textContent = state.works.length && state.filteredWorks.length ? `顯示 ${pageStart + 1}–${pageStart + visibleWorks.length}／${state.filteredWorks.length} 件作品` : "";
+  syncPagination(pageCount);
   if (state.works.length && !state.filteredWorks.length) {
     elements.empty.hidden = false;
     elements.empty.querySelector("h2").textContent = state.copy.noResultsTitle;
@@ -370,21 +380,20 @@ function renderSkeletons() {
 
 async function loadWebsiteData() {
   try {
-    const [worksResponse, charactersResponse, categoriesResponse, tagsResponse, scenesResponse, framesResponse, settings] = await Promise.all([
-      fetch("../database/website/works.json"), fetch("../database/website/characters.json"),
-      fetch("../database/website/categories.json"), fetch("../database/website/tags.json"), fetch("../database/website/scenes.json"), fetch("../database/website/frames.json"), window.ShiGaiWebsiteSettings
-    ]);
-    if (![worksResponse, charactersResponse, categoriesResponse, tagsResponse].every((response) => response.ok)) throw new Error("Website export data could not be loaded.");
-    const [works, characters, categories, tags, scenes, frames] = await Promise.all([worksResponse.json(), charactersResponse.json(), categoriesResponse.json(), tagsResponse.json(), scenesResponse.ok ? scenesResponse.json() : [], framesResponse.ok ? framesResponse.json() : []]);
-    state.works = Array.isArray(works) ? works : [];
-    state.characters = Array.isArray(characters) ? characters : [];
-    state.categories = Array.isArray(categories) ? categories : [];
-    state.frames = Array.isArray(frames) ? frames : [];
+    const optional=async name=>{try{const r=await fetch('../database/website/'+name+'.json',{priority:'low'});return r.ok?await r.json():[];}catch{return [];}};
+    const optionalScenes=optional('scenes');
+    const [worksResponse,framesResponse,settings]=await Promise.all([fetch('../database/website/works.json'),fetch('../database/website/frames.json'),window.ShiGaiWebsiteSettings]);
+    if(!worksResponse.ok)throw Error('Website export data could not be loaded.');
+    const [works,frames]=await Promise.all([worksResponse.json(),framesResponse.ok?framesResponse.json():[]]);
+    state.works=Array.isArray(works)?works:[];state.frames=Array.isArray(frames)?frames:[];
+    state.characters=[...new Set(state.works.flatMap(w=>w.characters||[]))].map(name=>({name}));state.categories=[...new Set(state.works.map(w=>w.category).filter(Boolean))];
+    let scenes=[];discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
     const controls = settings?.websiteBrand?.controls || {};
     state.copy = { ...state.copy, ...(settings?.websiteBrand?.works || {}) };
     applyWorksCopy();
     window.ShiGaiVisualText?.apply(document.querySelector(".works-menu-header strong"), state.copy.menuTitle, settings?.websiteBrand?.visualTitles?.works);
     const legacyPagination = settings?.websiteBrand?.works?.showSystemPagination !== false;
+    function applyCorridorControls(scenes) {
     const publishedWorkActions = new Set((Array.isArray(scenes) ? scenes : []).filter((scene) => scene?.status === "published" && scene?.type === "work").flatMap((scene) => (scene.objects || []).filter((object) => object.visible !== false && window.ShiGaiSceneInteraction?.isActionable(object.interaction)).map((object) => object.interaction.action)));
     const previousRequested = controls.worksPreviousPage !== false && controls.worksPagination !== false && legacyPagination;
     const nextRequested = controls.worksNextPage !== false && controls.worksPagination !== false && legacyPagination;
@@ -393,10 +402,13 @@ async function loadWebsiteData() {
     state.showPagePicker = controls.worksPagePicker !== false;
     state.showNextPage = nextRequested || !publishedWorkActions.has("next-page");
     state.showLastPage = controls.worksLastPage !== false;
+    }
+    applyCorridorControls(scenes);
     renderFilters();
     restoreFilters();
     renderWorks();
-    renderWorksCorridor(scenes);
+    window.ShiGaiDiscoveryUI.mountCollections({settings:discoveryConfig,works:state.works,selected:activeExhibitId,onSelect:id=>{activeExhibitId=id;elements.search.value='';elements.characterFilter.value='';elements.categoryFilter.value='';elements.yearFilter.value='';state.page=1;renderWorks();}});
+    optionalScenes.then(value=>{scenes=Array.isArray(value)?value:[];renderWorksCorridor(scenes);applyCorridorControls(scenes);syncPagination(Math.max(1,Math.ceil(state.filteredWorks.length/state.pageSize)));}).catch(()=>{});
   } catch (error) {
     elements.grid.replaceChildren();
     elements.summary.textContent = "";

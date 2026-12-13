@@ -2,6 +2,7 @@
 const query = new URLSearchParams(window.location.search);
 let activeWorkId = query.get("id");
 let loadedWorks = [];
+let discoveryConfig = window.ShiGaiDiscovery.normalize();
 let loadedFrames = [];
 let activeVideo = null;
 let workDetailUiScene = null;
@@ -158,6 +159,7 @@ function createCorridorNeighbor(work) {
   }
   media.append(opening, createWorkFrameOverlay()); mediaWrap.append(media);
   const content = document.createElement("article"); content.className = "work-detail-content"; content.classList.toggle("is-long-description", hasLongWorkDescription(work.description));
+  const info=document.createElement("details");info.className="work-extra-info";const summary=document.createElement("summary");summary.textContent=discoveryConfig.detailsLabel;info.append(summary);
   const id = document.createElement("p"); id.className = "work-id"; id.textContent = work.id;
   const title = document.createElement("h1"); title.textContent = work.title || ""; title.hidden = !String(work.title || "").trim();
   const description = document.createElement("p"); description.className = "work-description"; description.textContent = work.description || ""; description.hidden = !work.description;
@@ -171,7 +173,7 @@ function createCorridorNeighbor(work) {
   addNeighborMeta("日期", formatDate(work.publishDate || work.createDate || work.createdAt || work.updatedAt || work.updatedDate));
   const stage = document.createElement("div"); stage.className = "work-detail-stage";
   const exhibit = document.createElement("div"); exhibit.className = "work-detail-exhibit";
-  content.append(id, title, description, meta); exhibit.append(mediaWrap, content); stage.append(exhibit); panel.append(stage);
+  info.append(id,meta);content.append(title,description,info); exhibit.append(mediaWrap, content); stage.append(exhibit); panel.append(stage);
   return panel;
 }
 function corridorIsVertical() { return matchMedia("(max-width: 767px)").matches; }
@@ -357,9 +359,10 @@ function showWorkWithoutReload(id, { push = true, reveal = false } = {}) {
 }
 function renderCharacters(characters) {
   elements.characters.replaceChildren();
-  if (!characters?.length) return elements.characters.append(emptyText("尚未標記角色。"));
+  elements.characters.closest(".detail-group").hidden=!characters?.length;
+  if (!characters?.length) return;
   characters.forEach((name) => {
-    const chip = document.createElement("span"); chip.className = "character-chip";
+    const chip = document.createElement("a"); chip.className = "character-chip";chip.href="works.html?character="+encodeURIComponent(name);chip.setAttribute("aria-label","查看「"+name+"」的其他作品");
     const symbol = document.createElement("span"); symbol.className = "character-symbol";
     symbol.style.background = characterColor(name); symbol.textContent = [...name][0] || "•";
     symbol.setAttribute("aria-hidden", "true"); chip.append(symbol, document.createTextNode(name)); elements.characters.append(chip);
@@ -381,12 +384,14 @@ function filteredWorks(works) {
   const character = query.get("character") || "";
   const category = query.get("category") || "";
   const year = query.get("year") || "";
-  return window.ShiGaiWorkOrder.newestFirst(works.filter((work) => {
+  const filtered=works.filter((work) => {
     const searchable = [work.id, work.title, work.description, work.category, ...(work.characters || []), ...splitTags(work.tags), work.series].filter(Boolean).join(" ").toLocaleLowerCase();
     const date = work.publishDate || work.createDate || "";
     return (!keyword || searchable.includes(keyword)) && (!character || work.characters?.includes(character))
       && (!category || work.category === category) && (!year || date.startsWith(year));
-  }));
+  });
+  const collection=discoveryConfig.collections.find(c=>c.enabled&&c.id===query.get("exhibit"));
+  return collection?.mode==="manual"?filtered:window.ShiGaiWorkOrder.newestFirst(filtered);
 }
 function createMedia(work) {
   activeVideo = null;
@@ -456,7 +461,7 @@ function renderWork(work, works, { preserveCorridor = false } = {}) {
   renderCharacters(work.characters);
   const tags = splitTags(work.tags); elements.tags.replaceChildren();
   elements.tagsGroup.hidden = tags.length === 0;
-  if (tags.length) tags.forEach((tag) => { const chip = document.createElement("span"); chip.className = "tag-chip"; chip.textContent = tag; elements.tags.append(chip); });
+  if (tags.length) tags.forEach((tag) => { const chip = document.createElement("a"); chip.className = "tag-chip";chip.href="works.html?q="+encodeURIComponent(tag); chip.textContent = tag; elements.tags.append(chip); });
   const index = works.findIndex((item) => item.id === work.id);
   const hasNavigation = works.length > 1;
   if (hasNavigation) {
@@ -480,13 +485,16 @@ async function loadWork() {
     const [worksResponse, scenesResponse, framesResponse, settings] = await Promise.all([fetch("../database/website/works.json"), fetch("../database/website/scenes.json"), fetch("../database/website/frames.json"), window.ShiGaiWebsiteSettings]);
     if (!worksResponse.ok) throw new Error("Website export data could not be loaded.");
     const [works, scenes, frames] = await Promise.all([worksResponse.json(), scenesResponse.ok ? scenesResponse.json() : [], framesResponse.ok ? framesResponse.json() : []]);
-    loadedWorks = works;
+    discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
+    elements.back.textContent="← "+discoveryConfig.backLabel;document.getElementById("workDetailsLabel").textContent=discoveryConfig.detailsLabel;
+    const collection=discoveryConfig.collections.find(c=>c.enabled&&c.id===query.get("exhibit"));
+    loadedWorks = collection?window.ShiGaiDiscovery.select(collection,works):works;
     loadedFrames = Array.isArray(frames) ? frames : [];
     workDetailControls = settings?.websiteBrand?.controls || {};
     renderWorkDetailUi(scenes);
     const currentWork = works.find((work) => work.id === activeWorkId);
     if (!currentWork) return showError();
-    renderWork(currentWork, filteredWorks(works));
+    renderWork(currentWork, filteredWorks(loadedWorks));
     elements.loading.hidden = true;
   } catch (error) { showError(); }
 }
