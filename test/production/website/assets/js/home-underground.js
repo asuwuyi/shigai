@@ -54,6 +54,8 @@
   function install() {
     const host = document.querySelector('[data-home-sections]');
     if (!host || host.querySelector('.home-underground-backdrop')) return;
+    const visibleDepths = Math.min(3, host.querySelectorAll('.home-living-section').length);
+    if (!visibleDepths) return;
     const svg = element('svg', { class: 'home-underground-backdrop', 'aria-hidden': 'true', focusable: 'false', preserveAspectRatio: 'none', fill: 'none' });
     host.prepend(svg);
     const stage = document.createElement('div');
@@ -91,7 +93,8 @@
     // Strong references keep these decoded resources reusable during scrolling.
     const files = [...specs.map(spec => spec[1]),'stage-front-roots-v1.webp'];
     const retainedImages = files.map(() => { const image = new Image(); image.decoding = 'async'; image.fetchPriority = 'low'; return image; });
-    const textureStates = files.map(() => 'pending');
+    // Closed content areas do not own a layer or a texture request.
+    const textureStates = files.map((file,index) => index < 3 && index >= visibleDepths ? 'unused' : 'pending');
     const textureQueue = [];
     let activeTexture = false;
     svg.dataset.textureState = 'loading';
@@ -115,7 +118,7 @@
         textureStates[index] = 'ready';
       },()=> { textureStates[index] = 'fallback'; }).then(()=> {
         activeTexture = false;
-        svg.dataset.textureState = textureStates.includes('fallback') ? 'fallback' : textureStates.every(value=>value==='ready') ? 'ready' : 'loading';
+        svg.dataset.textureState = textureStates.includes('fallback') ? 'fallback' : textureStates.every(value=>value==='ready'||value==='unused') ? 'ready' : 'loading';
         svg.dataset.decodedTextures = String(textureStates.filter(value=>value==='ready').length);
         schedule();
         drainTextures();
@@ -142,7 +145,7 @@
       pending = false;
       const bounds = host.getBoundingClientRect(), width = bounds.width, height = host.offsetHeight;
       const sections = [...host.querySelectorAll('.home-living-section')];
-      if (!width || !height || sections.length !== 3) return;
+      if (!width || !height || !sections.length) return;
       const stageHeight = stage.getBoundingClientRect().height;
       const entries = sections.map(section => section.querySelector('.home-journal-entry,.home-game-embed,.home-archive-entry')?.getBoundingClientRect());
       const boundaries = sections.slice(1).map(section => section.getBoundingClientRect().top - bounds.top + 8);
@@ -156,12 +159,15 @@
       patterns.forEach((pattern,index)=>set(pattern,{x:(width-specs[index][4])/2}));
       set(wood,{patternTransform:'scale('+(stageHeight/80)+')'});
       surfaces.forEach(({base,paint},index) => {
+        const absent = index > 0 && index < 3 && index >= sections.length;
+        base.style.display = paint.style.display = absent ? 'none' : '';
+        if (absent) return;
         const attrs = index ? {d:layerPath(index===3 ? height-74 : boundaries[index-1],width,height)} : {width,height};
         set(base,attrs); set(paint,attrs);
       });
       const palettes = [['#765033','#e0ae68'],['#6c4431','#c89265'],['#4b4841','#b9b1a0']];
-      entries.forEach((box,index) => {
-        const {tint,group}=cuts[index]; if(!box){group.replaceChildren();return;}
+      cuts.forEach(({tint,group},index) => {
+        const box=entries[index]; if(!box){group.replaceChildren();return;}
         const rim = width < 780 ? 13 : 24;
         const x = box.left-bounds.left-rim, y = box.top-bounds.top-rim;
         const w = box.width+rim*2, h = box.height+rim*2;

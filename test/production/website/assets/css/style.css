@@ -242,3 +242,8 @@ body[data-page="works"] .works-exhibition-wall .work-media { background: transpa
   .works-menu-pagination select { min-height: 40px; }
 }
 @media (max-width: 767px) { .works-exhibition-corridor { --works-corridor-overlap: clamp(148px, 42vw, 184px); aspect-ratio: 2 / 1; } }
+
+.works-exhibits-toggle{left:128px;}.works-exhibits-toggle[hidden],.active-exhibit[hidden]{display:none;}
+.active-exhibit{position:fixed;left:50%;top:12px;transform:translateX(-50%);z-index:22;margin:0;padding:6px 14px;max-width:55vw;border:1px solid #bdad8e;border-radius:999px;background:#fff8e8ed;color:#382b20;font-size:14px;pointer-events:none;}
+.works-exhibits-dialog{width:min(540px,calc(100vw - 24px));max-height:80dvh;overflow:auto;padding:18px;border:1px solid #b8a889;border-radius:14px;background:#fff9ed;color:#382b20;box-shadow:0 12px 40px #25190d55;}
+.works-exhibits-dialog::backdrop{background:#25190d88;}.works-exhibits-dialog header{display:flex;align-items:center;justify-content:space-between;gap:10px;}.works-exhibits-dialog h2{margin:0;font-size:22px;}.works-exhibits-dialog button{min-height:44px;padding:8px 14px;background:#fbf1dc;color:#382b20;border:1px solid #b8a889;border-radius:10px;font:inherit;cursor:pointer;}.works-exhibits-dialog section{margin-top:12px;padding:12px;border:1px solid #cbb997;border-radius:10px;}.works-exhibits-dialog section button{width:100%;font-weight:700;}.works-exhibits-dialog section p{margin:8px 0;font-size:16px;line-height:1.6;}.works-exhibits-dialog small{font-size:13px;}.works-exhibits-dialog .exhibit-all{margin-top:12px;}

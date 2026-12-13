@@ -11,15 +11,17 @@
   <link rel="icon" type="image/png" href="assets/images/brand-icon.png">
   <link rel="stylesheet" href="assets/css/style.css?v=frame-calibration-20261017">
   <link rel="stylesheet" href="assets/css/site.css?v=navigation-20261107">
-  <link rel="stylesheet" href="assets/css/work.css?v=frame-calibration-20261017">
+  <link rel="stylesheet" href="assets/css/work.css?v=discovery-20261120-frame-calibration-20261017">
   <link rel="stylesheet" href="../shared/scene-renderer.css?v=living-formal-20261102">
   <script defer src="assets/js/weather-attribution.js?v=footer-credit-20261026"></script>
   <script defer src="assets/js/settings.js?v=nested-settings-20261019"></script>
   <script defer src="../shared/analytics-consent-copy.js?v=basic-consent-20261017"></script>
   <script defer src="assets/js/analytics.js?v=studio-nine-20261101"></script>
-  <script src="assets/js/site.js?v=delivery-20261112" defer></script>
+  <script src="assets/js/site.js?v=menu-ready-20261114" defer></script>
   <link rel="preload" href="../database/website/settings.json" as="fetch" crossorigin="anonymous">
   <link rel="preload" href="../database/website/works.json" as="fetch" crossorigin="anonymous">
+  <script defer src="../shared/website-discovery.js?v=20261120"></script>
+  <script defer src="assets/js/discovery.js?v=20261120"></script>
   <meta name="robots" content="noindex,nofollow">
 </head>
 <body class="work-detail-page" data-page="works">
@@ -27,7 +29,7 @@
   <header class="site-header" data-site-header></header>
 
   <main class="site-main work-detail-main">
-    <a id="backToGallery" class="back-to-gallery" href="works.html">← 返回 Gallery</a>
+    <a id="backToGallery" class="back-to-gallery" href="works.html">← 返回作品區</a>
     <div id="detailLoading" class="detail-loading" aria-live="polite">正在載入作品…</div>
     <div id="workCorridorViewport" class="work-corridor-viewport" hidden aria-label="作品長廊">
       <div id="workCorridorTrack" class="work-corridor-track">
@@ -47,18 +49,18 @@
       <article class="work-detail-content">
         <h1 id="workTitle"></h1>
         <p id="workDescription" class="work-description"></p>
-        <div class="work-fine-print">
-          <p id="workId" class="work-id"></p>
-          <dl id="workMeta" class="work-meta"></dl>
           <section class="detail-group" aria-labelledby="charactersTitle">
             <h2 id="charactersTitle">角色</h2>
             <div id="workCharacters" class="character-list"></div>
           </section>
+        <details class="work-fine-print"><summary id="workDetailsLabel">作品資訊</summary>
+          <p id="workId" class="work-id"></p>
+          <dl id="workMeta" class="work-meta"></dl>
           <section class="detail-group" aria-labelledby="tagsTitle">
             <h2 id="tagsTitle">標籤</h2>
             <div id="workTags" class="tag-list"></div>
           </section>
-        </div>
+        </details>
       </article>
       </div>
       </div>
@@ -80,6 +82,6 @@
   <script defer src="../shared/scene-animation-rules.js?v=property-tracks-20261021"></script>
   <script defer src="../shared/scene-text.js?v=scene-fonts-20261028"></script><script defer src="../shared/scene-renderer.js?v=living-position-20261111"></script>
   <script defer src="../shared/scene-interaction.js"></script>
-  <script defer src="../shared/weather-effects.js?v=painted-clouds-20261109"></script><script defer src="../shared/scene-environment.js?v=scene-periods-20261102"></script><script defer src="assets/js/work.js?v=footer-credit-20261026"></script>
+  <script defer src="../shared/weather-effects.js?v=painted-clouds-20261109"></script><script defer src="../shared/scene-environment.js?v=scene-periods-20261102"></script><script defer src="assets/js/work.js?v=discovery-20261120"></script>
 </body>
 </html>

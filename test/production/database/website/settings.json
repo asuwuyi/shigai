@@ -1,5 +1,30 @@
 {
   "websiteBrand": {
+    "discovery": {
+      "guideEnabled": true,
+      "guideText": "點居民聊聊，也可以從右上角探索。",
+      "scrollLabel": "往下探索 ↓",
+      "dismissLabel": "知道了",
+      "skipWelcome": true,
+      "skipLabel": "略過開場",
+      "backLabel": "返回作品區",
+      "detailsLabel": "作品資訊",
+      "collectionsEnabled": true,
+      "collectionsLabel": "主題小展",
+      "allWorksLabel": "所有作品",
+      "collections": [
+        {
+          "id": "recent",
+          "enabled": true,
+          "title": "近期作品小展",
+          "intro": "先從最近的創作開始逛。",
+          "mode": "latest",
+          "value": "",
+          "limit": 6,
+          "workIds": []
+        }
+      ]
+    },
     "siteName": "Shi-Gai.Com",
     "visualTitles": {
       "journal": {
@@ -170,8 +195,8 @@
       "journal": true,
       "works": true,
       "characters": true,
-      "games": true,
-      "tools": true,
+      "games": false,
+      "tools": false,
       "about": true
     },
     "analytics": {
@@ -744,8 +769,8 @@
       "journalNavigation": true,
       "worksNavigation": true,
       "charactersNavigation": true,
-      "gamesNavigation": true,
-      "toolsNavigation": true,
+      "gamesNavigation": false,
+      "toolsNavigation": false,
       "aboutNavigation": true,
       "worksMenu": true,
       "worksFirstPage": true,

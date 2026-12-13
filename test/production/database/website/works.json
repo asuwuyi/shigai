@@ -53034,5 +53034,6493 @@
         "error": ""
       }
     }
+  },
+  {
+    "id": "SG-001121",
+    "title": "下雨天",
+    "publishDate": "2019-03-07",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552035961_1994941807120845875_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "人家說下雨天\n就是看房子的好時機\n但其實我想告訴大家\n下雨天也是檢查\n你鞋子狀況的最好時機！\n\n原來我鞋子側邊破了個小洞\n明明避開了水坑\n但邊走邊覺得⋯\n噗啾噗啾的⋯\n慶幸的是我擁有了一雙\n吸水力超強的襪子！\n大家快來趁現在檢驗一下\n自己的鞋子吧！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001121/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001121/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=Of736yfAVjw",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:30:11.220Z",
+    "updatedAt": "2026-11-15T15:30:11.220Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "41541dd2bff5807e8a3e6d8d941d13db0a68ddf204098bdf813651ef108af6a4",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001121/primary-v1.webm",
+          "poster": "assets/published/works/SG-001121/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001122",
+    "title": "三八婦女節",
+    "publishDate": "2019-03-08",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552052818_1995071856406919490_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "三八婦女節 每到這節日\n都覺得各位婦女們的肚量超大！\n雖然是一個文化上尷尬的巧合！\n但不管什麼節\n只要沒放假\n就沒感覺\n然後通通會變成購物節！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001122/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001122/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=mYePjmFo2h0",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:33:00.769Z",
+    "updatedAt": "2026-11-15T15:33:00.770Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c2211ac29d66d36b0b644345accbf78b8e53cd76c861654ebd22523ee348689c",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001122/primary-v1.webm",
+          "poster": "assets/published/works/SG-001122/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001123",
+    "title": "今天是⋯",
+    "publishDate": "2019-03-08",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552564175_1999370830135578637_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001123/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001123/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=jWeHs_p5dhM",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:36:07.710Z",
+    "updatedAt": "2026-11-15T15:36:07.710Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "ad1d7bebce18d1afd49e7c42305182ab1e5006b6d40d00598b1ff43e015ec43e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001123/primary-v1.webm",
+          "poster": "assets/published/works/SG-001123/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001124",
+    "title": "來～說話！",
+    "publishDate": "2019-03-18",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552916293_2002326166522017191_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞",
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001124/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001124/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=bVITMehgCLM",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:37:54.773Z",
+    "updatedAt": "2026-11-15T15:37:54.774Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "2a085cf16e835b4656f8a1e207b38a3b0f5d406f8791280379cb7b8cf467030c",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001124/primary-v1.webm",
+          "poster": "assets/published/works/SG-001124/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001125",
+    "title": "這個時刻～",
+    "publishDate": "2019-03-19",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552981511_2002876540450282473_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "（請填空）",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001125/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:39:05.247Z",
+    "updatedAt": "2026-11-15T15:39:05.247Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "894b7344a284ab639931c29631b7d7d963391e76d84180453d4e060def60fa08",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001125/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001126",
+    "title": "下午茶",
+    "publishDate": "2019-03-19",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552985121_2002906829692293932_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "續上一篇\n我以爲會出現(髒話）\n果然民以食爲天\n那大家來說說\n你心目中最夢幻的下午茶組合吧！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001126/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:40:01.605Z",
+    "updatedAt": "2026-11-15T15:40:01.605Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "dd41864e732f604a7d22a1a4dbab18ee8be2ff9d320136fd36d9064aa188ff69",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001126/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001127",
+    "title": "已讀",
+    "publishDate": "2019-03-19",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1552993527_2002977342502350090_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "已讀時\n可以幫對方想的藉口⋯⋯\n他太累了\n訊息太多忘記\n她睡著了\n他正在忙吧\n他就都這樣\n可能手機壞了\nApp的問題啦\n她出事了\n手機沒帶在身上\n手機沒電啦\n\n還有哪些藉口我沒想到\n請留言在底下⋯\n\n然後隔天你看到他發文了\n沒錯！你是笨蛋！\n刪除或封鎖請擇一",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001127/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:40:40.219Z",
+    "updatedAt": "2026-11-15T15:40:40.219Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a52fa5dee78be8273ac6d445cb62ad10db1797599fb57c46ef48424ded557086",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001127/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001128",
+    "title": "借",
+    "publishDate": "2019-03-20",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553066237_2003587276277459885_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "借這個字..\n你一天可以聽到幾次呢..\n我發現\"借\"這個字的公信力非常低.. 大概可以回溯到小時候\n同學跟你借的鉛筆、橡皮擦開始..\n你會開始發現\"借\"原來不是\"借\"\n\n就跟\"借過\"一樣...\n那個跟你說借過的人..\n就這樣慢慢離你遠去.. 然後以上均可以套用到各個階層年齡... 後來我也發現我也曾經\"借\"過一些東西..\n我先懺悔一下..= =: 你們呢?\n看看身邊周圍有多少不是你的東西..\n或有多少東西被借走了?",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001128/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:41:26.801Z",
+    "updatedAt": "2026-11-15T15:41:26.801Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c3657240e82cdc957ecda0d47196ad6ba9d74b6e5935b15c776a76ba25969f4a",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001128/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001129",
+    "title": "啟動",
+    "publishDate": "2019-03-20",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553087417_2003763474835991334_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "今天感覺上\n是不是可以啟動電風扇了？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001129/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001129/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=OLwj_ukIwZo",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T15:45:40.663Z",
+    "updatedAt": "2026-11-15T15:45:40.664Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a35c3a21e84512baacc6f96f6f3d6036220928ed6429ff317a79cc868ab7a1c7",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001129/primary-v1.webm",
+          "poster": "assets/published/works/SG-001129/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001130",
+    "title": "[奇怪王國的奇怪生物]",
+    "publishDate": "2019-03-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553109329_2003948497807830931_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001130/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001130/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=vFCOTIfOk-8",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:00:08.072Z",
+    "updatedAt": "2026-11-15T16:00:08.073Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a3a85a70a368bb1cc7a5f17cbcff1d1ead18f3a9f8264d08bcdce007fa0830a6",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001130/primary-v1.webm",
+          "poster": "assets/published/works/SG-001130/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001132",
+    "title": "不打擾",
+    "publishDate": "2019-03-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553143914_2004238875848868377_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "你又不想過度打擾\n但又不想假裝沒看到..\n一種點到為止的關心.. 以前不管怎樣只要點個\"讚\"\n一切完美結束..\n但現在...= =: 想鼓勵一個在困境中的人..\n該選哪一個表情符號?\n\n讚 : 在負面文章上按讚似乎怪怪的\n大心 : 基本上應該不屬於這塊\n哈 : 這應該是想找死的部分了\n哇 :這又有點事不關己\n嗚 :沒有必要幫他加強負能量吧\n怒 :生氣? 找架打?\n\nPS:你午餐吃啥...= =+ \"借\"我參考一下啊?",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001132/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:03:11.905Z",
+    "updatedAt": "2026-11-15T16:03:11.905Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "8c806490f0096a7c19e332a7d5258b09c393660812951c61a4dfa7d202304dd8",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001132/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001133",
+    "title": "",
+    "publishDate": "2019-03-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553150425_2004293500107211049_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001133/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:04:24.836Z",
+    "updatedAt": "2026-11-15T16:04:24.836Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "cabf8a91979f40b0bf57f3693a6127fee7128a4b79df643991ef771033e7bc5d",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001133/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001134",
+    "title": "一件式果然很涼快...",
+    "publishDate": "2019-03-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553172646_2004479901259875920_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "豬"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001134/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:05:29.530Z",
+    "updatedAt": "2026-11-15T16:05:29.530Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "16fb1e0225b6dd9aa7d4e8fb053cd60c8277d20fe77b425675a5cf27bb9841df",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001134/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001135",
+    "title": "巧勁",
+    "publishDate": "2019-03-22",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553260406_2005215768140184859_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "所謂的\"巧勁\"\n大概可以從插吸管開始練習..\n先來個一百杯好了!!XDD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001135/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001135/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=YnZyen8Ueg0",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:07:26.697Z",
+    "updatedAt": "2026-11-15T16:07:26.698Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "195f3922a385e4c37e887f57c3c2d19e19019d01fceae97526ed56b0687a18c0",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001135/primary-v1.webm",
+          "poster": "assets/published/works/SG-001135/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001136",
+    "title": "做夢",
+    "publishDate": "2019-03-29",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1553840588_2010083004814340001_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "昨晚都沒有作夢\n覺得好浪費⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001136/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:09:56.972Z",
+    "updatedAt": "2026-11-15T16:09:56.972Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "61c1233ee7b84ca36b98225e537f6b36d7ad58dc431515f744b6175ba5190a53",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001136/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001137",
+    "title": "愚人",
+    "publishDate": "2019-04-01",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1554101173_2012268950297171381_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "咖啡讓我清醒！\n愚人節快樂的是\n愚人的人\n還是被愚的人\n還是笑半天後\n發現原來自己是愚人\n\n你今天愚人了嗎？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001137/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:12:04.175Z",
+    "updatedAt": "2026-11-15T16:12:04.175Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "80608c3bd915f55b1c382c5b7563566832154d469555f4d1996ce413d6d623d8",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001137/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001138",
+    "title": "籃球火",
+    "publishDate": "2019-04-09",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1554747042_2017682273012527644_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "只要看到籃球相關的宣傳\n（海報⋯之類）\n那裡面的籃球\n沒有一個不著火的！\n所以籃球易燃？\n下次經過籃球場\n我會自動腦補籃球著火\n以至於他們要一直丟來丟去\n因為燙啊 XDD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001138/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001138/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=NcrfPWn-nw4",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:13:56.266Z",
+    "updatedAt": "2026-11-15T16:13:56.267Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "31af1c195753c12839d767f0018b45fe2545751e26264ab9b268304af7ae85ff",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001138/primary-v1.webm",
+          "poster": "assets/published/works/SG-001138/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001139",
+    "title": "color",
+    "publishDate": "2019-04-13",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555143674_2021013361197739582_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "你覺得你是什麼顏色？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001139/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001139/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=L8NU-2wu_gY",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:19:18.539Z",
+    "updatedAt": "2026-11-15T16:19:18.539Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "69943302ef8287b19b3be5c1e1d3c79a6fc46d39cac1be9c27c079492e1dfcbf",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001139/primary-v1.webm",
+          "poster": "assets/published/works/SG-001139/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001140",
+    "title": "",
+    "publishDate": "2019-04-13",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555143674_2021013367572938656_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001140/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001140/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-15T16:21:13.531Z",
+    "updatedAt": "2026-11-15T16:21:13.531Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "2fe95741f4bd3cabefbeb9dd960bc7225496ba2ea22de5c14a07e723b0e51234",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001140/primary-v1.webm",
+          "poster": "assets/published/works/SG-001140/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001141",
+    "title": "Hello",
+    "publishDate": "2019-04-14",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555236582_2021792697853075419_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001141/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001141/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=CWQvY--HlEA",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-27T09:25:46.850Z",
+    "updatedAt": "2026-11-27T09:25:46.850Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "1284da8e81fa9afd793771ea979bd43ca5718e00f77be2f710cb79e026f98c75",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001141/primary-v1.webm",
+          "poster": "assets/published/works/SG-001141/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001142",
+    "title": "你覺得你是什麼顏色",
+    "publishDate": "2019-04-13",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555143674_2021013377706369533_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "黑",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001142/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001142/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-27T09:31:09.652Z",
+    "updatedAt": "2026-11-27T09:31:09.653Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "1f5b447efae152a5a9ae6134a0f18995be87b4a361ecfb25f04d9d984ba120f8",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001142/primary-v1.webm",
+          "poster": "assets/published/works/SG-001142/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001143",
+    "title": "",
+    "publishDate": "2019-04-13",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555143674_2021013388955617780_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001143/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001143/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=O01z7zTMZAg",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-27T09:33:37.527Z",
+    "updatedAt": "2026-11-27T09:33:37.527Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c16e05e8a22fb99bb4bfed63fe28cd9b9c0578dfdb021536b008fa47ab641ed6",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001143/primary-v1.webm",
+          "poster": "assets/published/works/SG-001143/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001144",
+    "title": "當機",
+    "publishDate": "2019-04-14",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555247014_2021880959649063081_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "B、IG 一當機\n馬上就新聞快報、最新消息\n真的有那麼恐慌嗎？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001144/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T12:56:10.725Z",
+    "updatedAt": "2026-11-29T12:56:48.013Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "77bacd9bca0b7be336a17bcfab7564de608fc2b091027f1113a2f3864e6f4917",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001144/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001145",
+    "title": "喔",
+    "publishDate": "2019-04-15",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555304432_2022362613933010201_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "喔..\n你的喔是句點嗎？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001145/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T12:57:39.106Z",
+    "updatedAt": "2026-11-29T12:57:39.106Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "3a2a905ff807b404b2a27c2cbf2f9dd80048828b9390f7ddb9daf0501266cf39",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001145/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001146",
+    "title": "腿長",
+    "publishDate": "2019-04-16",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555392688_2023102962603308389_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "何時才會聽到\n你可以幫我拍\n看起來腿不要那麼長嗎？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001146/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:27:58.410Z",
+    "updatedAt": "2026-11-29T13:27:58.410Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "af2e8ddc70ef78328992bb2d0cb519c5a32612fb4bf1b44d252c99cbd227ab7b",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001146/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001147",
+    "title": "重新練習",
+    "publishDate": "2019-04-17",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555476451_2023805619185777476_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "重新練習打招呼！\n你都怎麼開頭？\nYo 嘿 hello 好久不見",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001147/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:28:44.764Z",
+    "updatedAt": "2026-11-29T13:28:44.764Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "f58d9049271c1421f7bd35dc84195b543932ceae547c3bf62824e218ec0d43ef",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001147/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001148",
+    "title": "冷屁股",
+    "publishDate": "2019-04-22",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1555937623_2027674207579620309_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "俗語說～\n熱臉貼冷屁股⋯⋯ 要人家來貼你\n你必須先要有個冷屁股？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001148/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:29:47.239Z",
+    "updatedAt": "2026-11-29T13:29:47.239Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "0ec27d2a81f93242aeff7bd451e1c74759045eae96672640b27fee0c8982f95d",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001148/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001149",
+    "title": "咚咚咚",
+    "publishDate": "2019-04-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556004568_2028235780803257856_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "最近差不多是這樣⋯\n基本上企鵝殺傷力最高！\n有人知道那個機器叫什麼嗎？\n我好恨它XD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001149/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:30:57.509Z",
+    "updatedAt": "2026-11-29T13:30:57.509Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "2ecbcce42a1ab635637105a8d3ace82511e9557ae34d5dc211e9d7935da2eea1",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001149/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001150",
+    "title": "咚咚咚(左）",
+    "publishDate": "2019-04-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556004568_2028235780811496333_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "最近差不多是這樣⋯\n基本上企鵝殺傷力最高！\n有人知道那個機器叫什麼嗎？\n我好恨它XD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001150/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:31:58.517Z",
+    "updatedAt": "2026-11-29T13:31:58.517Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "dbb8a182e6b3be564c851cb7dba15e1c7b1cb922eeb6dab4eabea41ca303a30e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001150/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001151",
+    "title": "咚咚咚(右）",
+    "publishDate": "2019-04-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556004568_2028235780811613311_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "最近差不多是這樣⋯\n基本上企鵝殺傷力最高！\n有人知道那個機器叫什麼嗎？\n我好恨它XD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001151/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:32:40.514Z",
+    "updatedAt": "2026-11-29T13:32:40.514Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "94fd07dd920a8e77ceffa2dcfbf22ea9a242b9efe6079e12b3ac18471c5d9b77",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001151/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001153",
+    "title": "辣照",
+    "publishDate": "2019-04-24",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556086746_2028925141962101378_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "今日辣照！\n希望有幫到大家消暑！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001153/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:34:15.256Z",
+    "updatedAt": "2026-11-29T13:34:15.256Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "4bb2beb0e21749e359d7c322cd1b74b2988d28e74df4e7478f4849737c3b586f",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001153/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001154",
+    "title": "哈欠",
+    "publishDate": "2019-04-26",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556262866_2030402543326291251_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "你哭了喔！\n你崩潰了喔！\n什麼事要說出來啊\n別憋在心裡⋯\n我們可以當你的垃圾桶\n大家一起幫你分擔⋯\n\n我⋯只是⋯\n打了一個大哈欠而已(*ˉ︶ˉ*)",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001154/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:35:06.685Z",
+    "updatedAt": "2026-11-29T13:35:06.685Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "75192872cf0dea067944d875fb02ecce0eec5535d4080a8ccdf10b4252c66cbb",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001154/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001155",
+    "title": "俗語說～",
+    "publishDate": "2019-04-29",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556531172_2032653255389199050_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "俗語說～",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001155/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:35:52.084Z",
+    "updatedAt": "2026-11-29T13:35:52.085Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "31956c7292d4f49df717e777883c0c0ad84196a676f349d16966e829b3b7141a",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001155/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001156",
+    "title": "阿炸！！",
+    "publishDate": "2019-05-02",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556803730_2034937350597360674_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001156/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001156/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=3skeb18fOdY",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:39:09.448Z",
+    "updatedAt": "2026-11-29T13:39:09.448Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "8de90f222986aed0c89077cbff9bee7297fe34abb7986cf31264b19a5645982d",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001156/primary-v1.webm",
+          "poster": "assets/published/works/SG-001156/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001157",
+    "title": "你來⋯來⋯",
+    "publishDate": "2019-05-03",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1556893293_2035690023516624294_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001157/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001157/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:41:06.186Z",
+    "updatedAt": "2026-11-29T13:41:06.186Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "ed942800b274dd495446969ec5e9b45f7488fd77cf7baab2a7f9a08a5f6eac19",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001157/primary-v1.webm",
+          "poster": "assets/published/works/SG-001157/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001159",
+    "title": "去洗澡",
+    "publishDate": "2019-05-12",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1557670357_2042209434494719481_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "我們每一個人都會有一位\n去洗澡之後就消失的朋友\n\n當然也有⋯\n我先睡囉然後就沒醒來的、\n我先出門然後就沒回來的、\n我先吃飯然後還沒吃完的、\n我等等回然後就沒回來的、\n更不用說還有乾笑之後⋯\n哈哈哈⋯就順勢消失在人間的⋯\n說到一半就離開的 T T\n\n請珍惜身邊的朋友⋯\n\n不說了⋯我要去洗澡了！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001159/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:55:29.090Z",
+    "updatedAt": "2026-11-29T13:55:29.090Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "7f58e8fcbd307f45cbb17b9ebf9a006aafd77f6ac03f652ab9d0f4ad885ca366",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001159/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001160",
+    "title": "早安",
+    "publishDate": "2019-05-17",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1558040561_2045314927628845574_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "把你的第一個早安給我！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001160/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T13:56:37.990Z",
+    "updatedAt": "2026-11-29T13:56:37.990Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "63d294621956912717d218821eef4c2da2ffc9e7a0e747533bb7cf08d6dca2f4",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001160/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001161",
+    "title": "屈原",
+    "publishDate": "2019-06-07",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1559911368_2061008394671867662_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "端午節快樂！\n你中午有立蛋嗎？\n你有吃粽子嗎？\n還是你去划龍舟了！\n喔對了⋯你知道志玲姐姐她！！\n⋯\n..\n.\n屈原表示：...............",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001161/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T14:19:17.900Z",
+    "updatedAt": "2026-11-29T14:19:17.900Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "0a82539041bf4aaf9d15e334c05c592874743ba6cd549d9fc7a6ff49f45bcfc2",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001161/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001162",
+    "title": "火",
+    "publishDate": "2019-07-16",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1563279790_2089264319253670851_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "這種天氣..\n這種氣溫..\n從涼爽的賣場提著重物\n走到悶熱的停車場時\n發現車子被移轉了45度..\n後照鏡被轉了180度..\n我內心的無名火就差不多到了225度了!!\n就在我放下重物的時候..\n我決定賦予這位無名氏一個悲慘的人生背景..\n也許剛被甩..又摔車..又掉了錢包..\n我的無名火就隨著我轉正我的車子..\n扳回後照鏡的角度一樣...\n瞬間歸零..\n沒錯!!!我原諒他了... 但天氣依舊悶熱..\n我放好東西抬起頭..\n對面一位臉孔頗兇惡的婆婆看著我\n我們的距離大概有100公分..\n我的無名火也莫名又到達了100度\n(天氣熱..很容易莫名的燃燒啊!!!)\n通常我會盡快避開眼神的交會..\n但這天氣這溫度我眼睛直直的直視婆婆..\n下一秒..婆婆立即轉頭離開..\n但...關於婆婆故事的腳本..\n我已經瞬間完成了...\n....\n..\n.\n我覺得我脾氣沒有很好...\n也沒有特別包容..\n也沒有特別友善..\n但我會為你編寫一段\n我為你準備好的劇本..\n我與惡的距離就差不多這麼短吧!!",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-001162/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-001162/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-11-29T14:22:03.967Z",
+    "updatedAt": "2026-11-29T14:22:03.967Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "15b3ef6ac6810058db6a5b190fafb5222548e3b706a7e05a6746d8282f7fef20",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001162/primary-v1.webm",
+          "poster": "assets/published/works/SG-001162/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001163",
+    "title": "請猜 （一種運動）！",
+    "publishDate": "2020-02-16",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1581859053_2245118925954307230_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "請猜 （一種運動）！\n提示：請看建築物",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L0eff59325fe5a8c1/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:25:12.421Z",
+    "updatedAt": "2026-12-01T08:25:12.421Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "fe04708d6304d1a09f8dac7c3f45924337b39a9d98d84963a7596c747c2b4c76",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L0eff59325fe5a8c1/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001164",
+    "title": "哈哈哈",
+    "publishDate": "2020-03-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584796458_2269759664132785966_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L0f4bdf19a9d5c974/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:29:27.430Z",
+    "updatedAt": "2026-12-13T10:29:27.430Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "030689eae327cad539190670974dacad72519abc8bef813c6f50357bff9325d6",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L0f4bdf19a9d5c974/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001165",
+    "title": "TV",
+    "publishDate": "2020-03-11",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1583932363_2262511111303992616_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "好久沒看電視\n現在的廣告真的又直接又粗暴又無趣\n\n冠名節目真的\n有幫節目跟產品加分嗎？\n不搭也不挑\n配音還要一字不漏的完整念出XD\n\n然後廣告也沒廣告了\n直接變購物台的概念\n\n然後內容⋯\n大家都是神藥跟神器\n\n還是一樣直接又粗暴\n看著上面的演員\n開心比讚說著有用有效\n（我心想這樣就想騙我？） 然後一直一直都是同樣的\n那幾個廣告洗腦式的輪播！\n\n根本就沒有人在乎觀眾\n感覺就是一個自我放棄的狀態阿",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L1bac7f056bc5bc20/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:39:37.252Z",
+    "updatedAt": "2026-12-01T08:39:37.252Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "6cc322c96e667a73e512a4aac72ebf62870f0204cd577c6c7f87b423a9b61db5",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L1bac7f056bc5bc20/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001166",
+    "title": "情人節",
+    "publishDate": "2019-08-07",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1565182872_2105228977588263055_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "87七夕情人節快樂喔！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L1c5e8c6fdeb05274/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:43:20.736Z",
+    "updatedAt": "2026-12-01T07:43:20.736Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "9514f499176ae5e01ef20234b55158d72b3608cc33bd927eab056bbe321f2df1",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L1c5e8c6fdeb05274/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001167",
+    "title": "請猜 （一種運動）！",
+    "publishDate": "2020-02-15",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1581776978_2244430426819454613_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "魚"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L2e9fb152bf24675b/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:24:46.762Z",
+    "updatedAt": "2026-12-01T08:24:46.762Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c3b3846aa9ad6241c952e0bd7bb4a9eb4887d72c75102b44c31ca2a2fec798db",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L2e9fb152bf24675b/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001168",
+    "title": "示範如何用言語殺雞",
+    "publishDate": "2020-01-30",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580390413_2232799077851311105_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L3bca8e763788d871/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:17:43.412Z",
+    "updatedAt": "2026-12-01T08:17:43.412Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c133cac3c2650bf61a6b4d36a51bf463ebf39bbcbf3956338c05011c17ed36cc",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L3bca8e763788d871/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001169",
+    "title": "猜成語！(2)",
+    "publishDate": "2019-09-11",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1568194841_2130495209166044267_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞",
+      "nobody",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "猜成語！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L3e8d9fde81247d6b/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:46:26.733Z",
+    "updatedAt": "2026-12-01T07:46:26.734Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "b26d30da1de93b648dbfd987b23faf0c1dc6211a839d3365ae8ef98598ab6ff3",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L3e8d9fde81247d6b/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001170",
+    "title": "雞牌",
+    "publishDate": "2020-01-18",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579348955_2224062696456735968_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "發雞「牌」～\nFaChiPi~\n越聽越像髒話的融合體\n對不起！\n我又髒了XDD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L3e90a435bad837aa/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:11:39.517Z",
+    "updatedAt": "2026-12-01T08:11:39.517Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "fe8a2ab16de3e8cc0776237da6c8f1bb84463d3fe38ba5f5bbfe90a3f755f587",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L3e90a435bad837aa/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001171",
+    "title": "洗法",
+    "publishDate": "2020-02-29",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582955491_2254312976765345725_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "我有一個疑問？\n大家都是怎麼洗腳底板\nA.抬腳翻過來洗\nB.踩在椅子上洗\nC.坐在地板上洗\nD.朝天蹬舉高洗\nE.沒有刻意去洗\nF.請人來幫你洗\n\n還是有其他洗法？\n是我不知道的？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L3f0d4bb972753490/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L3f0d4bb972753490/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=jznjTop7COM",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:34:30.276Z",
+    "updatedAt": "2026-12-01T08:34:30.276Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "5406cdb191ecc6dfb8e0ff9c6c325ab198c6f10b304281bae547b18477bdba6f",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L3f0d4bb972753490/primary-v1.webm",
+          "poster": "assets/published/works/SG-L3f0d4bb972753490/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001172",
+    "title": "心中默默",
+    "publishDate": "2020-01-26",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580049323_2229937805644368426_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "心中默默也有了幾個\n想讓時間暫停的時間點",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L4e9f8d5936187350/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:16:10.967Z",
+    "updatedAt": "2026-12-01T08:16:10.968Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "195c25104245eceb4c6c1b24fa1c8ce2509afb0dc76973a87a41697aed2112a2",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L4e9f8d5936187350/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001173",
+    "title": "釋放壓力",
+    "publishDate": "2020-01-02",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1577976002_2212545530662261278_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "你們都怎麼釋放壓力呢？\n我覺得吃是大宗XD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L4eb9d1ea6b8295e2/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:07:01.784Z",
+    "updatedAt": "2026-12-01T08:07:01.784Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "4e13d29e14ff59ddb962b59371fa524c0d4017b9575ed7c5eee061271ec01e92",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L4eb9d1ea6b8295e2/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001174",
+    "title": "天亮了",
+    "publishDate": "2020-01-16",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579121043_2222150833995580377_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "天亮了\n沒什麼好說的⋯\n就說個早安吧⋯⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L4ec92d7015993d4b/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:09:59.269Z",
+    "updatedAt": "2026-12-01T08:09:59.269Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "65b75dabff552c0c27cc044e0c3ca0cffb07f7be3fd7cb50eb4273e8fc02be58",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L4ec92d7015993d4b/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001175",
+    "title": "另一半",
+    "publishDate": "2020-01-18",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579290111_2223569077534934967_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "給飯吃一半的人\n做事做一半的人\n蛋糕吃一半的人\n飲料喝一半的人\n騎車騎一半的人\n說話說一半的人\n喜歡把情人說成另一半的人\n\n先一「棒」了啦！\n獻給ㄤㄢ不分的人XDD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L5ab308bac721cdb6/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:11:08.151Z",
+    "updatedAt": "2026-12-01T08:11:08.151Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "8e3f02eb2871757918a80497b4f95e78f0a8c5600de4972bb57a33244d9aaf7f",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L5ab308bac721cdb6/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001176",
+    "title": "猜成語！(1)",
+    "publishDate": "2019-09-11",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1568194841_2130495209157655758_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞",
+      "nobody",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "猜成語！\n很簡單就不解答了XD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L5ce9857c5db25a29/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:46:06.526Z",
+    "updatedAt": "2026-12-01T07:46:06.527Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "0a38d704f2c8343099782a1edfaf19948241552766cf541f28caec7f840ffcfd",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L5ce9857c5db25a29/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001177",
+    "title": "對稱日",
+    "publishDate": "2020-02-02",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580655582_2235023479756012192_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "難得的對稱日！\n紀念一下⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L7c2bee059c26d2d3/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:18:29.570Z",
+    "updatedAt": "2026-12-01T08:18:29.570Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "6a2f033c90b1b85c7800a568c8a0dcc6b6ae5f9034a6a51bf7e12a34ff21d0cc",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L7c2bee059c26d2d3/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001178",
+    "title": "洗手",
+    "publishDate": "2020-04-12",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1586698576_2285715006540886634_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L7fbc673be087617f/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L7fbc673be087617f/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=SW0atuhGgvc",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:41:27.945Z",
+    "updatedAt": "2026-12-13T10:41:27.945Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "db43451843aa83d832133efbc8995263ad362c62a1fe037d1b7852a6999c09a1",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L7fbc673be087617f/primary-v1.webm",
+          "poster": "assets/published/works/SG-L7fbc673be087617f/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001179",
+    "title": "2020",
+    "publishDate": "2019-12-31",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1577797963_2211052030880062708_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "奔向2020 ！！\nGo!Go!\n\n明年見啦！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L8c432ffe9c7cc4c0/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:05:54.287Z",
+    "updatedAt": "2026-12-01T08:05:54.287Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c162bbcca3a86fd78a65ed2bc66f45200201454d0b4579b8c9690bd019257b9a",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L8c432ffe9c7cc4c0/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001180",
+    "title": "土雞蛋",
+    "publishDate": "2020-02-06",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580979915_2237744182498358742_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "昨晚要睡覺的時候\n一直覺得窗外有一盞燈\n是遠方的路燈嗎？\n仔細看過去！！\n是月亮！\n你怎麼這麼低？\n\n後來我就一直盯著它\n我想如果它不是月亮\n是一顆燃燒中隕石呢\n看著看著-@@\n好像真的要飛過來了\n\n後來我又想到\n如果在我盯著月亮的時後\n有一架飛碟飛過\n我的世界應該會瘋狂了起來\n\n後來什麼也沒有\n只是它從本來黃黃的\n漸漸的變成橘紅色\n一種雞蛋變成土雞蛋\n難道⋯\n我的天空是一顆荷包蛋？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L8cc28cadf122c6b4/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:22:10.619Z",
+    "updatedAt": "2026-12-01T08:22:10.619Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "22859fcdc7d080f82ea231efa45b365d95029dfa282103a1b16710786c66d4aa",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L8cc28cadf122c6b4/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001181",
+    "title": "盪鞦韆",
+    "publishDate": "2019-12-16",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1576505051_2200206302901252567_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "老實說我沒有數過羊！\n但我會想像我在盪鞦韆⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L8da00385eda71306/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:05:13.719Z",
+    "updatedAt": "2026-12-01T08:05:13.719Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "729996650c8f042d9a4be157cb3606dbd7dddbcc25119abedb53a5e87646be50",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L8da00385eda71306/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001182",
+    "title": "前置作業⋯",
+    "publishDate": "2019-10-30",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1572430446_2166021505658784394_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L9d70d6d86373466e/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L9d70d6d86373466e/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:57:08.801Z",
+    "updatedAt": "2026-12-01T07:57:08.801Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "edafb1dba987731a404f6dc8a5720ce39e974a35ed064155a1ae1df08e83805e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L9d70d6d86373466e/primary-v1.webm",
+          "poster": "assets/published/works/SG-L9d70d6d86373466e/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001183",
+    "title": "選項",
+    "publishDate": "2019-11-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1574342149_2182062566174496769_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "選項1:我的手錶咧?\n選項2:蒙娜麗莎的?\n選項3:我的手好痛?\n選項4:神秘的微笑?\n選項5:我的手好癢?\n選項6:穿得有點多?\n選項7:我在火車上?\n選項8:我在飛機上?\n選項9:我卡住了嗎?\n其他( )?",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L016fa68d43d0a607/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:59:07.112Z",
+    "updatedAt": "2026-12-01T07:59:07.112Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c75d55f9efd0ccd28fa2a796eb22c7ccdba44838c256f48dc90e7016dfad1614",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L016fa68d43d0a607/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001184",
+    "title": "襪子",
+    "publishDate": "2019-12-08",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1575803696_2194322909630272024_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "襪子真的是奇妙之物\n\n我有四隻襪子\n正在舉辦單身派對",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L34c3b0bec8903454/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:04:48.186Z",
+    "updatedAt": "2026-12-01T08:04:48.186Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "d704020f5e8f65616bbe37f9fd625e49f2b89e1a8f33e1b563ad436764258da0",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L34c3b0bec8903454/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001185",
+    "title": "30%",
+    "publishDate": "2020-03-15",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584278538_2265415037242153118_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L60c4646b9de7abcc/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:26:13.932Z",
+    "updatedAt": "2026-12-13T10:26:13.932Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c66600b8950ebf7e577dac8685fd5784e7a52fd8e481dfbc86aca72008bd6fb6",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L60c4646b9de7abcc/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001186",
+    "title": "身體健康",
+    "publishDate": "2020-04-07",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1586252430_2281971149307146910_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L76cc6167d8b13507/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L76cc6167d8b13507/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=OHk9GRjTyv0",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:38:23.280Z",
+    "updatedAt": "2026-12-13T10:38:23.280Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a8e7583a172b16384f796ca6fe38cdb4b6884340da667a8b5a58c32a65814a02",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L76cc6167d8b13507/primary-v1.webm",
+          "poster": "assets/published/works/SG-L76cc6167d8b13507/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001187",
+    "title": "小常識",
+    "publishDate": "2020-01-20",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579523366_2225525759257106930_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "看到這張圖你想到了什麼？\n業績上漲？\n體力增強？\n還是⋯（別想歪 XD\n\n其實是我在操作電腦的時候\n不知道按到了什麼\n箭頭變超大的XDD\n真的超級大！\n查尋後才知道原來可以調整\n你們知道這電腦小常識嗎XD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L98a87ad640113110/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:12:31.374Z",
+    "updatedAt": "2026-12-01T08:12:31.374Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "b4ec61cced01b618f01af6580c795c144eb75c47196bccd18cc7a75581bd5750",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L98a87ad640113110/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001188",
+    "title": "快逃啊！！",
+    "publishDate": "2020-02-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582470897_2250250809799854485_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L208fec2950db3527/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L208fec2950db3527/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:30:18.970Z",
+    "updatedAt": "2026-12-01T08:30:18.970Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "b40138a74915e0e8a49963f6849deccbaedc7933e0e2a3707f1a123c4af2c17e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L208fec2950db3527/primary-v1.webm",
+          "poster": "assets/published/works/SG-L208fec2950db3527/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001189",
+    "title": "飛沫",
+    "publishDate": "2020-02-03",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580724497_2235601581640798494_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "走到賣場門口\n正猶豫\n要不要拿出最後一個口罩\n\n回想一路上那貼春聯般的\n\"口罩已售完\"\n\n我瞬間掃視了我方圓\n所有可見的人類..\n百分之九十以上都戴著口罩\n而且人不多.. 於是我就不戴口罩進賣場了..\n感覺有點怪..\n像脫離了羊群的羊..\n有點不安 ( 只有3秒... 後來隨著越深入賣場...\n我越覺得安心了起來..\n挺起胸膛大步向前..\n大家都戴著口罩\n相對來說我就是安全的..\n但其實也像大家都在防著我一樣..XD (一一v 我是病毒)\n但畢竟口罩是防飛沫..(我這樣的安慰自己\n啊我就買不到啊..= =: 騎機車沒戴安全帽會被攔下來\n走在路上沒戴口罩的我會不會被攔下來?\n\n但就像網路或新聞上說的..\n(撇除真的生病或過敏....\n戴在下巴的、只遮嘴巴的、沒捏緊口罩的\n在空曠的地方也戴著、一個人在車上\n講話會拉開的、邊走邊吃的...\n像個時尚配件般的用法... 買口罩\n又或者像抓寶可夢一樣..\n一個點抓完後再前往下個點\n甚至有app的出現\n\n我沒有去搶..因為也買不到..XD\n(但如果買到了? 大概就放個兩三片吧..\n因為我平常就不太接觸人類XD\n而且大家都戴著口罩..\n老實說我真的覺得比平常的時候\n更安全XDDD\n平常的時候 那些咳嗽、流鼻涕、擤鼻涕..\n講話到處噴口水的人都戴上口罩了.. 我也沒有要表揚什麼或宣導什麼\n只是忽然有個題目 可以讓我練習一下\n打字的速度XDDD (從頭到尾看完的人請按個\"愛心\" 因為你是個會傾聽的人，我覺得你很棒這愛心給你)",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L433c5e853f41eef2/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:20:45.887Z",
+    "updatedAt": "2026-12-01T08:20:45.887Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "0ac7eadfbb877bbfa4dd96eaa41e2b391ab004a20fbf2e3b4c1d895659829d77",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L433c5e853f41eef2/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001190",
+    "title": "雞排",
+    "publishDate": "2020-01-13",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1578923795_2220496195175050875_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "作者本人",
+      "雞",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L659fde2313bba079/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:09:33.393Z",
+    "updatedAt": "2026-12-01T08:09:33.393Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "2cf3c913a565bac9714a20701ce9eb2fd11b9e99e2185cfdb5c4e684bede2707",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L659fde2313bba079/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001191",
+    "title": "不解釋！",
+    "publishDate": "2020-01-31",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580474893_2233507751540474688_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L903a5a94e7ccae8d/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:18:03.636Z",
+    "updatedAt": "2026-12-01T08:18:03.637Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "64f892af02f189e75f7a7f375d4ed6424c679fa399fa7f8a5b49f76be1d7a109",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L903a5a94e7ccae8d/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001192",
+    "title": "ZZzz",
+    "publishDate": "2019-11-21",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1574319447_2181872124422197799_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L911d4be87aaf4d9a/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:58:40.375Z",
+    "updatedAt": "2026-12-01T07:58:40.375Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "f6215cb3a82de9e631fdb4927b4f5b555a5879e5fec384227162c595048c3f71",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L911d4be87aaf4d9a/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001193",
+    "title": "關心",
+    "publishDate": "2020-01-17",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579272908_2223424763446113733_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "作者本人",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "關心關心而已啦！\n\n關心其實也可以解釋成\n把心關起來吧！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L2285cd28b69bdc28/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:10:38.426Z",
+    "updatedAt": "2026-12-01T08:10:38.426Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "88bc01c2cf4569b6f33a748ffab3ee40b82e5471b97a7839f5260b80e48683f1",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L2285cd28b69bdc28/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001194",
+    "title": "恐懼",
+    "publishDate": "2020-01-07",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1578394051_2216052379890111779_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "不管哪一個\n都讓人恐懼",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L3016e3420bf3f633/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:07:31.337Z",
+    "updatedAt": "2026-12-01T08:07:31.337Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "2670ede19e158a3f7d527574639e233e2b3937253d164a783e6089f9b6e39616",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L3016e3420bf3f633/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001195",
+    "title": "Take a break!",
+    "publishDate": "2020-02-27",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582788931_2252914368488673331_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "休息一下\n他說去倒個茶就沒回來了\n她說去超商一下也沒回了\n他說去找靈感就找不到他了\n\n獻給下午就消失的人們\n他們是真的需要休息一下\nTake a break!",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L3899e98250168536/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L3899e98250168536/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=aCsGqi9QRd0",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:32:43.628Z",
+    "updatedAt": "2026-12-01T08:32:43.628Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "27ae8d45c184751b606ac294f05a17a0087201656eaaf562b8af72b13f57615c",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L3899e98250168536/primary-v1.webm",
+          "poster": "assets/published/works/SG-L3899e98250168536/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001196",
+    "title": "",
+    "publishDate": "2020-02-29",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582955491_2254316510953064140_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L8733c79368e7aa7e/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:34:40.600Z",
+    "updatedAt": "2026-12-01T08:34:40.600Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "03cb814511786e4a804e6ff3b24ffe00f575f75c8c649b4174bacf3a1e474789",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L8733c79368e7aa7e/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001197",
+    "title": "本來",
+    "publishDate": "2020-03-05",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1583416226_2258181432921236871_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "本來⋯\n然後⋯\n我就去買一堆吃的了！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L36985dfa9458abc8/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:35:34.458Z",
+    "updatedAt": "2026-12-01T08:35:34.458Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "7236c94baa1050073866eb7312497a2394b8519b1aa57b24442c15ab086621ac",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L36985dfa9458abc8/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001198",
+    "title": "雞珠奶茶",
+    "publishDate": "2020-02-25",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582637597_2251648298230560746_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L49608d58aed9c983/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L49608d58aed9c983/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=G-oME05sk0A",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:31:17.893Z",
+    "updatedAt": "2026-12-01T08:31:17.893Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "f33804eaf8ecebff0b4f7d10c0d69c7022977c6cf23c4856d5bd564ffbc8a150",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L49608d58aed9c983/primary-v1.webm",
+          "poster": "assets/published/works/SG-L49608d58aed9c983/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001199",
+    "title": "請選擇！",
+    "publishDate": "2020-03-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584968398_2271196827760202584_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "作者本人"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "1.啊！好久不見～\n2.啊！來跑步吧\n3.啊！不要阻止我\n4.啊！是企鵝！！ 請選擇！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L96831c2e46a4d033/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-L96831c2e46a4d033/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=gxwGRYuByPM",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:31:16.161Z",
+    "updatedAt": "2026-12-13T10:31:16.161Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "9e9f1e8b66386ec14b153118e7226f37fbfa60ce842d36d9de8b690235e0a183",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L96831c2e46a4d033/primary-v1.webm",
+          "poster": "assets/published/works/SG-L96831c2e46a4d033/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001200",
+    "title": "不願面對",
+    "publishDate": "2020-01-22",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579634648_2226459259351322505_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "不願面對自己？\n不行！太負面⋯\n\n我像一張白紙？\n不行！太矯情⋯\n\n強顏歡笑？\n太⋯普通了\n\n啊！忘記化妝了？\n不對！我不需要⋯\n\n靠⋯你又偷懶了\n一一：\n好吧！這比較適合⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L427162ea671325db/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:13:06.203Z",
+    "updatedAt": "2026-12-01T08:13:06.203Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "5ef954b1b2be1569db32d13d88d0910d2ca247b4552ced50ded766425104cd88",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L427162ea671325db/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001201",
+    "title": "按摩手法",
+    "publishDate": "2019-09-10",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1568091751_2129630419337922756_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "中午的睡意\n通常來自一隻羊\n在你頭上的重量\n然後牠的前腳不停地\n在你眼皮上方做出\n全世界最舒服的按摩手法",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L0991364a7ccbfbc6/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:44:57.799Z",
+    "updatedAt": "2026-12-01T07:44:57.799Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a3119ce33d972ebbbad7091d8830a4657c56a2f6a375116bb118821368feed70",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L0991364a7ccbfbc6/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001202",
+    "title": "枕頭",
+    "publishDate": "2020-02-28",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582872412_2253619590601126968_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "快給我枕頭\n我要被吃掉了",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L5912252313ce29bd/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:33:06.279Z",
+    "updatedAt": "2026-12-01T08:33:06.279Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "9aa7c85d72b09e9ce31b3e892b0f93a626563fd379d9e9214ce8a199c28b1f0b",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L5912252313ce29bd/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001203",
+    "title": "喜歡太空人",
+    "publishDate": "2019-10-29",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1572294330_2164884209708098158_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "忽然喜歡太空人！\n不要問我為什麼⋯\n他就忽然出現在我腦海裡\n不知道他是要離開了\n還是剛降落⋯\n你覺得呢？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L865801802889f8b6/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:56:05.754Z",
+    "updatedAt": "2026-12-01T07:56:05.754Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "5adbc8e3126e060cc8de8b20d10df0e4bc1ffefe5bf31cd6c47ad2dc3279dc15",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L865801802889f8b6/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001204",
+    "title": "魚",
+    "publishDate": "2019-12-04",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1575410745_2191026471353590892_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La0b5b67e2f28e18f/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-La0b5b67e2f28e18f/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:01:03.559Z",
+    "updatedAt": "2026-12-01T08:01:03.559Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "ceca9a02f43eb5c4ea8b84bf077e039d8637011788aa5b5bbaf515bc6fbd3042",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La0b5b67e2f28e18f/primary-v1.webm",
+          "poster": "assets/published/works/SG-La0b5b67e2f28e18f/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001205",
+    "title": "明天再說吧⋯",
+    "publishDate": "2020-03-22",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584864259_2270328421620240757_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "今天要幹嘛呢？\n欸！！下午了⋯\n晚上要幹嘛呢？\n欸！！凌晨了⋯\n明天再說吧⋯⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La4fcfb7540e8b3b1/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:29:56.775Z",
+    "updatedAt": "2026-12-13T10:29:56.775Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "3499fd7ec6f4732f0bce51f94e90df03957b5ec67bd7860f3ddd0d52055305d8",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La4fcfb7540e8b3b1/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001206",
+    "title": "我啦",
+    "publishDate": "2019-10-15",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1571141522_2155210771896934876_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La7ee6a27de92ddd3/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-La7ee6a27de92ddd3/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=xco9Ik4T5Hk",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:53:49.310Z",
+    "updatedAt": "2026-12-01T07:53:49.310Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "0e9e74f338c870f56b55c5e48e20b0cc7d5bb39032aaeb4116810096f6118ed3",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La7ee6a27de92ddd3/primary-v1.webm",
+          "poster": "assets/published/works/SG-La7ee6a27de92ddd3/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001207",
+    "title": "風雞",
+    "publishDate": "2020-03-25",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1585140780_2272647176895410218_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La19c909479aab453/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-La19c909479aab453/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ieNZkPcnt8A",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:34:46.236Z",
+    "updatedAt": "2026-12-13T10:34:46.236Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "509d96627206823151aa2864dd65e7cc4fb68d2a0b90c160edbafdc42490767a",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La19c909479aab453/primary-v1.webm",
+          "poster": "assets/published/works/SG-La19c909479aab453/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001208",
+    "title": "落湯雞",
+    "publishDate": "2020-03-27",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1585313141_2274091825795208655_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La75bc499c8dc42a7/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-La75bc499c8dc42a7/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=APwS5DoE8lU",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:37:10.639Z",
+    "updatedAt": "2026-12-13T10:37:10.639Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "15920568f75a6a2e9714f5b610a51df668470e881c8c5ffe2162570ef426f4fc",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La75bc499c8dc42a7/primary-v1.webm",
+          "poster": "assets/published/works/SG-La75bc499c8dc42a7/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001209",
+    "title": "一起啪啪啪",
+    "publishDate": "2020-02-11",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1581426489_2241490314143474890_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "一起啪啪啪～\n\n根據網路上文章的說法\n蚊子吸飽血可產200左右的孑孓\n我今晚殺了6隻\n大約阻止了1200隻的蚊子的誕生",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La320a65b2214d2b5/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:24:22.008Z",
+    "updatedAt": "2026-12-01T08:24:22.008Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "9c6ce2ef65f215c0e7e05ea6ba715e86c737ca64321b360a9349f62941f5984e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La320a65b2214d2b5/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001210",
+    "title": "擦桌子",
+    "publishDate": "2020-04-11",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1586612507_2284992974505317718_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La9104fa08b002f47/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-La9104fa08b002f47/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:40:26.718Z",
+    "updatedAt": "2026-12-13T10:40:26.719Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a4ed4cccd6f704cad35c20575239f1a76b44e7fd1e6b9b4f73ab66ac765ced1c",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La9104fa08b002f47/primary-v1.webm",
+          "poster": "assets/published/works/SG-La9104fa08b002f47/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001211",
+    "title": "PlayGuitar",
+    "publishDate": "2020-03-26",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1585229189_2273388525957446014_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La12386b348f1cec8/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-La12386b348f1cec8/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=qIT4fkGWvxU",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:36:05.330Z",
+    "updatedAt": "2026-12-13T10:36:05.330Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "5eba9f792243eec66e351dd68bef7a4db66722938464f6d586b2a1cc9accc3e7",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La12386b348f1cec8/primary-v1.webm",
+          "poster": "assets/published/works/SG-La12386b348f1cec8/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001212",
+    "title": "借50元",
+    "publishDate": "2020-03-20",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584708139_2269018786426627178_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "今天有個借50元加油\n詐騙國中生的新聞！\n我也遇到過\n但我已經不是國中生了XD\n當初也就傻傻的借了\n50元是ㄧ個很微妙金額\n在...有跟沒有之間存在著\n我遇過借20元搭車\n我不理他\n也遇過100元愛心筆\n我也不理她\n但50元\n我借了！實際上我不是借.\n我是給他！！！\n根據我自己的分析\n\n1.當下我正在買喜歡\n吃的東西心情正好\n\n2.50元這個似真似假\n不高不低的價位",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-La436212acd6de4ec/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:28:40.285Z",
+    "updatedAt": "2026-12-13T10:28:40.285Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "5dd683ff4b9a4bf6b4e766cb0604734161d547d6bb58cf2eb7ad70cb15d36780",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-La436212acd6de4ec/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001213",
+    "title": "元宵",
+    "publishDate": "2020-02-08",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1581154330_2239207276579814528_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "元宵節快樂！\n我推抹茶湯圓XD\n芝麻、花生 還有什麼的也很棒啦\n我不挑XDD\n最近還有什麼奇怪的湯圓？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lab90921586890198/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:23:56.611Z",
+    "updatedAt": "2026-12-01T08:23:56.611Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "7b9e05b3df4ae87cf8b0c16d2d3a73b3f7f8b8dc1cfa50a2d6cae9a54d387e27",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lab90921586890198/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001214",
+    "title": "掃地",
+    "publishDate": "2020-04-11",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1586546789_2284441694187764937_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lb958f13cbdda632e/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lb958f13cbdda632e/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=0wQfkE0jri0",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:39:27.992Z",
+    "updatedAt": "2026-12-13T10:39:27.992Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "d8723503746236066e309f6db820a2465385de4e9007a0ad190faabfd4f54ca3",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lb958f13cbdda632e/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lb958f13cbdda632e/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001215",
+    "title": "小「蓮」耶！",
+    "publishDate": "2020-01-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579794982_2227804242385599693_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "雖然不好笑\n但我還是想講\n今天 小「蓮」耶！\n（逃～～～～～～",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lba292c2e74e74176/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:14:35.871Z",
+    "updatedAt": "2026-12-01T08:14:35.871Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "41362ae13f4a65d9d9a52f4b03ef6d4663f101e179fbe84e733758e2536b7063",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lba292c2e74e74176/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001216",
+    "title": "冰淇淋",
+    "publishDate": "2019-12-02",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1575287450_2189992321293158318_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lba474e21337fdac9/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:59:40.809Z",
+    "updatedAt": "2026-12-01T07:59:40.809Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "8832e6bbfed4fecad92459b3c10fdf88457349967a036648f4c0cbe6d0440b61",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lba474e21337fdac9/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001217",
+    "title": "保護大家",
+    "publishDate": "2020-03-12",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584017426_2263224665317446322_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "這是一件我無法理解的事\n檢疫 隔離 ⋯這一切\n最主要是救你這個人\n其次才是保護其他人\n怕你生病要幫你治療\n為什麼要跑？為什麼要躲？\n這所有的一切\n如果你要自私一點想\n就都是為了保護你\n如果你要大愛一點想\n就是你在保護大家\n我真的不懂\n為什麼要跑要躲",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lba1812eb873d935c/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:40:05.256Z",
+    "updatedAt": "2026-12-01T08:40:05.256Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "f153bae7924df3c7baeaa4f4aefbfb0e5a7949241d228871a673a7a134c60c2d",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lba1812eb873d935c/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001218",
+    "title": "同樣的問題問三次",
+    "publishDate": "2020-01-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579787371_2227740393418727212_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "同樣的問題問三次！\n就會開始懷疑自己的答覆\nXDD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lc204c74574ad55f7/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:14:03.243Z",
+    "updatedAt": "2026-12-01T08:14:03.243Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a8d0ef3560b107c6dd6181258ef6f965f99eebd6be6b24042707852661616119",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lc204c74574ad55f7/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001219",
+    "title": "關心的緣故",
+    "publishDate": "2020-03-19",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584623820_2268311465895428643_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "因爲關心的緣故\n最近看了很多電視\n也被置入了不少廣告\n那個⋯購物台⋯\n為什麼都不給叫賣的人麥克瘋\nXDDDDDD\n兩三個人對著攝影機大吼大叫的！\n我邊看內心邊幫他們抱屈\n收音人員可以靠進一點嗎？\n喇叭打開啦！\n導播音量打開啦！\n麥克瘋三支拿進去快～\n青筋都爆了！臉也紅了！\n嗓子也啞了！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lc9497c1c39975dec/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:28:01.842Z",
+    "updatedAt": "2026-12-13T10:28:01.842Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "710014a96d0733dfeabecffc2ef2db1e9b4eb9795c515ad491cf0e3a0c595bd2",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lc9497c1c39975dec/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001220",
+    "title": "曝光度",
+    "publishDate": "2019-08-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1566557531_2116760453861365115_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "至少曝光度變高了！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lca85e1f0ecf2b4fc/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:44:10.069Z",
+    "updatedAt": "2026-12-01T07:44:10.069Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "2b2f828536f9d41ec9fa1873662c0727722b83f1c860e5c41855ceec20e11e8e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lca85e1f0ecf2b4fc/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001221",
+    "title": "神燈雞靈！",
+    "publishDate": "2020-02-22",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582378866_2249475565711291345_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lca171bc95d8fb4ad/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lca171bc95d8fb4ad/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:27:04.944Z",
+    "updatedAt": "2026-12-01T08:30:28.984Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "b10183915df0953edd0f1a69178c5b582b91466153d39f17849e0ac57787c268",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lca171bc95d8fb4ad/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lca171bc95d8fb4ad/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001222",
+    "title": "你⋯就是你！",
+    "publishDate": "2020-02-04",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580825587_2236449579279267410_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "你⋯就是你！\n單數 偶數 ！！ （幻想文XDD)",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lcc1b7bcabd5ddf68/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:21:15.909Z",
+    "updatedAt": "2026-12-01T08:21:15.909Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "7f85d3511cd482d3422a478f04e16f3388d143cc06cf99b16a69163209851d47",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lcc1b7bcabd5ddf68/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001223",
+    "title": "請投我一票",
+    "publishDate": "2020-01-10",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1578662716_2218306105652554999_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "作者本人",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "我準備好了！\n那妳呢？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lcc5d42b7d54733ea/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:08:35.560Z",
+    "updatedAt": "2026-12-01T08:08:35.560Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "acc209cd60274760fc937eb6b0a7f37939c7b34477829bcd7bbc44fb2dbbffa7",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lcc5d42b7d54733ea/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001224",
+    "title": "再聯絡",
+    "publishDate": "2020-01-09",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1578571402_2217540107479749447_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "到底有誰認真看待這句？\n再聯絡喔！\n欸～\n我每次都很認真的看待它",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lcff251da59875c89/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:07:55.637Z",
+    "updatedAt": "2026-12-01T08:07:55.637Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "880bad9d3a6d2641154227f2c097ec98505ad96c024f8907c847b9852988d39b",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lcff251da59875c89/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001225",
+    "title": "太空自拍",
+    "publishDate": "2019-11-16",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1573837159_2177826398482367419_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Ld1eec1fdd05da9d6/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:58:15.513Z",
+    "updatedAt": "2026-12-01T07:58:15.513Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "07574d4f44c27f277d9278accafb0be29428e479beef6b6f1255f873de345e2f",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Ld1eec1fdd05da9d6/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001226",
+    "title": "Chill",
+    "publishDate": "2020-01-30",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580316971_2232182998657530100_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "早上起來頭髮很Chill怎麼辦？\n我每次都固定一邊很Chill\n為什麼不找另一邊一起呢？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Ld2322ca58907fb62/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:17:26.597Z",
+    "updatedAt": "2026-12-01T08:17:26.597Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "eba7ced6542d6db646c7d8cb81b51ff0c6b059080a602384a73bb5c93ce6201b",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Ld2322ca58907fb62/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001227",
+    "title": "你覺得是那一個？",
+    "publishDate": "2019-12-06",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1575572501_2192383503476054120_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "1.對不起我錯了\n2.我的隱形眼鏡呢？\n3.腳好痠\n4.我錢掉了？！\n5.太陽好大！\n6.有螞蟻！！\n7.我看到了神跡\n8.我可以用膝蓋走路耶！\n9.oh!no~\n你覺得是那一個？\n還是你覺得是什麼？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Ld46841181cd97c0a/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:02:11.265Z",
+    "updatedAt": "2026-12-01T08:02:11.265Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "36b07121df6a2f1bd3266449019d2760f8b26e895ed8ff2ee2e7065a064f3af2",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Ld46841181cd97c0a/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001228",
+    "title": "凍蒜",
+    "publishDate": "2019-12-05",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1575552254_2192213660275972303_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "天氣冷了\n是凍蒜的日子⋯\n打開電視、手機、網路⋯\n無時無刻都一直提醒著要凍蒜\n好不好啊～好～～\n這種集體催促催眠著\n可見把蒜頭凍起來\n是非常～非常重要的～\n自從我把蒜頭放進冷凍庫後\n心裡踏實了許多\n也覺得必須盡自己一份心力\n提醒大家⋯\n還沒凍蒜的大家加油\n凍蒜很簡單\n把蒜頭拿起來\n冰箱打開\n蒜頭放進去\n冰箱關起來\n祝大家成功凍蒜！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Ldefd462cf563413e/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:01:37.275Z",
+    "updatedAt": "2026-12-01T08:01:37.275Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "d1725e544595345d2c9aeaa015437d7ca14ee6710fff349b841fbc3a6be46c09",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Ldefd462cf563413e/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001229",
+    "title": "去哪裡",
+    "publishDate": "2020-03-18",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584537141_2267584356696798317_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "作者本人",
+      "雞",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "以前搭公車\n真的很常聽到\n婆媽大聲嚷嚷著說\n剛從哪個國家回來\n下次又要去哪裡⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Ldfab12a050aa61dc/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:27:19.848Z",
+    "updatedAt": "2026-12-13T10:27:19.848Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "8f2b8163cb6b2bfa1ed3985da60f05e98c4a6aa5cdc96a5061e94e6292d03af4",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Ldfab12a050aa61dc/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001230",
+    "title": "搖",
+    "publishDate": "2020-03-24",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1585057002_2271944599383889755_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Le0bfa7bd33b8cc05/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Le0bfa7bd33b8cc05/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=_cCmIUdBeoY",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:32:34.416Z",
+    "updatedAt": "2026-12-13T10:32:34.416Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "245d95636420c856b3c3e8a6375ad88fab42fbe79a2a2fcc89cf244bf2a76bab",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Le0bfa7bd33b8cc05/primary-v1.webm",
+          "poster": "assets/published/works/SG-Le0bfa7bd33b8cc05/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001231",
+    "title": "恩@@",
+    "publishDate": "2020-03-10",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1583844163_2261770127700085649_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Le3c12e36d8903964/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Le3c12e36d8903964/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=t61S0dbZrTQ",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:39:01.697Z",
+    "updatedAt": "2026-12-01T08:39:01.697Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "8ce0f434065b6a305a9c0734ec3c1cb01bb460c4edeef7a4522c23081253ae05",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Le3c12e36d8903964/primary-v1.webm",
+          "poster": "assets/published/works/SG-Le3c12e36d8903964/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001232",
+    "title": "早起的鳥兒",
+    "publishDate": "2020-01-12",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1578775149_2219249264582973528_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "鳥"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "早起的鳥兒有蟲吃\n那早起的蟲兒呢？\n被鳥吃？\n才不是呢\n是⋯可以先躲好！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Le3f568af499239aa/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:09:05.652Z",
+    "updatedAt": "2026-12-01T08:09:05.652Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "af8d23759061446d10fac7752e2e6e43e80dccee3d2734a554508568ff071488",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Le3f568af499239aa/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001233",
+    "title": "明天到底要吃什麼呢？",
+    "publishDate": "2020-02-08",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1581099753_2238749453886576258_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "你是否總在夜深人靜\n想著某些困擾的事\n就算冒出天使與魔鬼\n二擇一的選項\n就算是魔鬼打敗了天使\n又或是天使戰勝了魔鬼\n這問題依舊無解\n魔鬼又冒出了魔鬼2號\n天使也飛來了天使2號\n問題與困擾又回到了原點⋯\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n.\n\n明天到底要吃什麼呢？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Le538438fe09f56a5/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:22:37.032Z",
+    "updatedAt": "2026-12-01T08:22:37.032Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "b8fb827d24017493035c657b635c4f8d8d87e1866c61038e2eace84d06b293d3",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Le538438fe09f56a5/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001234",
+    "title": "鼠蓋",
+    "publishDate": "2020-01-24",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579861510_2228362320059344692_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "鼠蓋！好像比較好聽欸\n新年快樂！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lebb2457953dcde69/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:15:06.283Z",
+    "updatedAt": "2026-12-01T08:15:06.283Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a33331c627322ac32ff3d3b37d1a8c8f47ec634cce5854d9b9cb92c6b87c6666",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lebb2457953dcde69/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001235",
+    "title": "幾點",
+    "publishDate": "2020-01-25",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579884344_2228553859201151982_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "到底幾點才能睡⋯\n你們都到幾點呢？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lef692e415de4fde1/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:15:27.212Z",
+    "updatedAt": "2026-12-01T08:15:27.212Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "6e09b155a56cc219ab41412c7c58f44dd2a3721bef35769f4f6f85d0d53c14c9",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lef692e415de4fde1/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001236",
+    "title": "身體的誠實",
+    "publishDate": "2020-01-28",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580215722_2231333660553255988_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "其實身體的誠實\n遠遠超過你的想像",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf4b5468e16e274d5/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:17:01.381Z",
+    "updatedAt": "2026-12-01T08:17:01.381Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "020b9903b9f1ad2de03152c56387bb1bb3cb6294ac94f37406b8dcec7d4beaca",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf4b5468e16e274d5/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001237",
+    "title": "我不會彈鋼琴但我想",
+    "publishDate": "2020-03-06",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1583501841_2258893247254831570_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "我彈的這首曲名字叫\n「我不會彈鋼琴但我想」\nXDD",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf7c169bcdf58f3ef/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lf7c169bcdf58f3ef/poster-v1.webp",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:36:40.937Z",
+    "updatedAt": "2026-12-01T08:36:40.937Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "cefd15e082f76c817f68fd8ce06398d2838dbc06b11a8f12013e948de49d09d5",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf7c169bcdf58f3ef/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lf7c169bcdf58f3ef/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001238",
+    "title": "人傳人",
+    "publishDate": "2020-01-23",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579709833_2227089959678958085_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "只要是人傳人\n我都覺得可怕\n包括訊息與來路不明的資訊",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf7f2a11a0619c062/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:13:34.701Z",
+    "updatedAt": "2026-12-01T08:13:34.701Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "69c392905806b8b505556df0c3f72796220821767ae96ee2fddfcc0914246c64",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf7f2a11a0619c062/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001239",
+    "title": "轉一轉",
+    "publishDate": "2019-08-22",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1566452736_2115881368285332211_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "轉一轉舔一舔再泡一泡",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf9f72387f20e4ee7/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T07:43:44.442Z",
+    "updatedAt": "2026-12-01T07:43:44.442Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "4c2aba28ce220f9ff2cc14b38c14f3c3a4a0bc2fd3090ef968740638e3369c06",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf9f72387f20e4ee7/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001240",
+    "title": "假咳",
+    "publishDate": "2020-03-17",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584452912_2266877787659160790_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "之前都會習慣用假咳\n來提醒陌生人\n借過、這邊有人、注意\n但現在⋯\n就算輕輕的被口水嚥到\n輕咳一聲就會收到\n四面八方的注目禮\n\nBtw\n我今天看到一個阿罵\n很大方的不撇頭\n也不用手肘遮著\n直接往購物推車上\n她可愛的孫子的頭頂咳x3\n聲音又大又響\n孫子也是噴好噴滿的狀態\n當然她也收到了不少的\n注目禮（包括我的）\n但阿罵就是沒事的走掉了",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf46da4fe4c139373/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:26:44.478Z",
+    "updatedAt": "2026-12-13T10:26:44.478Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "902f8b5504efd56f22ce8ec120aab36219f17909b7a894d80e14f96f7a82c027",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf46da4fe4c139373/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001241",
+    "title": "歡樂氣氛",
+    "publishDate": "2020-01-27",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1580129780_2230612730738872714_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "cat"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "只剩下電視上的\n歡樂氣氛還撐著",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf72fae99696c0ab5/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:16:37.898Z",
+    "updatedAt": "2026-12-01T08:16:37.898Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a190de4e62cc0256217484022761e14475ad940a86633fca8f6dd4ed8364025c",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf72fae99696c0ab5/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001242",
+    "title": "我痠！",
+    "publishDate": "2020-01-25",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579953917_2229137484894492162_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "nobody",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf162fb7716f7f228/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:15:47.585Z",
+    "updatedAt": "2026-12-01T08:15:47.585Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c185ca2b28effeb8f87ebbdae32c77c52e4d2d88f993658d841672f01bf2e90b",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf162fb7716f7f228/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001243",
+    "title": "酸民",
+    "publishDate": "2020-03-13",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584105236_2263945990226882379_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "每次看到網路上的\n酸言酸語或憤怒暴走的言論\n我都會想到這畫面\n\n明明路上的人看起來\n大家都很友善啊",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf842f82366a09f01/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lf842f82366a09f01/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=PEaOg8tjhRg",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:25:13.141Z",
+    "updatedAt": "2026-12-13T10:25:13.142Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "bd4ee58b36198487e15abf6bef49cb06e74922163c0a6cd45d12f94ff5dca2da",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf842f82366a09f01/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lf842f82366a09f01/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001244",
+    "title": "心裡話",
+    "publishDate": "2020-03-14",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1584192104_2264689977254639361_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "Shi-Gai"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "那句心裡話\n我始終說不出口⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf2140de497231d70/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-13T10:25:49.586Z",
+    "updatedAt": "2026-12-13T10:25:49.586Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "3264ab69cb480c5c2ec7f2f41be85facf393116c2ad12998aa51cec39b6d6fce",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf2140de497231d70/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001245",
+    "title": "兩倍速",
+    "publishDate": "2020-02-18",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1582033304_2246580650018951004_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "我開始了解為什麼\n大家都要用兩倍速\n去看影片了⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf9913ad26ae8ff7a/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:25:36.286Z",
+    "updatedAt": "2026-12-01T08:25:36.286Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "246fe1017f20a1612acd04b2c2de3e88b58a7512c2c6a3783e568d26386f7b01",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf9913ad26ae8ff7a/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001246",
+    "title": "走心",
+    "publishDate": "2020-03-02",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1583152876_2255972298314367308_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人",
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "走囉⋯⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lf231354ee2eebb70/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:35:09.473Z",
+    "updatedAt": "2026-12-01T08:35:09.473Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "d60b8167f6ac860217b76526e27c93d0307c982b8103d22e589043ea5d8745f5",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lf231354ee2eebb70/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001247",
+    "title": "你們在幹嘛？",
+    "publishDate": "2020-01-19",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1579419519_2224654628623045210_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "嘻～\n你們在幹嘛？\n（讓我問一下，我想問）",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lfdf45d878fd6ca32/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:12:05.950Z",
+    "updatedAt": "2026-12-01T08:12:05.950Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "15e5a4247337dd64f748c6fb1660e856c835c09a9063173dcf087916f752703f",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lfdf45d878fd6ca32/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001248",
+    "title": "甚麼事都沒做",
+    "publishDate": "2020-01-01",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1577885132_2211783256074965109_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞",
+      "nobody"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "今天的日期很特別！\n紀念一下！\n今天什麼都沒做的舉手！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lfee06c92a5a6f285/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2026-12-01T08:06:38.025Z",
+    "updatedAt": "2026-12-01T08:06:38.025Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "66d1e1f0eeffead20caa8483c2f0aeb07de76f7e463efd2edb4be2134faf0093",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lfee06c92a5a6f285/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
   }
 ]

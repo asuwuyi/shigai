@@ -156,7 +156,9 @@ function applyScrollMenus() {
       if (!button.querySelector(".scroll-menu-icon")) {
         button.replaceChildren(document.createTextNode(open ? "×" : "☰"));
         const icon = document.createElement("img"); icon.className = "scroll-menu-icon"; icon.alt = ""; icon.setAttribute("aria-hidden", "true");
-        icon.addEventListener("load", () => button.classList.add("has-scroll-icon"));
+        // Reserve the final icon geometry before loading; never paint legacy bars.
+        button.classList.add("has-scroll-icon"); icon.style.visibility = "hidden";
+        icon.addEventListener("load", () => { icon.style.visibility = ""; });
         icon.addEventListener("error", () => { button.classList.remove("has-scroll-icon"); icon.remove(); });
         button.append(icon);
       }
@@ -234,8 +236,8 @@ applyWebsiteButtonAssets();
 window.dispatchEvent(new Event("shigai:site-chrome-ready"));
 }
 
-renderSiteChrome();
-window.ShiGaiWebsiteSettings
+// Build navigation once, using the resolved author settings.
+Promise.resolve(window.ShiGaiWebsiteSettings)
   .then((settings) => {
     const incoming = settings?.websiteBrand || {};
     siteBrand = {
@@ -264,7 +266,7 @@ window.ShiGaiWebsiteSettings
     }
     renderSiteChrome();
   })
-  .catch(() => {});
+  .catch(() => renderSiteChrome());
 
 document.addEventListener("click", (event) => {
   const link = event.target.closest?.("a[href]");
