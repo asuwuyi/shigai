@@ -332,12 +332,12 @@ function galleryUrl() {
   galleryQuery.delete("id");
   galleryQuery.delete("pageSize");
   const suffix = galleryQuery.toString();
-  return `works.html${suffix ? `?${suffix}` : ""}`;
+  const href=`works.html${suffix ? `?${suffix}` : ""}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 function workUrl(id) {
   const workQuery = new URLSearchParams(query);
   workQuery.set("id", id);
-  return `work.html?${workQuery.toString()}`;
+  const href=`work.html?${workQuery.toString()}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 function showWorkWithoutReload(id, { push = true, reveal = false } = {}) {
   const work = loadedWorks.find((item) => item.id === id);

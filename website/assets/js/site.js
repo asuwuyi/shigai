@@ -20,6 +20,7 @@ const siteLinks = [
 function siteHref(href) {
   const url = new URL(href, siteWebsiteRoot);
   if (siteReviewMode) url.searchParams.set("review", "1");
+  if(window.ShiGaiRoutes)return window.ShiGaiRoutes.href(url.href);
   return new URL("./", location.href).href === siteWebsiteRoot.href ? `${url.pathname.slice(siteWebsiteRoot.pathname.length)}${url.search}${url.hash}` : url.href;
 }
 
@@ -87,7 +88,7 @@ function brandIconSource() {
 }
 function siteAssetSource(source) { return typeof source === "string" && source.startsWith("assets/") && !source.split("/").includes("..") ? new URL(`../${source}`, siteWebsiteRoot).href : ""; }
 function siteChromeLinks(href) {
-  return [siteHeader, siteFooter].flatMap((root) => root ? [...root.querySelectorAll(`a[href^="${href}"]`)] : []);
+  return [siteHeader, siteFooter].flatMap((root) => root ? [...root.querySelectorAll("a[href]")].filter(link=>link.getAttribute("href")?.startsWith(href)||window.ShiGaiRoutes?.page(link.href)===href) : []);
 }
 function allSiteNavigationLinks(id, href) {
   return [...new Set([...siteChromeLinks(href), ...document.querySelectorAll(`[data-site-nav="${id}"]`)])];
@@ -272,7 +273,7 @@ document.addEventListener("click", (event) => {
   const link = event.target.closest?.("a[href]");
   if (!link) return;
   let destination = "";
-  try { destination = new URL(link.href, document.baseURI).pathname.split("/").pop() || "index.html"; } catch { return; }
+  try { destination = window.ShiGaiRoutes?.page(link.href) || new URL(link.href, document.baseURI).pathname.split("/").pop() || "index.html"; } catch { return; }
   trackSiteEvent("navigation_click", { from_page: sitePage, destination });
 });
 

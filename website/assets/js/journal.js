@@ -65,8 +65,8 @@
     next.disabled = index === 0;
     pageStatus.textContent = `${index + 1} / ${journalWorks.length}`;
     previous.textContent = copy.previousLabel; next.textContent = copy.nextLabel;
-    previous.onclick = () => location.href = `journal.html?id=${encodeURIComponent(journalWorks[index + 1].id)}`;
-    next.onclick = () => location.href = `journal.html?id=${encodeURIComponent(journalWorks[index - 1].id)}`;
+    previous.onclick = () => location.href = window.ShiGaiRoutes?.href(`journal.html?id=${encodeURIComponent(journalWorks[index + 1].id)}`)||`journal.html?id=${encodeURIComponent(journalWorks[index + 1].id)}`;
+    next.onclick = () => location.href = window.ShiGaiRoutes?.href(`journal.html?id=${encodeURIComponent(journalWorks[index - 1].id)}`)||`journal.html?id=${encodeURIComponent(journalWorks[index - 1].id)}`;
   }
   function setPage(page) {
     const totalPages = Math.max(1, Math.ceil(journalWorks.length / pageSize));

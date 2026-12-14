@@ -6,11 +6,13 @@
   const websiteRoot = new URL("../../", scriptUrl);
   const settingsUrl = new URL("../../../database/website/settings.json", scriptUrl);
   const embedded = window.parent !== window && new URLSearchParams(location.search).get("embed") === "home";
-  const preferenceName = "shigai_analytics_consent";
+  const cleanProduction=websiteRoot.href==="https://shi-gai.com/website/";
+  const preferencePath=cleanProduction?"/":websiteRoot.pathname;
+  const preferenceName = cleanProduction ? "shigai_analytics_consent_prod" : "shigai_analytics_consent";
   const preferenceAge = 180 * 24 * 60 * 60;
   const onceKeys = new Set();
   let configured = false, loaded = false, containerId = "", choice = "unknown", preferences;
-  const channel = typeof window.BroadcastChannel === "function" ? new window.BroadcastChannel("shigai-consent:" + websiteRoot.pathname) : null;
+  const channel = typeof window.BroadcastChannel === "function" ? new window.BroadcastChannel("shigai-consent:" + (cleanProduction?"production":websiteRoot.pathname)) : null;
   function readChoice() {
     try {
       const match = document.cookie.split(";").map(value => value.trim()).find(value => value.startsWith(preferenceName + "="));
@@ -21,7 +23,7 @@
   }
   function remember(value) {
     // A device preference only, never CMS content or a generated visitor identifier.
-    try { document.cookie = `${preferenceName}=v1.${value}.${Date.now()}; Max-Age=${preferenceAge}; Path=${websiteRoot.pathname}; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`; } catch { /* Page-only choice if storage is blocked. */ }
+    try { document.cookie = `${preferenceName}=v1.${value}.${Date.now()}; Max-Age=${preferenceAge}; Path=${preferencePath}; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`; } catch { /* Page-only choice if storage is blocked. */ }
   }
   function isEnabled() {
     if (embedded) { try { return window.parent.ShiGaiAnalytics?.isEnabled() === true; } catch { return false; } }
@@ -53,6 +55,7 @@
     consentCommand("default", "denied");
     consentCommand("update", "granted");
     (window.dataLayer ||= []).push({ "gtm.start": Date.now(), event: "gtm.js" });
+    (window.dataLayer ||= []).push({event:"shigai_page_view"});
     const script = document.createElement("script"); script.async = true; script.dataset.shigaiGtm = containerId;
     script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(containerId)}`; document.head.append(script);
   }

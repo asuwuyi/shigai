@@ -97,7 +97,8 @@ function handleCorridorInteraction(event) {
     renderWorksCorridor(publishedCorridorScenes, interaction.target);
     return;
   }
-  const route = window.ShiGaiSceneInteraction.route(interaction);
+  const originalRoute = window.ShiGaiSceneInteraction.route(interaction);
+  const route = window.ShiGaiRoutes?.href(originalRoute)||originalRoute;
   if (!route) return;
   if (interaction.openMode === "new-tab") {
     const opened = window.open(route, "_blank");
@@ -214,7 +215,7 @@ function detailUrl(work) {
   const query = galleryQuery();
   query.set("pageSize", String(state.pageSize));
   query.set("id", work.id);
-  return `work.html?${query.toString()}`;
+  const href=`work.html?${query.toString()}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 
 function workGallerySize(work) {
@@ -421,7 +422,7 @@ function goToPage(nextPage) {
   const pageCount = Math.max(1, Math.ceil(state.filteredWorks.length / state.pageSize));
   state.page = Math.min(pageCount, Math.max(1, nextPage));
   const query = galleryQuery();
-  history.replaceState(null, "", `works.html${query.toString() ? `?${query}` : ""}`);
+  const href=`works.html${query.toString() ? `?${query}` : ""}`;history.replaceState(null, "", window.ShiGaiRoutes?.href(href)||href);
   renderWorks();
   elements.grid.scrollIntoView({ behavior: "smooth", block: "start" });
 }

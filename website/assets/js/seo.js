@@ -4,7 +4,7 @@
  const script=document.currentScript,root=new URL('../../',script.src);
  // Test, candidate, local and alternate hosts retain their existing isolation.
  if(root.origin!=='https://shi-gai.com'||root.pathname!=='/website/')return;
- const page=location.pathname.slice(root.pathname.length);
+ const page=window.ShiGaiRoutes?.page()||location.pathname.slice(root.pathname.length);
  if(!['work.html','journal.html'].includes(page))return;
  const setCanonical=id=>{
   if(page==='work.html'&&!/^SG-\d{6}$/.test(id||''))return;
@@ -12,7 +12,7 @@
   if(/^SG-\d{6}$/.test(id||''))canonical.searchParams.set('id',id);
   let link=document.head.querySelector('link[rel="canonical"]');
   if(!link){link=document.createElement('link');link.rel='canonical';document.head.append(link);}
-  link.href=canonical.href;
+  link.href=window.ShiGaiRoutes?.href(canonical.href)||canonical.href;
  };
  window.ShiGaiSeo=Object.freeze({work:id=>{if(page==='work.html')setCanonical(id);}});
  setCanonical(new URLSearchParams(location.search).get('id'));

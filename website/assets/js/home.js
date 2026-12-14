@@ -239,7 +239,8 @@ function interactionFromNode(node) {
   });
 }
 function openInteractionRoute(interaction) {
-  const route = sceneInteraction?.route(interaction);
+  const originalRoute = sceneInteraction?.route(interaction);
+  const route = window.ShiGaiRoutes?.href(originalRoute)||originalRoute;
   if (!route) return;
   if (interaction.openMode === "new-tab") {
     const opened = window.open(route, "_blank");
@@ -838,7 +839,8 @@ function renderWelcomeLogo(value) {
   if (interactive) control.addEventListener("click", () => {
     dismiss();
     if (interaction.action === "scene") { renderWorldEntranceScene(activeWorldEntranceScenes, interaction.target); return; }
-    const route = sceneInteraction.route(interaction);
+    const originalRoute = sceneInteraction.route(interaction);
+  const route = window.ShiGaiRoutes?.href(originalRoute)||originalRoute;
     if (!route) return;
     if (interaction.openMode === "new-tab") window.open(route, "_blank", "noopener"); else window.location.assign(route);
   }, { once: true });
