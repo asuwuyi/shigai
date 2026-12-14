@@ -272,6 +272,7 @@ function activateMobileCorridorPanel(target, work, { push = true } = {}) {
   activeWorkId = work.id;
   query.set("id", work.id);
   document.title = `${work.title || work.id} · Shi-Gai`;
+  window.ShiGaiSeo?.work(work.id);
   const works = filteredWorks(loadedWorks);
   const index = works.findIndex((item) => item.id === work.id);
   const hasNavigation = works.length > 1;
@@ -331,12 +332,12 @@ function galleryUrl() {
   galleryQuery.delete("id");
   galleryQuery.delete("pageSize");
   const suffix = galleryQuery.toString();
-  return `works.html${suffix ? `?${suffix}` : ""}`;
+  const href=`works.html${suffix ? `?${suffix}` : ""}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 function workUrl(id) {
   const workQuery = new URLSearchParams(query);
   workQuery.set("id", id);
-  return `work.html?${workQuery.toString()}`;
+  const href=`work.html?${workQuery.toString()}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 function showWorkWithoutReload(id, { push = true, reveal = false } = {}) {
   const work = loadedWorks.find((item) => item.id === id);
@@ -447,6 +448,7 @@ function createMedia(work) {
 function renderWork(work, works, { preserveCorridor = false } = {}) {
   window.ShiGaiAnalytics?.track("view_work", { work_id: work.id, work_type: work.type || "unknown" });
   document.title = `${work.title || work.id} · Shi-Gai`;
+  window.ShiGaiSeo?.work(work.id);
   elements.id.textContent = work.id; elements.title.textContent = work.title || ""; elements.title.hidden = !String(work.title || "").trim();
   elements.description.textContent = work.description || ""; elements.description.hidden = !work.description;
   elements.content.classList.toggle("is-long-description", hasLongWorkDescription(work.description));

@@ -1,3 +1,4 @@
+function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLanguage.bind(node,value);else node.textContent=value;}
 (function journalPage() {
   let copy = { eyebrow: "SHI-GAI JOURNAL", title: "最近發生的事", intro: "創作、角色與日常留下來的片段。", readLabel: "閱讀這篇 →", workLabel: "查看作品 →", previousLabel: "← 上一篇", nextLabel: "下一篇 →", undatedLabel: "日期未定", emptyTitle: "日誌正在整理中。", emptyBody: "下一篇故事很快就會來到這裡。", errorTitle: "暫時無法載入日誌。", errorBody: "請稍後再試一次。" };
   const settingsReady = window.ShiGaiWebsiteSettings?.then((settings) => {
@@ -7,8 +8,8 @@
     document.getElementById("journalTitle").textContent = copy.title;
     window.ShiGaiVisualText?.apply(document.getElementById("journalTitle"), copy.title, settings?.websiteBrand?.visualTitles?.journal);
     document.getElementById("journalIntro").textContent = copy.intro;
-    empty.querySelector("h2").textContent = copy.emptyTitle; empty.querySelector("p").textContent = copy.emptyBody;
-    error.querySelector("h2").textContent = copy.errorTitle; error.querySelector("p").textContent = copy.errorBody;
+    bindPageNotice(empty.querySelector("h2"), copy.emptyTitle); bindPageNotice(empty.querySelector("p"), copy.emptyBody);
+    bindPageNotice(error.querySelector("h2"), copy.errorTitle); bindPageNotice(error.querySelector("p"), copy.errorBody);
   }) || Promise.resolve();
   const entriesRoot = document.getElementById("journalEntries");
   const empty = document.getElementById("journalEmpty");
@@ -65,8 +66,8 @@
     next.disabled = index === 0;
     pageStatus.textContent = `${index + 1} / ${journalWorks.length}`;
     previous.textContent = copy.previousLabel; next.textContent = copy.nextLabel;
-    previous.onclick = () => location.href = `journal.html?id=${encodeURIComponent(journalWorks[index + 1].id)}`;
-    next.onclick = () => location.href = `journal.html?id=${encodeURIComponent(journalWorks[index - 1].id)}`;
+    previous.onclick = () => location.href = window.ShiGaiRoutes?.href(`journal.html?id=${encodeURIComponent(journalWorks[index + 1].id)}`)||`journal.html?id=${encodeURIComponent(journalWorks[index + 1].id)}`;
+    next.onclick = () => location.href = window.ShiGaiRoutes?.href(`journal.html?id=${encodeURIComponent(journalWorks[index - 1].id)}`)||`journal.html?id=${encodeURIComponent(journalWorks[index - 1].id)}`;
   }
   function setPage(page) {
     const totalPages = Math.max(1, Math.ceil(journalWorks.length / pageSize));

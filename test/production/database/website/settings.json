@@ -2,7 +2,7 @@
   "websiteBrand": {
     "discovery": {
       "guideEnabled": true,
-      "guideText": "點居民聊聊，也可以從右上角探索。",
+      "guideText": "點居民聊天，或開啟右上角選單。",
       "scrollLabel": "往下探索 ↓",
       "dismissLabel": "知道了",
       "skipWelcome": true,
@@ -213,10 +213,10 @@
       "previousLabel": "← 上一篇",
       "nextLabel": "下一篇 →",
       "undatedLabel": "日期未定",
-      "emptyTitle": "日誌正在整理中。",
-      "emptyBody": "下一篇故事很快就會來到這裡。",
-      "errorTitle": "暫時無法載入日誌。",
-      "errorBody": "請稍後再試一次。"
+      "emptyTitle": "尚無日誌。",
+      "emptyBody": "稍後再來看看。",
+      "errorTitle": "日誌載入失敗。",
+      "errorBody": "請稍後再試。"
     },
     "works": {
       "archiveLabel": "SHI-GAI ARCHIVE",
@@ -233,12 +233,12 @@
       "previousPage": "← 上一頁",
       "nextPage": "下一頁 →",
       "lastPage": "最後一頁",
-      "emptyTitle": "作品正在創作中。",
-      "emptyBody": "很快就會有新的故事來這裡報到。",
-      "noResultsTitle": "沒有符合條件的作品。",
-      "noResultsBody": "試試看不同的搜尋或篩選條件。",
-      "errorTitle": "作品資料暫時無法載入。",
-      "errorBody": "請確認網站是透過本機或網站伺服器開啟。"
+      "emptyTitle": "尚無作品。",
+      "emptyBody": "稍後再來看看。",
+      "noResultsTitle": "找不到作品。",
+      "noResultsBody": "試試其他關鍵字或篩選。",
+      "errorTitle": "作品載入失敗。",
+      "errorBody": "請重新整理後再試。"
     },
     "characters": {
       "pageTitle": "角色 Characters",
@@ -249,11 +249,11 @@
       "workCountLabel": "{count} 件作品",
       "viewLabel": "查看 {name} 的角色詳細頁",
       "emptyTitle": "No Characters",
-      "emptyBody": "角色很快就會來這裡報到。",
-      "noResultsTitle": "找不到符合的角色。",
-      "noResultsBody": "試試看其他角色名稱。",
-      "errorTitle": "角色資料暫時無法載入。",
-      "errorBody": "請確認網站是透過本機或網站伺服器開啟。"
+      "emptyBody": "尚無角色。",
+      "noResultsTitle": "找不到角色。",
+      "noResultsBody": "換個名稱試試。",
+      "errorTitle": "角色載入失敗。",
+      "errorBody": "請重新整理後再試。"
     },
     "games": {
       "eyebrow": "SHI-GAI PLAYROOM",
@@ -285,15 +285,15 @@
       "footerNavigationLabel": "頁尾導覽"
     },
     "privacy": {
-      "title": "讓我們知道這個世界有人來過",
-      "description": "是否允許使用 Google Analytics 統計瀏覽與互動？拒絕也能正常看作品、探索與玩遊戲。",
+      "title": "允許瀏覽統計？",
+      "description": "使用 Google Analytics；拒絕仍可瀏覽。",
       "acceptLabel": "同意",
       "rejectLabel": "拒絕",
-      "settingsLabel": "隱私與統計",
-      "policyLabel": "統計與隱私說明",
+      "settingsLabel": "隱私設定",
+      "policyLabel": "詳細說明",
       "closeLabel": "關閉",
-      "disabledDescription": "這個網站目前未啟用統計。你的選擇不會讓停用的追蹤自行開啟。",
-      "policyBody": "同意後，Google Analytics 會接收瀏覽頁面、裝置與瀏覽器資訊，以及作品入口、首頁區塊與遊戲互動等資料，協助我們了解網站的使用狀況；Google 可能設定分析 Cookie。\n未選擇或拒絕時，本版網站不載入 Google 統計，也不補傳同意前的操作。廣告用途的同意維持關閉。\n我們僅用必要的偏好 Cookie 記住你的選擇 180 天，不用它建立訪客身分。你可以隨時在「隱私與統計」更改選擇；撤回時會清除本網站可存取的 Google 分析 Cookie 並重新載入，停止後續追蹤，已送出的資料不會因此自動刪除。\n這個選擇針對 Google 統計，不代表第三方影片或外部網站也已被停用；那些服務可能有自己的資料處理方式。"
+      "disabledDescription": "目前未啟用統計。",
+      "policyBody": "同意後，Google Analytics 會收集瀏覽、互動、裝置與瀏覽器資料，並可能使用分析 Cookie。\n未同意時不載入統計，也不補傳先前操作；廣告用途維持關閉。\n必要偏好 Cookie 會記住選擇 180 天，不用來辨識訪客。\n可隨時從頁尾更改選擇。撤回同意會清除可存取的分析 Cookie 並重新載入；已傳送的資料不會自動刪除。\n第三方影片與外部網站另依各自的隱私政策。"
     },
     "home": {
       "latestJournal": {
