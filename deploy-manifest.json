@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "releaseTarget": "production",
-  "createdAt": "2026-12-14T12:28:37.999Z",
+  "createdAt": "2026-12-14T12:51:29.416Z",
   "entry": "website/index.html",
   "counts": {
     "works": 1226,
@@ -11,10 +11,10 @@
     "scenes": 3,
     "games": 0,
     "spotDifferenceLevels": 0,
-    "assets": 1402,
-    "files": 1554
+    "assets": 1403,
+    "files": 1555
   },
-  "bytes": 186677175,
+  "bytes": 186764254,
   "imageDelivery": [
     {
       "preset": "lossless-animation-v1",
@@ -1420,6 +1420,7 @@
     "assets/scenes/media/weather-20261022-10.webp",
     "assets/scenes/media/weather-20261022-11.webp",
     "assets/scenes/media/weather-20261022-12.webp",
+    "assets/site/brand/brand-icon-1797252654121.jpg",
     "assets/site/brand/home-fish-fossil-20261015-v1.webp",
     "assets/site/brand/social-legacy/behance.svg",
     "assets/site/brand/social-legacy/email.svg",
