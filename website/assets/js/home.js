@@ -1,3 +1,4 @@
+const bindHomeNotice = (node, value, values) => { if(window.ShiGaiLanguage) window.ShiGaiLanguage.bind(node, value, values); else if(node) node.textContent = String(value).replace(/\{(\w+)\}/g, (m,k)=>values?.[k] ?? m); };
 // Shi-Gai Home v1. This page only reads Website export JSON.
 const homeElements = {
   worldSceneRender: document.querySelector("[data-world-scene-render]"),
@@ -74,12 +75,12 @@ let activeBackdropRole = 'weather';
 let welcomeShownForVisit = false;
 let removeWelcomeOverlay = null;
 const homeLoadingStartedAt = performance.now();
-function setHomeLoadingProgress(value, message = "") {
+function setHomeLoadingProgress(value, message = "", values) {
   const progress = Math.max(0, Math.min(100, Math.round(Number(value) || 0)));
   homeElements.loading?.style.setProperty("--home-loading-progress", `${progress}%`);
   if (homeElements.loadingBar) homeElements.loadingBar.style.width = `${progress}%`;
   if (homeElements.loadingPercent) homeElements.loadingPercent.textContent = `${progress}%`;
-  if (message && homeElements.loadingStatus) homeElements.loadingStatus.textContent = message;
+  if (message && homeElements.loadingStatus) bindHomeNotice(homeElements.loadingStatus, message, values);
 }
 function finishHomeLoading() {
   setHomeLoadingProgress(100, "訊號接收完成");
@@ -99,23 +100,23 @@ function showNoMatchingHomeScene(settings) {
   container.replaceChildren();container.removeAttribute('data-scene-id');
   activeWorldEntranceSceneId='';activeMobileViewport=null;activeMobileCoverage=Promise.resolve();
   const panel=document.createElement('div');panel.className='home-scene-unavailable';panel.setAttribute('role','status');
-  const title=document.createElement('h1');title.textContent='這個時段，場景正在休息';
-  const text=document.createElement('p');text.textContent='目前沒有符合時段的場景，可以從右上角選單繼續逛逛。';panel.append(title,text);
+  const title=document.createElement('h1');bindHomeNotice(title, "這個時段，場景正在休息");
+  const text=document.createElement('p');bindHomeNotice(text, "目前沒有符合時段的場景，可以從右上角選單繼續逛逛。");panel.append(title,text);
   if(['127.0.0.1','localhost','[::1]'].includes(location.hostname)){
-    const hint=document.createElement('p');hint.className='home-scene-unavailable-hint';hint.textContent='本機預覽：請在 Studio 啟用適用目前時段的首頁場景，或設定一個備用場景。';panel.append(hint);
+    const hint=document.createElement('p');hint.className='home-scene-unavailable-hint';bindHomeNotice(hint, "本機預覽：請在 Studio 啟用適用目前時段的首頁場景，或設定一個備用場景。");panel.append(hint);
   }
   const links=document.createElement('div');links.className='home-scene-unavailable-links';
   for(const [id,label,path]of [['works','看看作品','works.html'],['games','玩個遊戲','games.html']]){
     const brand=settings?.websiteBrand;if(brand?.pages?.[id]===false||brand?.controls?.[id+'Navigation']===false)continue;
-    const link=document.createElement('a');link.href=path;link.textContent=label;links.append(link);
+    const link=document.createElement('a');link.href=path;bindHomeNotice(link,label);links.append(link);
   }
-  const retry=document.createElement('a');retry.href=location.href;retry.textContent='重新查看';links.append(retry);panel.append(links);container.append(panel);
+  const retry=document.createElement('a');retry.href=location.href;bindHomeNotice(retry, "重新查看");links.append(retry);panel.append(links);container.append(panel);
 }
 const failedHomeSceneMedia = new Set();
 function failHomeLoading() {
-  if (homeElements.loadingStatus) homeElements.loadingStatus.textContent = "部分場景素材載入失敗，請重試";
+  if (homeElements.loadingStatus) bindHomeNotice(homeElements.loadingStatus, "部分場景素材載入失敗，請重試");
   homeElements.loading?.classList.add("has-error");
-  if (homeElements.loadingRetry) { homeElements.loadingRetry.hidden = false; homeElements.loadingRetry.textContent = "重試載入"; }
+  if (homeElements.loadingRetry) { homeElements.loadingRetry.hidden = false; bindHomeNotice(homeElements.loadingRetry, "重試載入"); }
 }
 function waitForCriticalSceneMedia() {
   const critical = [...(homeElements.worldSceneRender?.querySelectorAll(".scene-render-object img, .scene-render-object video") || [])];
@@ -124,12 +125,12 @@ function waitForCriticalSceneMedia() {
   let completed = 0;
   const update = () => {
     completed += 1;
-    setHomeLoadingProgress(55 + (completed / critical.length) * 40, `正在接收場景 ${completed} / ${critical.length}`);
+    setHomeLoadingProgress(55 + (completed / critical.length) * 40, "正在接收場景 {completed} / {total}", { completed, total: critical.length });
   };
   return new Promise((resolve, reject) => {
     const cleanups = [];
     const timeout = window.setTimeout(() => {
-      if (!settled && homeElements.loadingStatus) homeElements.loadingStatus.textContent = "連線較慢，仍在載入場景…";
+      if (!settled && homeElements.loadingStatus) bindHomeNotice(homeElements.loadingStatus, "連線較慢，仍在載入場景…");
     }, 8000);
     let settled = false;
     function finish(error) {
@@ -846,7 +847,7 @@ function renderWelcomeLogo(value) {
   }, { once: true });
   control.append(media); overlay.append(control);
   const discovery=window.ShiGaiDiscoveryConfig||window.ShiGaiDiscovery.normalize();
-  if(discovery.skipWelcome){const skip=document.createElement('button');skip.type='button';skip.className='home-welcome-skip';skip.textContent=discovery.skipLabel;skip.addEventListener('click',event=>{event.stopPropagation();dismiss();},{once:true});overlay.append(skip);}
+  if(discovery.skipWelcome){const skip=document.createElement('button');skip.type='button';skip.className='home-welcome-skip';bindHomeNotice(skip,discovery.skipLabel);skip.addEventListener('click',event=>{event.stopPropagation();dismiss();},{once:true});overlay.append(skip);}
   document.body.append(overlay);
   if (video) { media.addEventListener("error", dismiss, { once: true }); media.play().catch(dismiss); }
   durationTimer = window.setTimeout(dismiss, Math.max(.5, Math.min(30, Number(welcome.duration) || 3)) * 1000);
@@ -891,7 +892,7 @@ enableMobileSceneViewport();
 homeElements.loadingRetry?.addEventListener("click", async () => {
   homeElements.loadingRetry.hidden = true;
   homeElements.loading?.classList.remove("has-error");
-  if (homeElements.loadingStatus) homeElements.loadingStatus.textContent = "正在重試場景素材…";
+  if (homeElements.loadingStatus) bindHomeNotice(homeElements.loadingStatus, "正在重試場景素材…");
   if (!homeElements.worldSceneRender?.querySelector(".scene-render-object")) { await loadHome(); return; }
   // Keep the Scene and successful media intact; only retry actual failures.
   for (const media of failedHomeSceneMedia) {

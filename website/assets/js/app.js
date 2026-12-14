@@ -1,3 +1,4 @@
+function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLanguage.bind(node,value);else node.textContent=value;}
 // Shi-Gai Works Gallery data reader.
 const desktopWorksPerPage = 50;
 const mobileWorksPerPage = 24;
@@ -178,8 +179,8 @@ function applyWorksCopy() {
   elements.clearFilters.textContent = copy.clearFilters;
   elements.firstPage.textContent = copy.firstPage; elements.previousPage.textContent = copy.previousPage;
   elements.nextPage.textContent = copy.nextPage; elements.lastPage.textContent = copy.lastPage;
-  elements.empty.querySelector("h2").textContent = copy.emptyTitle; elements.empty.querySelector("p").textContent = copy.emptyBody;
-  elements.error.querySelector("h2").textContent = copy.errorTitle; elements.error.querySelector("p").textContent = copy.errorBody;
+  bindPageNotice(elements.empty.querySelector("h2"), copy.emptyTitle); bindPageNotice(elements.empty.querySelector("p"), copy.emptyBody);
+  bindPageNotice(elements.error.querySelector("h2"), copy.errorTitle); bindPageNotice(elements.error.querySelector("p"), copy.errorBody);
 }
 
 function restoreFilters() {
@@ -333,8 +334,8 @@ function renderWorks() {
   syncPagination(pageCount);
   if (state.works.length && !state.filteredWorks.length) {
     elements.empty.hidden = false;
-    elements.empty.querySelector("h2").textContent = state.copy.noResultsTitle;
-    elements.empty.querySelector("p").textContent = state.copy.noResultsBody;
+    bindPageNotice(elements.empty.querySelector("h2"), state.copy.noResultsTitle);
+    bindPageNotice(elements.empty.querySelector("p"), state.copy.noResultsBody);
   }
   visibleWorks.forEach((work) => {
     const fragment = elements.template.content.cloneNode(true);
@@ -385,15 +386,14 @@ async function loadWebsiteData() {
   try {
     const optional=async name=>{try{const r=await fetch('../database/website/'+name+'.json',{priority:'low'});return r.ok?await r.json():[];}catch{return [];}};
     const optionalScenes=optional('scenes');
-    const [worksResponse,framesResponse,settings]=await Promise.all([fetch('../database/website/works.json'),fetch('../database/website/frames.json'),window.ShiGaiWebsiteSettings]);
+    const settingsReady=Promise.resolve(window.ShiGaiWebsiteSettings).then(settings=>{state.copy={...state.copy,...(settings?.websiteBrand?.works||{})};applyWorksCopy();return settings;});
+    const [worksResponse,framesResponse,settings]=await Promise.all([fetch('../database/website/works.json'),fetch('../database/website/frames.json'),settingsReady]);
     if(!worksResponse.ok)throw Error('Website export data could not be loaded.');
     const [works,frames]=await Promise.all([worksResponse.json(),framesResponse.ok?framesResponse.json():[]]);
     state.works=Array.isArray(works)?works:[];state.frames=Array.isArray(frames)?frames:[];
     state.characters=[...new Set(state.works.flatMap(w=>w.characters||[]))].map(name=>({name}));state.categories=[...new Set(state.works.map(w=>w.category).filter(Boolean))];
     let scenes=[];discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
     const controls = settings?.websiteBrand?.controls || {};
-    state.copy = { ...state.copy, ...(settings?.websiteBrand?.works || {}) };
-    applyWorksCopy();
     window.ShiGaiVisualText?.apply(document.querySelector(".works-menu-header strong"), state.copy.menuTitle, settings?.websiteBrand?.visualTitles?.works);
     const legacyPagination = settings?.websiteBrand?.works?.showSystemPagination !== false;
     function applyCorridorControls(scenes) {
@@ -474,4 +474,6 @@ mobileWorksQuery.addEventListener?.("change", () => {
 
 selectExhibitionWallpaper();
 renderSkeletons();
+bindPageNotice(elements.error.querySelector("h2"), state.copy.errorTitle);
+bindPageNotice(elements.error.querySelector("p"), state.copy.errorBody);
 loadWebsiteData();

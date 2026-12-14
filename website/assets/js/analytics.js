@@ -87,7 +87,7 @@
   function renderPreferences(brand) {
     const contract = window.ShiGaiConsentCopy;
     if (!contract || document.querySelector("[data-analytics-preferences]")) return;
-    const copy = Object.fromEntries(Object.entries(contract.defaults).map(([key, fallback]) => [key, typeof brand.privacy?.[key] === "string" && brand.privacy[key].trim() ? brand.privacy[key] : fallback]));
+    let copy = Object.fromEntries(Object.entries(contract.defaults).map(([key, fallback]) => [key, typeof brand.privacy?.[key] === "string" && brand.privacy[key].trim() ? brand.privacy[key] : fallback]));
     const stylesheet = document.createElement("link"); stylesheet.rel = "stylesheet"; stylesheet.href = new URL("../css/analytics-consent.css?v=consent-menu-20261017", scriptUrl).href; document.head.append(stylesheet);
     const host = document.createElement("aside"); host.className = "analytics-preferences"; host.dataset.analyticsPreferences = "";
     const panel = document.createElement("section"); panel.className = "analytics-preferences-panel"; panel.hidden = true; panel.setAttribute("aria-labelledby", "analytics-preferences-title");
@@ -118,6 +118,20 @@
     };
     preferences = { open() { panel.hidden = false; opener.setAttribute("aria-expanded", "true"); }, close() { const restore = panel.contains(document.activeElement); panel.hidden = true; opener.setAttribute("aria-expanded", "false"); if (restore) (returnFocus?.isConnected ? returnFocus : document.querySelector('.site-menu-toggle, .works-exhibition-menu-button, .characters-menu-button') || fallbackMenu?.querySelector("summary"))?.focus(); } };
     panel.addEventListener("keydown", event => { if (event.key === "Escape") { event.preventDefault(); preferences.close(); } });
+    function updateLanguage() {
+      const english = window.ShiGaiLanguage?.get() === "en";
+      copy = Object.fromEntries(Object.entries(contract.defaults).map(([key, fallback]) => {
+        const original = typeof brand.privacy?.[key] === "string" && brand.privacy[key].trim() ? brand.privacy[key] : fallback;
+        const standard = original === fallback || (key === "acceptLabel" && original === "同意") || (key === "rejectLabel" && original === "拒絕");
+        return [key, english ? brand.privacy?.english?.[key]?.trim() || (standard ? contract.englishDefaults[key] : original) : original];
+      }));
+      for (const [node, key] of [[title,"title"],[description,configured?"description":"disabledDescription"],[summary,"policyLabel"],[policy,"policyBody"],[accept,"acceptLabel"],[reject,"rejectLabel"],[close,"closeLabel"],[opener,"settingsLabel"]]) {
+        node.textContent = copy[key]; node.lang = /[\u3400-\u9fff]/.test(copy[key]) ? "zh-Hant" : "en";
+      }
+      panel.lang = english ? "en" : "zh-Hant";
+    }
+    updateLanguage(); window.addEventListener("shigai:notice-language", updateLanguage);
+    if (window.ShiGaiLanguage) panel.append(window.ShiGaiLanguage.control());
     panel.append(title, description, actions, details, close); host.append(panel); document.body.append(host);
     mountOpener(); window.addEventListener("shigai:site-chrome-ready", mountOpener);
     if (configured && choice === "unknown") preferences.open();

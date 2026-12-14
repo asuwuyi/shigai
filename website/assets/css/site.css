@@ -201,3 +201,10 @@ body[data-standalone-game] .site-privacy-footer .analytics-preferences-open{min-
 
 body[data-standalone-game]:not(.game-compact) .site-privacy-footer{position:fixed;bottom:0;left:0;width:100%;pointer-events:none;}
 body[data-standalone-game]:not(.game-compact) .site-privacy-footer button{pointer-events:auto;}
+
+/* Notice language is a device preference; it does not change authored content. */
+.site-privacy-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 16px; }
+.notice-language-control { pointer-events: auto; display: inline-flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 14px/1.5 system-ui, sans-serif; }
+.notice-language-control select { min-height: 44px; max-width: 100%; padding: 6px 10px; border: 1px solid #876942; border-radius: 10px; background: #fff4de; color: #382b21; font: inherit; }
+.notice-language-control select:focus-visible { outline: 3px solid #327585; outline-offset: 3px; }
+.analytics-preferences-panel > .notice-language-control { margin-bottom: 12px; }
