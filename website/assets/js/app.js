@@ -204,6 +204,8 @@ function galleryQuery() {
   return query;
 }
 
+function worksPageUrl(query){const href=`works.html${query.toString()?"?"+query:""}`;return window.ShiGaiRoutes?.href(href)||href;}
+
 function currentWorksPerPage() { return mobileWorksQuery.matches ? mobileWorksPerPage : desktopWorksPerPage; }
 function closeWorksMenu() {
   if (elements.browsePanel.contains(document.activeElement)) document.activeElement.blur();
@@ -313,7 +315,7 @@ function syncPagination(pageCount) {
 }
 
 function renderWorks() {
-  const query=galleryQuery();history.replaceState(null,"",`works.html${query.toString()?"?"+query:""}`);
+  const query=galleryQuery();history.replaceState(null,"",worksPageUrl(query));
   state.filteredWorks = getFilteredWorks();
   const pageSize = currentWorksPerPage();
   if (pageSize !== state.pageSize) {
@@ -422,7 +424,7 @@ function goToPage(nextPage) {
   const pageCount = Math.max(1, Math.ceil(state.filteredWorks.length / state.pageSize));
   state.page = Math.min(pageCount, Math.max(1, nextPage));
   const query = galleryQuery();
-  const href=`works.html${query.toString() ? `?${query}` : ""}`;history.replaceState(null, "", window.ShiGaiRoutes?.href(href)||href);
+  history.replaceState(null, "", worksPageUrl(query));
   renderWorks();
   elements.grid.scrollIntoView({ behavior: "smooth", block: "start" });
 }
@@ -467,7 +469,7 @@ else window.addEventListener("resize", () => requestAnimationFrame(layoutWorkGal
 mobileWorksQuery.addEventListener?.("change", () => {
   renderWorks();
   const query = galleryQuery();
-  history.replaceState(null, "", `works.html${query.toString() ? `?${query}` : ""}`);
+  history.replaceState(null, "", worksPageUrl(query));
 });
 
 selectExhibitionWallpaper();
