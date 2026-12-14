@@ -87,7 +87,7 @@
   function renderPreferences(brand) {
     const contract = window.ShiGaiConsentCopy;
     if (!contract || document.querySelector("[data-analytics-preferences]")) return;
-    let copy = Object.fromEntries(Object.entries(contract.defaults).map(([key, fallback]) => [key, typeof brand.privacy?.[key] === "string" && brand.privacy[key].trim() ? brand.privacy[key] : fallback]));
+    let copy = contract.copy(brand.privacy);
     const stylesheet = document.createElement("link"); stylesheet.rel = "stylesheet"; stylesheet.href = new URL("../css/analytics-consent.css?v=consent-menu-20261017", scriptUrl).href; document.head.append(stylesheet);
     const host = document.createElement("aside"); host.className = "analytics-preferences"; host.dataset.analyticsPreferences = "";
     const panel = document.createElement("section"); panel.className = "analytics-preferences-panel"; panel.hidden = true; panel.setAttribute("aria-labelledby", "analytics-preferences-title");
@@ -120,11 +120,7 @@
     panel.addEventListener("keydown", event => { if (event.key === "Escape") { event.preventDefault(); preferences.close(); } });
     function updateLanguage() {
       const english = window.ShiGaiLanguage?.get() === "en";
-      copy = Object.fromEntries(Object.entries(contract.defaults).map(([key, fallback]) => {
-        const original = typeof brand.privacy?.[key] === "string" && brand.privacy[key].trim() ? brand.privacy[key] : fallback;
-        const standard = original === fallback || (key === "acceptLabel" && original === "同意") || (key === "rejectLabel" && original === "拒絕");
-        return [key, english ? brand.privacy?.english?.[key]?.trim() || (standard ? contract.englishDefaults[key] : original) : original];
-      }));
+      copy = contract.copy(brand.privacy, english ? "en" : "zh-Hant");
       for (const [node, key] of [[title,"title"],[description,configured?"description":"disabledDescription"],[summary,"policyLabel"],[policy,"policyBody"],[accept,"acceptLabel"],[reject,"rejectLabel"],[close,"closeLabel"],[opener,"settingsLabel"]]) {
         node.textContent = copy[key]; node.lang = /[\u3400-\u9fff]/.test(copy[key]) ? "zh-Hant" : "en";
       }

@@ -1,40 +1,206 @@
 // Local notice translations only. Authored works, Scene dialogue and URLs stay unchanged.
 (function noticeLanguage(root) {
   'use strict';
-  const pairs = [
-    ['訊號接收完成', 'Scene ready'],
-    ['正在連接 Shi-Gai 世界…', 'Connecting to the Shi-Gai world…'],
-    ['Shi-Gai 場景載入中', 'Loading the Shi-Gai scene'],
-    ['正在讀取世界設定…', 'Loading world settings…'], ['正在建立場景…', 'Preparing the scene…'],
-    ['正在接收場景素材…', 'Loading scene artwork…'], ['正在接收場景 {completed} / {total}', 'Loading scene artwork {completed} / {total}'],
-    ['連線較慢，仍在載入場景…', 'The connection is slow. The scene is still loading…'],
-    ['部分場景素材載入失敗，請重試', 'Some scene artwork could not load. Please try again.'],
-    ['重試載入', 'Try again'], ['重新載入', 'Reload'], ['正在重試場景素材…', 'Trying to load the scene again…'],
-    ['這個時段，場景正在休息', 'The scene is resting for now'],
-    ['目前沒有符合時段的場景，可以從右上角選單繼續逛逛。', 'No scene is available at this time. Keep exploring from the menu in the top right.'],
-    ['本機預覽：請在 Studio 啟用適用目前時段的首頁場景，或設定一個備用場景。', 'Local preview: enable a home scene for this time in Studio, or set a fallback scene.'],
-    ['看看作品', 'Explore the artwork'], ['玩個遊戲', 'Play a game'], ['重新查看', 'Check again'],
-    ['點居民聊聊，也可以從右上角探索。', 'Tap a resident to chat, or explore from the menu in the top right.'],
-    ['往下探索 ↓', 'Explore below ↓'], ['知道了', 'Got it'], ['略過開場', 'Skip intro'], ['探索 Shi-Gai', 'Explore Shi-Gai'],
-    ['作品正在創作中。', 'New artwork is on its way.'], ['很快就會有新的故事來這裡報到。', 'More stories will arrive here soon.'],
-    ['沒有符合條件的作品。', 'No matching artwork.'], ['試試看不同的搜尋或篩選條件。', 'Try another search or change the filters.'],
-    ['作品資料暫時無法載入。', 'The artwork could not load.'],
-    ['請確認網站是透過本機或網站伺服器開啟。', 'Please reload the page and try again.'],
-    ['日誌正在整理中。', 'The journal is being prepared.'], ['下一篇故事很快就會來到這裡。', 'The next story will be here soon.'],
-    ['暫時無法載入日誌。', 'The journal could not load.'], ['請稍後再試一次。', 'Please try again later.'],
-    ['角色很快就會來這裡報到。', 'The characters will arrive here soon.'], ['找不到符合的角色。', 'No matching characters.'],
-    ['試試看其他角色名稱。', 'Try another character name.'], ['角色資料暫時無法載入。', 'The characters could not load.']
-  ];
-  const english = Object.freeze(Object.fromEntries(pairs));
+  const notices = [
+  [
+    "訊號接收完成",
+    "載入完成",
+    "Ready"
+  ],
+  [
+    "正在連接 Shi-Gai 世界…",
+    "載入中…",
+    "Loading…"
+  ],
+  [
+    "Shi-Gai 場景載入中",
+    "場景載入中",
+    "Loading scene"
+  ],
+  [
+    "正在讀取世界設定…",
+    "讀取設定…",
+    "Loading settings…"
+  ],
+  [
+    "正在建立場景…",
+    "建立場景…",
+    "Preparing scene…"
+  ],
+  [
+    "正在接收場景素材…",
+    "載入素材…",
+    "Loading artwork…"
+  ],
+  [
+    "正在接收場景 {completed} / {total}",
+    "載入素材 {completed} / {total}",
+    "Loading {completed} / {total}"
+  ],
+  [
+    "連線較慢，仍在載入場景…",
+    "載入較慢，請稍候。",
+    "Still loading. Please wait."
+  ],
+  [
+    "部分場景素材載入失敗，請重試",
+    "載入失敗，請重試。",
+    "Couldn't load. Try again."
+  ],
+  [
+    "重試載入",
+    "重試",
+    "Retry"
+  ],
+  [
+    "重新載入",
+    "重新載入",
+    "Reload"
+  ],
+  [
+    "正在重試場景素材…",
+    "重新載入中…",
+    "Reloading…"
+  ],
+  [
+    "這個時段，場景正在休息",
+    "場景暫未開放",
+    "No scene available"
+  ],
+  [
+    "目前沒有符合時段的場景，可以從右上角選單繼續逛逛。",
+    "請從右上角選單繼續探索。",
+    "Explore from the top-right menu."
+  ],
+  [
+    "本機預覽：請在 Studio 啟用適用目前時段的首頁場景，或設定一個備用場景。",
+    "請在 Studio 啟用場景。",
+    "Enable a scene in Studio."
+  ],
+  [
+    "看看作品",
+    "看看作品",
+    "View artwork"
+  ],
+  [
+    "玩個遊戲",
+    "玩個遊戲",
+    "Play a game"
+  ],
+  [
+    "重新查看",
+    "重新查看",
+    "Check again"
+  ],
+  [
+    "點居民聊聊，也可以從右上角探索。",
+    "點居民聊天，或開啟右上角選單。",
+    "Tap a resident or open the top-right menu."
+  ],
+  [
+    "往下探索 ↓",
+    "往下探索 ↓",
+    "Explore below ↓"
+  ],
+  [
+    "知道了",
+    "知道了",
+    "Got it"
+  ],
+  [
+    "略過開場",
+    "略過開場",
+    "Skip intro"
+  ],
+  [
+    "探索 Shi-Gai",
+    "探索 Shi-Gai",
+    "Explore Shi-Gai"
+  ],
+  [
+    "作品正在創作中。",
+    "尚無作品。",
+    "No artwork yet."
+  ],
+  [
+    "很快就會有新的故事來這裡報到。",
+    "稍後再來看看。",
+    "Check back soon."
+  ],
+  [
+    "沒有符合條件的作品。",
+    "找不到作品。",
+    "No matching artwork."
+  ],
+  [
+    "試試看不同的搜尋或篩選條件。",
+    "試試其他關鍵字或篩選。",
+    "Try another search or filter."
+  ],
+  [
+    "作品資料暫時無法載入。",
+    "作品載入失敗。",
+    "Couldn't load artwork."
+  ],
+  [
+    "請確認網站是透過本機或網站伺服器開啟。",
+    "請重新整理後再試。",
+    "Reload and try again."
+  ],
+  [
+    "日誌正在整理中。",
+    "尚無日誌。",
+    "No journal entries yet."
+  ],
+  [
+    "下一篇故事很快就會來到這裡。",
+    "稍後再來看看。",
+    "Check back soon."
+  ],
+  [
+    "暫時無法載入日誌。",
+    "日誌載入失敗。",
+    "Couldn't load the journal."
+  ],
+  [
+    "請稍後再試一次。",
+    "請稍後再試。",
+    "Try again later."
+  ],
+  [
+    "角色很快就會來這裡報到。",
+    "尚無角色。",
+    "No characters yet."
+  ],
+  [
+    "找不到符合的角色。",
+    "找不到角色。",
+    "No matching characters."
+  ],
+  [
+    "試試看其他角色名稱。",
+    "換個名稱試試。",
+    "Try another name."
+  ],
+  [
+    "角色資料暫時無法載入。",
+    "角色載入失敗。",
+    "Couldn't load characters."
+  ]
+];
+  const chinese=Object.freeze(Object.fromEntries(notices.map(([old,zh])=>[old,zh])));
+  const english=Object.freeze(Object.fromEntries(notices.map(([,zh,en])=>[zh,en])));
+  const shorten=value=>chinese[value]||value;
   function resolve(preference, languages) {
     if (preference === 'en' || preference === 'zh-Hant') return preference;
     return /^zh(?:-|$)/i.test(languages?.[0] || 'zh-Hant') ? 'zh-Hant' : 'en';
   }
   function translate(value, language, values = {}) {
-    let text = language === 'en' ? english[value] || value : value;
+    const brief=shorten(value);
+    let text = language === 'en' ? english[brief] || brief : brief;
     return String(text ?? '').replace(/\{(\w+)\}/g, (match, key) => Object.hasOwn(values, key) ? String(values[key]) : match);
   }
-  const core = { english, resolve, translate };
+  const core = { english, resolve, translate, shorten };
   if (typeof module === 'object' && module.exports) { module.exports = Object.freeze(core); return; }
   if (!root?.document || root.ShiGaiLanguage) return;
   const script = new URL(document.currentScript.src), website = new URL('../../', script);
