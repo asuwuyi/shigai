@@ -184,6 +184,7 @@ function scheduleCorridorLayout() {
 }
 
 function syncCorridorCardBaseline() {
+  if (window.ShiGaiWorkViewer?.isOpen) return;
   if (!elements.corridorTrack) return;
   if (corridorIsVertical()) {
     elements.corridorTrack.style.removeProperty("--corridor-card-top");
@@ -226,6 +227,7 @@ function renderVirtualCorridor(works, currentWork) {
   scheduleCorridorLayout();
 }
 function settleVirtualCorridor() {
+  if (window.ShiGaiWorkViewer?.isOpen) return;
   if (corridorResetting || elements.corridorViewport.hidden) return;
   const position = corridorIsVertical() ? elements.corridorViewport.scrollTop : elements.corridorViewport.scrollLeft;
   const panels = [...elements.corridorTrack.children];
@@ -239,6 +241,7 @@ function settleVirtualCorridor() {
   }
 }
 function activateCorridorPanel(target, { push = true } = {}) {
+  window.ShiGaiWorkViewer?.close();
   const nextWork = loadedWorks.find((work) => work.id === target?.dataset.workId);
   const previousWork = loadedWorks.find((work) => work.id === activeWorkId);
   if (!nextWork || !previousWork || target?.dataset.workId === activeWorkId) return false;
@@ -272,6 +275,7 @@ function activateMobileCorridorPanel(target, work, { push = true } = {}) {
   activeWorkId = work.id;
   query.set("id", work.id);
   document.title = `${work.title || work.id} · Shi-Gai`;
+  window.ShiGaiSeo?.work(work.id);
   const works = filteredWorks(loadedWorks);
   const index = works.findIndex((item) => item.id === work.id);
   const hasNavigation = works.length > 1;
@@ -284,6 +288,7 @@ function activateMobileCorridorPanel(target, work, { push = true } = {}) {
   syncSystemControlVisibility(hasNavigation);
   window.ShiGaiAnalytics?.track("view_work", { work_id: work.id, work_type: work.type || "unknown" });
   if (push) window.history.pushState({ workId: work.id }, "", workUrl(work.id));
+  window.ShiGaiWorkViewer?.refresh();
   return true;
 }
 function upgradeMobileOpeningMedia(opening, work) {
@@ -331,12 +336,12 @@ function galleryUrl() {
   galleryQuery.delete("id");
   galleryQuery.delete("pageSize");
   const suffix = galleryQuery.toString();
-  return `works.html${suffix ? `?${suffix}` : ""}`;
+  const href=`works.html${suffix ? `?${suffix}` : ""}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 function workUrl(id) {
   const workQuery = new URLSearchParams(query);
   workQuery.set("id", id);
-  return `work.html?${workQuery.toString()}`;
+  const href=`work.html?${workQuery.toString()}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 function showWorkWithoutReload(id, { push = true, reveal = false } = {}) {
   const work = loadedWorks.find((item) => item.id === id);
@@ -406,7 +411,7 @@ function createMedia(work) {
     frame.className = "work-youtube-player";
     const pageOrigin = location.origin && location.origin !== "null" ? location.origin : "";
     const originParameter = pageOrigin ? `&origin=${encodeURIComponent(pageOrigin)}` : "";
-    frame.src = `https://www.youtube-nocookie.com/embed/${youtubeId}?rel=0&modestbranding=1&controls=0&autoplay=1&mute=1&playsinline=1${originParameter}`;
+    frame.src = `https://www.youtube-nocookie.com/embed/${youtubeId}?rel=0&modestbranding=1&controls=0&autoplay=1&mute=1&playsinline=1&enablejsapi=1${originParameter}`;
     frame.title = `${work.title || work.id} YouTube 影片`;
     frame.loading = "lazy";
     frame.referrerPolicy = "strict-origin-when-cross-origin";
@@ -440,13 +445,16 @@ function createMedia(work) {
     elements.playPause.setAttribute("aria-label", paused ? "播放影片" : "暫停影片");
   };
   media.addEventListener("play", syncPlayButton); media.addEventListener("pause", syncPlayButton);
+  media.addEventListener('volumechange', () => { elements.soundToggle.textContent = media.muted ? "🔇" : "🔊"; elements.soundToggle.setAttribute('aria-label', media.muted ? '開啟影片聲音' : '關閉影片聲音'); });
   media.addEventListener("play", () => window.ShiGaiAnalytics?.track("play_media", { work_id: work.id, media_type: "video" }), { once: true });
   syncPlayButton();
   return media;
 }
 function renderWork(work, works, { preserveCorridor = false } = {}) {
+  window.ShiGaiWorkViewer?.close();
   window.ShiGaiAnalytics?.track("view_work", { work_id: work.id, work_type: work.type || "unknown" });
   document.title = `${work.title || work.id} · Shi-Gai`;
+  window.ShiGaiSeo?.work(work.id);
   elements.id.textContent = work.id; elements.title.textContent = work.title || ""; elements.title.hidden = !String(work.title || "").trim();
   elements.description.textContent = work.description || ""; elements.description.hidden = !work.description;
   elements.content.classList.toggle("is-long-description", hasLongWorkDescription(work.description));
@@ -473,6 +481,7 @@ function renderWork(work, works, { preserveCorridor = false } = {}) {
   syncSystemControlVisibility(hasNavigation);
   elements.detail.hidden = false;
   if (!preserveCorridor) renderVirtualCorridor(works, work);
+  window.ShiGaiWorkViewer?.refresh();
 }
 function showError() { elements.loading.hidden = true; elements.error.hidden = false; }
 
@@ -521,6 +530,7 @@ elements.corridorViewport?.addEventListener("scroll", () => {
 }, { passive: true });
 if (corridorSupportsScrollEnd) elements.corridorViewport.addEventListener("scrollend", settleVirtualCorridor, { passive: true });
 elements.corridorViewport?.addEventListener("pointerdown", (event) => {
+  if (window.ShiGaiWorkViewer?.isOpen) return;
   if (corridorIsVertical() || event.button !== 0 || event.target.closest("a, button, video, iframe, .work-detail-content")) return;
   event.preventDefault();
   corridorDrag = { pointerId: event.pointerId, x: event.clientX, scrollLeft: elements.corridorViewport.scrollLeft };
@@ -542,6 +552,7 @@ function finishCorridorDrag(event) {
 elements.corridorViewport?.addEventListener("pointerup", finishCorridorDrag);
 elements.corridorViewport?.addEventListener("pointercancel", finishCorridorDrag);
 elements.corridorViewport?.addEventListener("mousedown", (event) => {
+  if (window.ShiGaiWorkViewer?.isOpen) return;
   if (corridorIsVertical() || event.button !== 0 || corridorDrag || event.target.closest("a, button, video, iframe, .work-detail-content")) return;
   event.preventDefault();
   corridorDrag = { pointerId: null, x: event.clientX, scrollLeft: elements.corridorViewport.scrollLeft };
@@ -560,6 +571,7 @@ window.addEventListener("mouseup", () => {
   corridorSettleTimer = window.setTimeout(settleVirtualCorridor, 80);
 });
 elements.corridorViewport?.addEventListener("wheel", (event) => {
+  if (window.ShiGaiWorkViewer?.isOpen) return;
   if (corridorIsVertical() || Math.abs(event.deltaY) <= Math.abs(event.deltaX)) return;
   const readableCard = event.target.closest(".work-detail-content");
   if (readableCard && readableCard.scrollHeight > readableCard.clientHeight) {
@@ -581,6 +593,15 @@ window.addEventListener("resize", scheduleCorridorLayout, { passive: true });
 window.addEventListener("popstate", () => {
   const id = new URLSearchParams(window.location.search).get("id");
   if (id) showWorkWithoutReload(id, { push: false, reveal: true });
+});
+window.ShiGaiWorkViewer?.init({
+  track: elements.corridorTrack, viewport: elements.corridorViewport,
+  config: () => discoveryConfig, work: id => loadedWorks.find(work => work.id === id),
+  prepare(panel) {
+    if (panel.dataset.workId !== activeWorkId) activateCorridorPanel(panel);
+    return elements.corridorTrack.querySelector('[data-corridor-active="true"]');
+  },
+  layout: scheduleCorridorLayout
 });
 selectExhibitionWallpaper();
 loadWork();

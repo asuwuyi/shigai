@@ -1,0 +1,64 @@
+/* Scoped to the opt-in near view; corridor geometry remains in work.css. */
+.work-near-entry { display: block; margin: 0 auto 8px; color: #39566a; background: transparent; border: 1px solid #b6a382; border-radius: 10px; min-height: 44px; padding: 6px 14px; font: inherit; cursor: pointer; }
+.work-frame-opening > img[role="button"] { cursor: zoom-in; }
+.work-frame-opening > img[role="button"]:focus-visible { outline: 3px solid #80c6e6; outline-offset: -4px; }
+.work-near-stage.work-detail-stage { position: fixed; z-index: 10000; inset: 0; display: flex; flex-direction: column; align-items: stretch; justify-items: stretch; width: 100%; height: 100dvh; max-width: none; max-height: none; box-sizing: border-box; margin: 0; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); overflow: hidden; color: #fff8e9; border: 0; background: rgba(28,25,24,.97); cursor: auto; user-select: auto; }
+.work-near-stage::backdrop { background: #211b18; }
+.work-near-stage .work-detail-exhibit { position: relative; display: flex; flex: 1 1 auto; flex-direction: column; align-items: stretch; align-self: stretch; justify-items: stretch; width: 100%; min-height: 0; max-width: none; margin: 0; gap: 0; }
+.work-near-stage .work-detail-exhibit > .work-detail-content { display: none; }
+.work-near-toolbar { position: relative; z-index: 3; display: flex; flex: 0 0 auto; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px; padding: 7px 8px; background: #282725; }
+.work-near-toolbar .work-near-button:first-child { margin-right: auto; }
+.work-near-toolbar .work-near-button:last-child { margin-left: auto; }
+.work-near-stage .work-near-button, .work-near-youtube-link { min-height: 44px; min-width: 44px; padding: 6px 12px; color: #fff8e9; background: #45403b; border: 1px solid #887a65; border-radius: 12px; font: 600 16px/1.2 system-ui,sans-serif; cursor: pointer; text-decoration: none; }
+.work-near-stage .work-near-button:disabled { opacity: .4; cursor: default; }
+.work-near-stage :is(button,input,a,[tabindex]):focus-visible { outline: 3px solid #80c6e6; outline-offset: 2px; }
+.work-near-percent { min-width: 4ch; text-align: center; font: 14px system-ui,sans-serif; }
+.work-near-stage .work-near-viewport { position: relative; display: block; flex: 1 1 auto; align-self: stretch; width: 100%; height: auto; min-height: 0; max-width: none; overflow: hidden; touch-action: none; }
+.work-near-stage .work-near-viewport .work-side-navigation, .work-near-stage .detail-video-controls { display: none; }
+.work-near-stage .work-detail-media { position: absolute; top: 50%; left: 50%; width: var(--near-media-w) !important; height: var(--near-media-h) !important; max-width: none !important; max-height: none; box-sizing: content-box !important; transform: var(--near-transform); transform-origin: center; touch-action: none; }
+.work-near-stage .work-frame-opening { width: var(--near-open-w) !important; height: var(--near-open-h) !important; max-width: none !important; }
+.work-near-stage .work-frame-opening :is(img,video), .work-near-stage .work-youtube-embed, .work-near-stage .work-youtube-player { width: 100% !important; height: 100% !important; max-width: none !important; max-height: none !important; }
+.work-near-stage.is-zoomed .work-near-viewport { cursor: grab; }
+.work-near-stage.is-zoomed .work-near-viewport:active { cursor: grabbing; }
+.work-near-info { position: absolute; z-index: 2; bottom: 16px; left: 50%; width: min(680px,calc(100% - 32px)); max-height: 48dvh; box-sizing: border-box; padding: 18px 22px; overflow: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; color: #2f302e; background: rgba(255,251,241,.84); backdrop-filter: blur(8px); border: 1px solid rgba(255,244,212,.55); border-radius: 15px; transform: translateX(-50%); text-align: left; touch-action: pan-y; }
+.work-near-info[hidden] { display: none; }
+.work-near-info h1 { margin: 0 0 12px; font: 750 clamp(22px,3vw,30px)/1.4 system-ui,sans-serif; overflow-wrap: anywhere; }
+.work-near-description { margin: 0; font: 400 17px/1.75 system-ui,sans-serif; white-space: pre-wrap; overflow-wrap: anywhere; }
+.work-near-meta { margin: 14px 0 0; color: #55534c; font: 14px/1.5 system-ui,sans-serif; overflow-wrap: anywhere; }
+.work-near-playback { position: relative; z-index: 3; display: flex; flex: 0 0 auto; align-items: center; gap: 8px; padding: 6px 12px; background: #282725; }
+.work-near-seek { flex: 1 1 auto; width: 100%; min-width: 30px; height: 44px; accent-color: #d2b88c; touch-action: auto; }
+.work-near-time { min-width: 90px; font: 13px system-ui,sans-serif; font-variant-numeric: tabular-nums; }
+.work-near-status { position: absolute; z-index: 3; top: 70px; left: 50%; max-width: calc(100% - 24px); margin: 0; padding: 5px 10px; color: #fff8e9; background: #282725; border-radius: 8px; font: 14px/1.5 system-ui,sans-serif; transform: translateX(-50%); pointer-events: none; }
+.work-near-status:empty { display: none; }
+.work-near-stage.is-video .work-near-info { bottom: 78px; }
+/* YouTube: no text, frame overlay or custom controls may cover the player. */
+.work-near-stage.is-youtube { overflow-y: auto; overscroll-behavior: contain; }
+.work-near-stage.is-youtube .work-near-toolbar { position: relative; top: auto; }
+.work-near-stage.is-youtube .work-near-viewport { flex-shrink: 0; touch-action: pan-y; }
+.work-near-stage.is-youtube .work-detail-exhibit { flex-shrink: 0; }
+.work-near-stage.is-youtube .work-frame-opening { position: relative !important; inset: auto !important; margin: 0 !important; overflow: hidden; border-radius: 0 !important; clip-path: none !important; -webkit-mask-image: none !important; }
+.work-near-stage.is-youtube .work-detail-media { overflow: visible; background: transparent; border-radius: 0; border: var(--detail-frame-width) solid transparent; border-image-source: var(--salon-frame); border-image-slice: var(--detail-frame-slice,20%); border-image-width: 1; }
+.work-near-stage.is-youtube .work-detail-media[data-frame="none"] { border: 0; }
+.work-near-stage.is-youtube .work-frame-overlay { display: none; }
+.work-near-stage.is-youtube .work-youtube-player { border-radius: 0; }
+.work-near-stage.is-youtube .work-near-info { position: static; flex: 0 0 auto; max-height: min(42dvh,300px); margin: 8px auto 16px; transform: none; }
+.work-near-stage.is-youtube .work-near-status { position: static; flex: 0 0 auto; align-self: center; transform: none; order: -1; }
+@media(max-width:600px) {
+  .work-near-toolbar { gap: 3px; padding: 5px; }
+  .work-near-stage .work-near-toolbar .work-near-button { padding: 5px 8px; font-size: 14px; }
+  .work-near-toolbar .work-near-button:first-child, .work-near-toolbar .work-near-button:last-child { margin: 0; }
+  .work-near-info { width: calc(100% - 20px); padding: 14px 16px; bottom: 10px; }
+  .work-near-playback { flex-wrap: wrap; gap: 5px; padding: 5px 8px; }
+  .work-near-stage .work-near-playback .work-near-button { padding: 5px 8px; }
+  .work-near-time { min-width: 84px; font-size: 12px; }
+}
+
+.work-near-zoom { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px; }
+.work-near-stage .work-near-zoom .work-near-button { margin: 0; }
+.work-near-stage .work-frame-opening img { cursor: inherit; }
+.work-near-stage.is-youtube .work-frame-opening::after { display: none; }
+@media(max-width:600px) {
+ .work-near-toolbar { justify-content: space-between; }
+ .work-near-toolbar .work-near-zoom { order: 2; flex-basis: 100%; }
+ .work-near-stage .work-near-toolbar > .work-near-button:last-child { margin-left: auto; }
+}

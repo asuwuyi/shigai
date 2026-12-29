@@ -8,7 +8,7 @@ function worksUrl(characterName) {
   const destination = new URLSearchParams();
   destination.set("character", characterName);
   if (query.get("review") === "1") destination.set("review", "1");
-  return `works.html?${destination}`;
+  const href=`works.html?${destination}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 
 async function openCharacterWorks() {

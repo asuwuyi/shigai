@@ -1,3 +1,4 @@
+function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLanguage.bind(node,value);else node.textContent=value;}
 // Shi-Gai Characters Gallery. This page only reads Website export JSON.
 const characterCopyDefaults = { pageTitle: "角色 Characters", menuLabel: "開啟角色導覽與搜尋", searchPlaceholder: "搜尋角色名稱", summaryLabel: "顯示 {count} 位角色", unnamedLabel: "未命名角色", workCountLabel: "{count} 件作品", viewLabel: "查看 {name} 的角色詳細頁", emptyTitle: "No Characters", emptyBody: "角色很快就會來這裡報到。", noResultsTitle: "找不到符合的角色。", noResultsBody: "試試看其他角色名稱。", errorTitle: "角色資料暫時無法載入。", errorBody: "請確認網站是透過本機或網站伺服器開啟。" };
 const state = { characters: [], works: [], copy: characterCopyDefaults };
@@ -96,8 +97,8 @@ function renderCharacters() {
   elements.empty.hidden = Boolean(state.characters.length) && Boolean(characters.length);
   if (state.characters.length && !characters.length) {
     elements.empty.hidden = false;
-    elements.empty.querySelector("h2").textContent = state.copy.noResultsTitle;
-    elements.empty.querySelector("p").textContent = state.copy.noResultsBody;
+    bindPageNotice(elements.empty.querySelector("h2"), state.copy.noResultsTitle);
+    bindPageNotice(elements.empty.querySelector("p"), state.copy.noResultsBody);
   }
   characters.forEach((character) => {
     const fragment = elements.template.content.cloneNode(true);
@@ -132,10 +133,10 @@ async function loadCharacters() {
     elements.menuButton.textContent = state.copy.searchPlaceholder;
     elements.menuButton.setAttribute("aria-label", state.copy.searchPlaceholder);
     elements.search.placeholder = state.copy.searchPlaceholder;
-    elements.empty.querySelector("h2").textContent = state.copy.emptyTitle;
-    elements.empty.querySelector("p").textContent = state.copy.emptyBody;
-    elements.error.querySelector("h2").textContent = state.copy.errorTitle;
-    elements.error.querySelector("p").textContent = state.copy.errorBody;
+    bindPageNotice(elements.empty.querySelector("h2"), state.copy.emptyTitle);
+    bindPageNotice(elements.empty.querySelector("p"), state.copy.emptyBody);
+    bindPageNotice(elements.error.querySelector("h2"), state.copy.errorTitle);
+    bindPageNotice(elements.error.querySelector("p"), state.copy.errorBody);
     const [charactersResponse, worksResponse] = await Promise.all([
       fetch("../database/website/characters.json"), fetch("../database/website/works.json")
     ]);

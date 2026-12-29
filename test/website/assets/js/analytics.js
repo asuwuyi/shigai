@@ -6,11 +6,13 @@
   const websiteRoot = new URL("../../", scriptUrl);
   const settingsUrl = new URL("../../../database/website/settings.json", scriptUrl);
   const embedded = window.parent !== window && new URLSearchParams(location.search).get("embed") === "home";
-  const preferenceName = "shigai_analytics_consent";
+  const cleanProduction=websiteRoot.href==="https://shi-gai.com/website/";
+  const preferencePath=cleanProduction?"/":websiteRoot.pathname;
+  const preferenceName = cleanProduction ? "shigai_analytics_consent_prod" : "shigai_analytics_consent";
   const preferenceAge = 180 * 24 * 60 * 60;
   const onceKeys = new Set();
   let configured = false, loaded = false, containerId = "", choice = "unknown", preferences;
-  const channel = typeof window.BroadcastChannel === "function" ? new window.BroadcastChannel("shigai-consent:" + websiteRoot.pathname) : null;
+  const channel = typeof window.BroadcastChannel === "function" ? new window.BroadcastChannel("shigai-consent:" + (cleanProduction?"production":websiteRoot.pathname)) : null;
   function readChoice() {
     try {
       const match = document.cookie.split(";").map(value => value.trim()).find(value => value.startsWith(preferenceName + "="));
@@ -21,7 +23,7 @@
   }
   function remember(value) {
     // A device preference only, never CMS content or a generated visitor identifier.
-    try { document.cookie = `${preferenceName}=v1.${value}.${Date.now()}; Max-Age=${preferenceAge}; Path=${websiteRoot.pathname}; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`; } catch { /* Page-only choice if storage is blocked. */ }
+    try { document.cookie = `${preferenceName}=v1.${value}.${Date.now()}; Max-Age=${preferenceAge}; Path=${preferencePath}; SameSite=Lax${location.protocol === "https:" ? "; Secure" : ""}`; } catch { /* Page-only choice if storage is blocked. */ }
   }
   function isEnabled() {
     if (embedded) { try { return window.parent.ShiGaiAnalytics?.isEnabled() === true; } catch { return false; } }
@@ -53,6 +55,7 @@
     consentCommand("default", "denied");
     consentCommand("update", "granted");
     (window.dataLayer ||= []).push({ "gtm.start": Date.now(), event: "gtm.js" });
+    (window.dataLayer ||= []).push({event:"shigai_page_view"});
     const script = document.createElement("script"); script.async = true; script.dataset.shigaiGtm = containerId;
     script.src = `https://www.googletagmanager.com/gtm.js?id=${encodeURIComponent(containerId)}`; document.head.append(script);
   }
@@ -84,7 +87,7 @@
   function renderPreferences(brand) {
     const contract = window.ShiGaiConsentCopy;
     if (!contract || document.querySelector("[data-analytics-preferences]")) return;
-    const copy = Object.fromEntries(Object.entries(contract.defaults).map(([key, fallback]) => [key, typeof brand.privacy?.[key] === "string" && brand.privacy[key].trim() ? brand.privacy[key] : fallback]));
+    let copy = contract.copy(brand.privacy);
     const stylesheet = document.createElement("link"); stylesheet.rel = "stylesheet"; stylesheet.href = new URL("../css/analytics-consent.css?v=consent-menu-20261017", scriptUrl).href; document.head.append(stylesheet);
     const host = document.createElement("aside"); host.className = "analytics-preferences"; host.dataset.analyticsPreferences = "";
     const panel = document.createElement("section"); panel.className = "analytics-preferences-panel"; panel.hidden = true; panel.setAttribute("aria-labelledby", "analytics-preferences-title");
@@ -115,6 +118,16 @@
     };
     preferences = { open() { panel.hidden = false; opener.setAttribute("aria-expanded", "true"); }, close() { const restore = panel.contains(document.activeElement); panel.hidden = true; opener.setAttribute("aria-expanded", "false"); if (restore) (returnFocus?.isConnected ? returnFocus : document.querySelector('.site-menu-toggle, .works-exhibition-menu-button, .characters-menu-button') || fallbackMenu?.querySelector("summary"))?.focus(); } };
     panel.addEventListener("keydown", event => { if (event.key === "Escape") { event.preventDefault(); preferences.close(); } });
+    function updateLanguage() {
+      const english = window.ShiGaiLanguage?.get() === "en";
+      copy = contract.copy(brand.privacy, english ? "en" : "zh-Hant");
+      for (const [node, key] of [[title,"title"],[description,configured?"description":"disabledDescription"],[summary,"policyLabel"],[policy,"policyBody"],[accept,"acceptLabel"],[reject,"rejectLabel"],[close,"closeLabel"],[opener,"settingsLabel"]]) {
+        node.textContent = copy[key]; node.lang = /[\u3400-\u9fff]/.test(copy[key]) ? "zh-Hant" : "en";
+      }
+      panel.lang = english ? "en" : "zh-Hant";
+    }
+    updateLanguage(); window.addEventListener("shigai:notice-language", updateLanguage);
+    if (window.ShiGaiLanguage) panel.append(window.ShiGaiLanguage.control());
     panel.append(title, description, actions, details, close); host.append(panel); document.body.append(host);
     mountOpener(); window.addEventListener("shigai:site-chrome-ready", mountOpener);
     if (configured && choice === "unknown") preferences.open();
