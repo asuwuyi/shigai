@@ -60845,5 +60845,53 @@
         "error": ""
       }
     }
+  },
+  {
+    "id": "SG-001273",
+    "title": "2027",
+    "publishDate": "2027-01-01",
+    "createDate": "2027-01-01",
+    "source": "original",
+    "originalFilename": "SG-001273.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [],
+    "category": "",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": true,
+      "text": "2027來的如此的快速"
+    },
+    "file": "assets/published/works/SG-001273/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-01T08:37:31.895Z",
+    "updatedAt": "2027-01-01T08:37:31.895Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "a6c7f4bef969e30b3eface3b5d130e6cd59ca369ce005dfbde1afa2f93b2764e",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-001273/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
   }
 ]
