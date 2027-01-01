@@ -1,1 +1,1164 @@
-[]
+[
+  {
+    "id": "lottery",
+    "kind": "tool",
+    "releaseScope": "production",
+    "name": "企鵝樂透號碼產生器",
+    "description": "想買樂透，卻不知道要選哪幾個號碼嗎?\n就由企鵝來幫你選吧",
+    "mark": "✦",
+    "icon": "",
+    "status": "published",
+    "url": "games/lottery/",
+    "order": 1,
+    "visible": true
+  },
+  {
+    "play": {
+      "version": 1,
+      "config": {},
+      "ui": {
+        "theme": {
+          "background": "#fff9ed",
+          "paper": "#fffdf6",
+          "ink": "#493527",
+          "accent": "#79b8e8",
+          "fontFamily": "sans",
+          "fontSize": 16,
+          "titleSize": 30,
+          "mobileTitleSize": 23,
+          "buttonRadius": 22,
+          "contentWidth": 1120
+        },
+        "phrases": {
+          "按「開始」挑戰": "按「開始」挑戰",
+          "關卡選擇": "關卡選擇",
+          "重新開始": "重新開始",
+          "返回遊戲室": "返回遊戲室",
+          "玩法說明": "玩法說明",
+          "關卡與設定": "關卡與設定",
+          "關卡": "關卡",
+          "設定": "設定",
+          "關閉": "關閉",
+          "重玩": "重玩",
+          "重玩本關": "重玩本關",
+          "下一關 →": "下一關 →",
+          "下一題 →": "下一題 →",
+          "開始": "開始",
+          "開始挑戰": "開始挑戰",
+          "暫停": "暫停",
+          "繼續": "繼續",
+          "繼續遊戲": "繼續遊戲",
+          "繼續挑戰": "繼續挑戰",
+          "提示": "提示",
+          "看更多提示": "看更多提示",
+          "查看原圖": "查看原圖",
+          "收起原圖": "收起原圖",
+          "再看一次": "再看一次",
+          "我記好了": "我記好了",
+          "翻格": "翻格",
+          "插旗": "插旗",
+          "再試一次": "再試一次",
+          "再挑戰一次": "再挑戰一次",
+          "重新挑戰": "重新挑戰",
+          "查看畫面": "查看畫面",
+          "查看卡牌": "查看卡牌",
+          "查看棋盤": "查看棋盤",
+          "查看答案": "查看答案",
+          "配對": "配對",
+          "翻牌": "翻牌",
+          "時間": "時間",
+          "剩餘地雷": "剩餘地雷",
+          "分數": "分數",
+          "總分": "總分",
+          "生命": "生命",
+          "步數": "步數",
+          "交換": "交換",
+          "到位": "到位",
+          "推動": "推動",
+          "目標": "目標",
+          "磚塊": "磚塊",
+          "擊中": "擊中",
+          "已還原": "已還原",
+          "記憶進度": "記憶進度",
+          "剩餘": "剩餘",
+          "密碼": "密碼",
+          "選取符號": "選取符號",
+          "確認密碼 →": "確認密碼 →",
+          "清除": "清除",
+          "開始記憶": "開始記憶",
+          "重來": "重來",
+          "再翻一頁": "再翻一頁",
+          "再抽一支": "再抽一支",
+          "複製這次結果": "複製這次結果",
+          "清空": "清空",
+          "本次翻閱與抽籤": "本次翻閱與抽籤",
+          "想問的事": "想問的事",
+          "近期結果": "近期結果"
+        },
+        "messages": {
+          "ready": "",
+          "paused": "",
+          "winTitle": "",
+          "lossTitle": "",
+          "resultText": ""
+        },
+        "instructions": "",
+        "backgroundImage": "",
+        "panelImage": "",
+        "buttonImage": "",
+        "presentation": {
+          "version": 1,
+          "enabled": true,
+          "parts": {
+            "hostLeft": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/penguin-1787844397632.jpg"
+            },
+            "hostRight": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/chicken-1787844445027.jpg"
+            }
+          }
+        }
+      }
+    },
+    "id": "goddess",
+    "kind": "game",
+    "releaseScope": "production",
+    "name": "企鵝女神的告誡",
+    "description": "注意你的選項，不用在意他的告誡XDDD",
+    "mark": "♓",
+    "icon": "",
+    "status": "published",
+    "url": "games/goddess/",
+    "order": 2,
+    "visible": true
+  },
+  {
+    "play": {
+      "version": 1,
+      "config": {},
+      "ui": {
+        "theme": {
+          "background": "#fff9ed",
+          "paper": "#fffdf6",
+          "ink": "#493527",
+          "accent": "#79b8e8",
+          "fontFamily": "sans",
+          "fontSize": 16,
+          "titleSize": 30,
+          "mobileTitleSize": 23,
+          "buttonRadius": 22,
+          "contentWidth": 1120
+        },
+        "phrases": {
+          "按「開始」挑戰": "按「開始」挑戰",
+          "關卡選擇": "關卡選擇",
+          "重新開始": "重新開始",
+          "返回遊戲室": "返回遊戲室",
+          "玩法說明": "玩法說明",
+          "關卡與設定": "關卡與設定",
+          "關卡": "關卡",
+          "設定": "設定",
+          "關閉": "關閉",
+          "重玩": "重玩",
+          "重玩本關": "重玩本關",
+          "下一關 →": "下一關 →",
+          "下一題 →": "下一題 →",
+          "開始": "開始",
+          "開始挑戰": "開始挑戰",
+          "暫停": "暫停",
+          "繼續": "繼續",
+          "繼續遊戲": "繼續遊戲",
+          "繼續挑戰": "繼續挑戰",
+          "提示": "提示",
+          "看更多提示": "看更多提示",
+          "查看原圖": "查看原圖",
+          "收起原圖": "收起原圖",
+          "再看一次": "再看一次",
+          "我記好了": "我記好了",
+          "翻格": "翻格",
+          "插旗": "插旗",
+          "再試一次": "再試一次",
+          "再挑戰一次": "再挑戰一次",
+          "重新挑戰": "重新挑戰",
+          "查看畫面": "查看畫面",
+          "查看卡牌": "查看卡牌",
+          "查看棋盤": "查看棋盤",
+          "查看答案": "查看答案",
+          "配對": "配對",
+          "翻牌": "翻牌",
+          "時間": "時間",
+          "剩餘地雷": "剩餘地雷",
+          "分數": "分數",
+          "總分": "總分",
+          "生命": "生命",
+          "步數": "步數",
+          "交換": "交換",
+          "到位": "到位",
+          "推動": "推動",
+          "目標": "目標",
+          "磚塊": "磚塊",
+          "擊中": "擊中",
+          "已還原": "已還原",
+          "記憶進度": "記憶進度",
+          "剩餘": "剩餘",
+          "密碼": "密碼",
+          "選取符號": "選取符號",
+          "確認密碼 →": "確認密碼 →",
+          "清除": "清除",
+          "開始記憶": "開始記憶",
+          "重來": "重來",
+          "再翻一頁": "再翻一頁",
+          "再抽一支": "再抽一支",
+          "複製這次結果": "複製這次結果",
+          "清空": "清空",
+          "本次翻閱與抽籤": "本次翻閱與抽籤",
+          "想問的事": "想問的事",
+          "近期結果": "近期結果"
+        },
+        "messages": {
+          "ready": "",
+          "paused": "",
+          "winTitle": "",
+          "lossTitle": "",
+          "resultText": ""
+        },
+        "instructions": "",
+        "backgroundImage": "",
+        "panelImage": "",
+        "buttonImage": "",
+        "presentation": {
+          "version": 1,
+          "enabled": true,
+          "parts": {
+            "hostLeft": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/penguin-1787844397632.jpg"
+            },
+            "hostRight": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/chicken-1787844445027.jpg"
+            }
+          }
+        }
+      }
+    },
+    "id": "spot-difference",
+    "kind": "game",
+    "releaseScope": "production",
+    "name": "找找不同",
+    "description": "在兩張圖之間，找出藏起來的小小變化。",
+    "mark": "◎",
+    "icon": "",
+    "status": "published",
+    "url": "games/spot-difference/",
+    "order": 3,
+    "visible": true
+  },
+  {
+    "play": {
+      "version": 1,
+      "config": {
+        "pointer": "top",
+        "centerImage": "",
+        "pointerImage": "",
+        "options": [
+          "咖哩飯",
+          "牛肉麵",
+          "水餃",
+          "炒飯",
+          "披薩",
+          "再想一下"
+        ],
+        "colors": [
+          "#e9bd62",
+          "#8ba99a",
+          "#c87a62",
+          "#a6b7bf",
+          "#d2a47b",
+          "#b4aa83"
+        ]
+      },
+      "ui": {
+        "theme": {
+          "background": "#efe5d3",
+          "paper": "#fff9ed",
+          "ink": "#382b24",
+          "accent": "#3d6357",
+          "fontFamily": "sans",
+          "fontSize": 16,
+          "titleSize": 40,
+          "mobileTitleSize": 32,
+          "buttonRadius": 10,
+          "contentWidth": 1280
+        },
+        "phrases": {
+          "減速停下": "減速停下",
+          "套用選項": "套用選項",
+          "保留選項與替換圖片": "保留選項與替換圖片",
+          "下載選項設定": "下載選項設定",
+          "恢復中心圖案": "恢復中心圖案",
+          "好，再轉一次": "好，再轉一次"
+        },
+        "messages": {
+          "ready": "",
+          "paused": "",
+          "winTitle": "",
+          "lossTitle": "",
+          "resultText": ""
+        },
+        "instructions": "輸入選項後套用，按住按鈕加速，或直接用手撥動轉盤；放開後會慢慢停下。箭頭可沿外圈拖動，轉動中鎖定。",
+        "backgroundImage": "",
+        "panelImage": "",
+        "buttonImage": ""
+      }
+    },
+    "id": "wheel",
+    "kind": "tool",
+    "releaseScope": "production",
+    "name": "選擇轉盤",
+    "description": "輸入你的選項，按住加速或用手撥動，讓轉盤慢慢停下。",
+    "mark": "◉",
+    "icon": "assets/games/icons/wheel-demo.svg",
+    "status": "published",
+    "url": "games/wheel/",
+    "order": 4,
+    "visible": true
+  },
+  {
+    "play": {
+      "version": 1,
+      "config": {
+        "levels": [
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 6,
+            "id": 1
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 6,
+            "id": 2
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 7,
+            "id": 3
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 7,
+            "id": 4
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 8,
+            "id": 5
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 8,
+            "id": 6
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 9,
+            "id": 7
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 9,
+            "id": 8
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 10,
+            "id": 9
+          },
+          {
+            "rows": 8,
+            "cols": 8,
+            "mines": 10,
+            "id": 10
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 10,
+            "id": 11
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 11,
+            "id": 12
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 11,
+            "id": 13
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 12,
+            "id": 14
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 13,
+            "id": 15
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 13,
+            "id": 16
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 14,
+            "id": 17
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 15,
+            "id": 18
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 15,
+            "id": 19
+          },
+          {
+            "rows": 9,
+            "cols": 9,
+            "mines": 16,
+            "id": 20
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 20,
+            "id": 21
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 21,
+            "id": 22
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 22,
+            "id": 23
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 23,
+            "id": 24
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 24,
+            "id": 25
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 26,
+            "id": 26
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 27,
+            "id": 27
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 28,
+            "id": 28
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 29,
+            "id": 29
+          },
+          {
+            "rows": 12,
+            "cols": 12,
+            "mines": 30,
+            "id": 30
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 32,
+            "id": 31
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 34,
+            "id": 32
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 36,
+            "id": 33
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 37,
+            "id": 34
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 39,
+            "id": 35
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 41,
+            "id": 36
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 43,
+            "id": 37
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 44,
+            "id": 38
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 46,
+            "id": 39
+          },
+          {
+            "rows": 16,
+            "cols": 16,
+            "mines": 48,
+            "id": 40
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 52,
+            "id": 41
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 55,
+            "id": 42
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 57,
+            "id": 43
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 60,
+            "id": 44
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 63,
+            "id": 45
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 65,
+            "id": 46
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 68,
+            "id": 47
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 71,
+            "id": 48
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 73,
+            "id": 49
+          },
+          {
+            "rows": 16,
+            "cols": 24,
+            "mines": 76,
+            "id": 50
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 80,
+            "id": 51
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 82,
+            "id": 52
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 84,
+            "id": 53
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 86,
+            "id": 54
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 88,
+            "id": 55
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 91,
+            "id": 56
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 93,
+            "id": 57
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 95,
+            "id": 58
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 97,
+            "id": 59
+          },
+          {
+            "rows": 16,
+            "cols": 30,
+            "mines": 99,
+            "id": 60
+          }
+        ],
+        "mineImage": "",
+        "flagImage": ""
+      },
+      "ui": {
+        "theme": {
+          "background": "#fff9ed",
+          "paper": "#fffdf6",
+          "ink": "#493527",
+          "accent": "#79b8e8",
+          "fontFamily": "sans",
+          "fontSize": 16,
+          "titleSize": 30,
+          "mobileTitleSize": 23,
+          "buttonRadius": 22,
+          "contentWidth": 1120
+        },
+        "phrases": {
+          "按「開始」挑戰": "按「開始」挑戰",
+          "關卡選擇": "關卡選擇",
+          "重新開始": "重新開始",
+          "返回遊戲室": "返回遊戲室",
+          "玩法說明": "玩法說明",
+          "關卡與設定": "關卡與設定",
+          "關卡": "關卡",
+          "設定": "設定",
+          "關閉": "關閉",
+          "重玩": "重玩",
+          "重玩本關": "重玩本關",
+          "下一關 →": "下一關 →",
+          "下一題 →": "下一題 →",
+          "開始": "開始",
+          "開始挑戰": "開始挑戰",
+          "暫停": "暫停",
+          "繼續": "繼續",
+          "繼續遊戲": "繼續遊戲",
+          "繼續挑戰": "繼續挑戰",
+          "提示": "提示",
+          "看更多提示": "看更多提示",
+          "查看原圖": "查看原圖",
+          "收起原圖": "收起原圖",
+          "再看一次": "再看一次",
+          "我記好了": "我記好了",
+          "翻格": "翻格",
+          "插旗": "插旗",
+          "再試一次": "再試一次",
+          "再挑戰一次": "再挑戰一次",
+          "重新挑戰": "重新挑戰",
+          "查看畫面": "查看畫面",
+          "查看卡牌": "查看卡牌",
+          "查看棋盤": "查看棋盤",
+          "查看答案": "查看答案",
+          "配對": "配對",
+          "翻牌": "翻牌",
+          "時間": "時間",
+          "剩餘地雷": "剩餘地雷",
+          "分數": "分數",
+          "總分": "總分",
+          "生命": "生命",
+          "步數": "步數",
+          "交換": "交換",
+          "到位": "到位",
+          "推動": "推動",
+          "目標": "目標",
+          "磚塊": "磚塊",
+          "擊中": "擊中",
+          "已還原": "已還原",
+          "記憶進度": "記憶進度",
+          "剩餘": "剩餘",
+          "密碼": "密碼",
+          "選取符號": "選取符號",
+          "確認密碼 →": "確認密碼 →",
+          "清除": "清除",
+          "開始記憶": "開始記憶",
+          "重來": "重來",
+          "再翻一頁": "再翻一頁",
+          "再抽一支": "再抽一支",
+          "複製這次結果": "複製這次結果",
+          "清空": "清空",
+          "本次翻閱與抽籤": "本次翻閱與抽籤",
+          "想問的事": "想問的事",
+          "近期結果": "近期結果",
+          "試換地雷與旗子素材": "試換地雷與旗子素材",
+          "恢復示範圖案": "恢復示範圖案"
+        },
+        "messages": {
+          "ready": "",
+          "paused": "",
+          "winTitle": "",
+          "lossTitle": "",
+          "resultText": ""
+        },
+        "instructions": "翻開安全格，數字代表周圍八格的地雷數。手機可切換翻格／插旗，或長按插旗；第一格及附近不會有地雷。",
+        "backgroundImage": "",
+        "panelImage": "",
+        "buttonImage": "",
+        "presentation": {
+          "version": 1,
+          "enabled": true,
+          "parts": {
+            "hostLeft": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/penguin-1787844397632.jpg"
+            },
+            "hostRight": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/chicken-1787844445027.jpg"
+            }
+          }
+        }
+      }
+    },
+    "id": "minesweeper",
+    "kind": "game",
+    "releaseScope": "production",
+    "name": "踩地雷",
+    "description": "用數字找出周圍地雷，從小棋盤一路挑戰 60 關。",
+    "mark": "✳",
+    "icon": "assets/games/icons/minesweeper-demo.svg",
+    "status": "published",
+    "url": "games/minesweeper/",
+    "order": 5,
+    "visible": true
+  },
+  {
+    "play": {
+      "version": 1,
+      "config": {
+        "faceSource": "works",
+        "levels": [
+          {
+            "pairs": 2,
+            "targetSeconds": 26,
+            "targetMoves": 4
+          },
+          {
+            "pairs": 2,
+            "targetSeconds": 22,
+            "targetMoves": 4
+          },
+          {
+            "pairs": 2,
+            "targetSeconds": 18,
+            "targetMoves": 3
+          },
+          {
+            "pairs": 2,
+            "targetSeconds": 14,
+            "targetMoves": 2
+          },
+          {
+            "pairs": 3,
+            "targetSeconds": 39,
+            "targetMoves": 6
+          },
+          {
+            "pairs": 3,
+            "targetSeconds": 33,
+            "targetMoves": 5
+          },
+          {
+            "pairs": 3,
+            "targetSeconds": 27,
+            "targetMoves": 4
+          },
+          {
+            "pairs": 3,
+            "targetSeconds": 21,
+            "targetMoves": 4
+          },
+          {
+            "pairs": 4,
+            "targetSeconds": 52,
+            "targetMoves": 8
+          },
+          {
+            "pairs": 4,
+            "targetSeconds": 44,
+            "targetMoves": 7
+          },
+          {
+            "pairs": 4,
+            "targetSeconds": 36,
+            "targetMoves": 6
+          },
+          {
+            "pairs": 4,
+            "targetSeconds": 28,
+            "targetMoves": 5
+          },
+          {
+            "pairs": 6,
+            "targetSeconds": 78,
+            "targetMoves": 12
+          },
+          {
+            "pairs": 6,
+            "targetSeconds": 66,
+            "targetMoves": 10
+          },
+          {
+            "pairs": 6,
+            "targetSeconds": 54,
+            "targetMoves": 9
+          },
+          {
+            "pairs": 6,
+            "targetSeconds": 42,
+            "targetMoves": 8
+          },
+          {
+            "pairs": 8,
+            "targetSeconds": 104,
+            "targetMoves": 16
+          },
+          {
+            "pairs": 8,
+            "targetSeconds": 88,
+            "targetMoves": 14
+          },
+          {
+            "pairs": 8,
+            "targetSeconds": 72,
+            "targetMoves": 12
+          },
+          {
+            "pairs": 8,
+            "targetSeconds": 56,
+            "targetMoves": 10
+          },
+          {
+            "pairs": 12,
+            "targetSeconds": 156,
+            "targetMoves": 24
+          },
+          {
+            "pairs": 12,
+            "targetSeconds": 132,
+            "targetMoves": 21
+          },
+          {
+            "pairs": 12,
+            "targetSeconds": 108,
+            "targetMoves": 18
+          },
+          {
+            "pairs": 12,
+            "targetSeconds": 84,
+            "targetMoves": 15
+          }
+        ],
+        "backImage": "",
+        "faces": [
+          {
+            "id": "1",
+            "name": "星星",
+            "symbol": "★",
+            "color": "#c79637",
+            "image": ""
+          },
+          {
+            "id": "2",
+            "name": "月亮",
+            "symbol": "☾",
+            "color": "#68618e",
+            "image": ""
+          },
+          {
+            "id": "3",
+            "name": "太陽",
+            "symbol": "☀",
+            "color": "#c77138",
+            "image": ""
+          },
+          {
+            "id": "4",
+            "name": "花朵",
+            "symbol": "✿",
+            "color": "#b85f78",
+            "image": ""
+          },
+          {
+            "id": "5",
+            "name": "愛心",
+            "symbol": "♥",
+            "color": "#b86756",
+            "image": ""
+          },
+          {
+            "id": "6",
+            "name": "音符",
+            "symbol": "♫",
+            "color": "#597e90",
+            "image": ""
+          },
+          {
+            "id": "7",
+            "name": "雨傘",
+            "symbol": "☂",
+            "color": "#468a91",
+            "image": ""
+          },
+          {
+            "id": "8",
+            "name": "雪花",
+            "symbol": "❄",
+            "color": "#548ea5",
+            "image": ""
+          },
+          {
+            "id": "9",
+            "name": "三葉草",
+            "symbol": "☘",
+            "color": "#628059",
+            "image": ""
+          },
+          {
+            "id": "10",
+            "name": "菱形",
+            "symbol": "◆",
+            "color": "#a77749",
+            "image": ""
+          },
+          {
+            "id": "11",
+            "name": "圓環",
+            "symbol": "◎",
+            "color": "#92769b",
+            "image": ""
+          },
+          {
+            "id": "12",
+            "name": "山丘",
+            "symbol": "▲",
+            "color": "#678676",
+            "image": ""
+          }
+        ]
+      },
+      "ui": {
+        "theme": {
+          "background": "#fff9ed",
+          "paper": "#fffdf6",
+          "ink": "#493527",
+          "accent": "#79b8e8",
+          "fontFamily": "sans",
+          "fontSize": 16,
+          "titleSize": 30,
+          "mobileTitleSize": 23,
+          "buttonRadius": 22,
+          "contentWidth": 1120
+        },
+        "phrases": {
+          "按「開始」挑戰": "按「開始」挑戰",
+          "關卡選擇": "關卡選擇",
+          "重新開始": "重新開始",
+          "返回遊戲室": "返回遊戲室",
+          "玩法說明": "玩法說明",
+          "關卡與設定": "關卡與設定",
+          "關卡": "關卡",
+          "設定": "設定",
+          "關閉": "關閉",
+          "重玩": "重玩",
+          "重玩本關": "重玩本關",
+          "下一關 →": "下一關 →",
+          "下一題 →": "下一題 →",
+          "開始": "開始",
+          "開始挑戰": "開始挑戰",
+          "暫停": "暫停",
+          "繼續": "繼續",
+          "繼續遊戲": "繼續遊戲",
+          "繼續挑戰": "繼續挑戰",
+          "提示": "提示",
+          "看更多提示": "看更多提示",
+          "查看原圖": "查看原圖",
+          "收起原圖": "收起原圖",
+          "再看一次": "再看一次",
+          "我記好了": "我記好了",
+          "翻格": "翻格",
+          "插旗": "插旗",
+          "再試一次": "再試一次",
+          "再挑戰一次": "再挑戰一次",
+          "重新挑戰": "重新挑戰",
+          "查看畫面": "查看畫面",
+          "查看卡牌": "查看卡牌",
+          "查看棋盤": "查看棋盤",
+          "查看答案": "查看答案",
+          "配對": "配對",
+          "翻牌": "翻牌",
+          "時間": "時間",
+          "剩餘地雷": "剩餘地雷",
+          "分數": "分數",
+          "總分": "總分",
+          "生命": "生命",
+          "步數": "步數",
+          "交換": "交換",
+          "到位": "到位",
+          "推動": "推動",
+          "目標": "目標",
+          "磚塊": "磚塊",
+          "擊中": "擊中",
+          "已還原": "已還原",
+          "記憶進度": "記憶進度",
+          "剩餘": "剩餘",
+          "密碼": "密碼",
+          "選取符號": "選取符號",
+          "確認密碼 →": "確認密碼 →",
+          "清除": "清除",
+          "開始記憶": "開始記憶",
+          "重來": "重來",
+          "再翻一頁": "再翻一頁",
+          "再抽一支": "再抽一支",
+          "複製這次結果": "複製這次結果",
+          "清空": "清空",
+          "本次翻閱與抽籤": "本次翻閱與抽籤",
+          "想問的事": "想問的事",
+          "近期結果": "近期結果",
+          "試換卡面與牌背": "試換卡面與牌背",
+          "恢復本局卡面": "恢復本局卡面"
+        },
+        "messages": {
+          "ready": "",
+          "paused": "",
+          "winTitle": "",
+          "lossTitle": "",
+          "resultText": ""
+        },
+        "instructions": "翻開兩張牌，找出相同作品。全部配對即可過關，時間及翻牌次數決定星等；超時仍可完成。",
+        "backgroundImage": "",
+        "panelImage": "",
+        "buttonImage": "",
+        "presentation": {
+          "version": 1,
+          "enabled": true,
+          "parts": {
+            "hostLeft": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/penguin-1787844397632.jpg"
+            },
+            "hostRight": {
+              "width": 56,
+              "height": 56,
+              "image": "assets/characters/images/chicken-1787844445027.jpg"
+            },
+            "metricMoves": {
+              "hidden": true
+            }
+          }
+        }
+      }
+    },
+    "id": "memory",
+    "kind": "game",
+    "releaseScope": "production",
+    "name": "記憶翻牌",
+    "description": "翻開兩張牌，找出相同圖案。24關，用時間與次數挑戰自己的紀錄。",
+    "mark": "▧",
+    "icon": "assets/games/icons/memory-demo.svg",
+    "status": "published",
+    "url": "games/memory/",
+    "order": 6,
+    "visible": true
+  }
+]
