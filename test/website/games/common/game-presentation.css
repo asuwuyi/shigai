@@ -1,0 +1,401 @@
+/* Shared game-room skin. Character images are existing author assets, never generated art. */
+body.game-presentation-active{position:static!important;inset:auto!important;min-height:100dvh;height:auto!important;overflow:auto!important;touch-action:manipulation;color:var(--game-ink,#493527)!important;background-color:var(--game-background,#fff9ed)!important;background-image:var(--game-backgroundImage,none),radial-gradient(#9c74410a .7px,transparent .7px)!important;background-size:cover,6px 6px;font-family:var(--game-font,system-ui)!important}
+.game-presentation-active .game-ui-room{position:relative!important;inset:auto!important;display:block!important;width:min(calc(100% - 24px),var(--game-contentWidth,1120px))!important;max-width:var(--game-contentWidth,1120px)!important;height:auto!important;min-height:0;margin:0 auto!important;padding:8px 8px max(12px,env(safe-area-inset-bottom))!important;box-sizing:border-box;--play-height:450px}
+.game-presentation-active .game-ui-heading{display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px auto;align-items:center;gap:10px;min-height:76px!important;margin:0 0 8px!important;padding:4px calc(var(--scroll-menu-icon-size,80px) + 10px) 4px 0!important;background:none!important;border:0!important;box-shadow:none!important}
+.game-presentation-active [data-ui-title]{font-size:var(--game-titleSize,30px)!important;font-weight:750!important;line-height:1.35!important;letter-spacing:.04em!important;margin:0!important;text-align:center;color:var(--game-ink)!important;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.game-presentation-active [data-ui-back]{position:relative!important;inset:auto!important;display:inline-flex!important;justify-content:center;align-items:center;width:44px;min-width:44px;min-height:44px;border:1.5px solid var(--game-ink)!important;border-radius:50%!important;color:var(--game-ink)!important;background:var(--game-paper)!important;font-size:24px!important;font-weight:600;text-decoration:none;padding:0!important;box-shadow:0 2px 0 #49352718!important}
+.game-presentation-active [data-ui-back]::before{display:none!important}
+.game-presentation-active .game-ui-heading :is(#gameHelpButton,#help,#gameOptionsButton,#openLevels){min-width:44px;min-height:44px;font-size:14px;flex-shrink:0;padding:6px 10px}
+.game-presentation-active :is(#gameHelpButton,#help){border-radius:50%!important;font-size:21px!important}
+.game-presentation-active :is(main,dialog) :is(button,a.button){font-family:var(--game-font,system-ui);touch-action:manipulation}
+.game-presentation-active :is(.game-ui-heading,.game-ui-controlbar,.actions,.mode-bar,.game-option-controls,.dialog-actions,.game-ui-dialog,.modes) button{background-color:var(--game-paper)!important;color:var(--game-ink)!important;border:1.5px solid var(--game-ink)!important;border-radius:var(--game-buttonRadius,22px)!important;box-shadow:0 2px 0 #49352718;min-height:44px;padding:8px 16px;font-size:var(--game-fontSize,16px);line-height:1.35;display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.game-presentation-active button:disabled{opacity:.42;cursor:default}
+.game-presentation-active :is(button,a,input,select,textarea):focus-visible{outline:3px solid #2077b5!important;outline-offset:4px}
+.game-presentation-active :is(.game-ui-controlbar,.modes) :is(#startButton,#start,#draw,button[aria-pressed=true]){background-color:var(--game-accent)!important;color:var(--game-accentInk,#493527)!important}
+.game-presentation-active :is(.stats,.readouts,.game-stats){display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0 10px!important;padding:0!important;font-size:13px!important;color:var(--game-ink)!important;letter-spacing:0!important;font-variant-numeric:tabular-nums}
+.game-presentation-active :is(.stats,.readouts,.game-stats)>:is(span,div){display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:34px;padding:3px 12px!important;border:1px solid color-mix(in srgb,var(--game-ink) 55%,var(--game-paper));border-radius:30px!important;background:var(--game-paper)!important;color:var(--game-ink)!important;line-height:1.4;white-space:nowrap}
+.game-presentation-active :is(.stats,.readouts,.game-stats) strong{font:700 18px/1.4 var(--game-font,system-ui)!important;color:inherit!important;min-width:0!important;margin:0!important;letter-spacing:0!important}
+.game-presentation-active :is(.stats,.readouts,.game-stats) small{font:inherit!important;color:inherit}
+.game-presentation-active .game-ui-metric [data-ui-metric-label]{font-size:.85em}
+.game-presentation-active [data-ui-stage]{position:relative;margin:8px auto!important;border:1.5px solid color-mix(in srgb,var(--game-ink) 50%,var(--game-paper));border-radius:20px;background-color:var(--game-paper);background-image:var(--game-panelImage,none);background-size:100% 100%;box-shadow:0 4px 14px #4935270b;max-width:100%;box-sizing:border-box}
+.game-presentation-active :is(.board-wrap,.board-viewport){padding:10px!important}
+.game-presentation-active .board-wrap .board{gap:7px}
+.game-presentation-active .card-side{border:1px solid #a68b67;border-radius:12px;box-shadow:0 3px 0 #49352716}
+.game-presentation-active .card-back{background:linear-gradient(145deg,#ecf6ff,#c8e4f4);color:var(--game-ink)}
+.game-presentation-active .board-viewport .cell{border-radius:6px;border-color:#91b5c9}
+.game-presentation-active .board-viewport .cell.revealed{background:#fbf1dd}
+.game-presentation-active .mode-bar{display:flex;justify-content:center;gap:10px;margin:8px 0;padding:0}
+.game-presentation-active .mode-bar [aria-pressed=true]{background:var(--game-accent)!important;color:var(--game-accentInk)!important}
+.game-presentation-active .game-ui-controlbar{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:12px 0 4px!important;padding:0!important}
+.game-presentation-active .toolbar:empty{display:none}
+.game-presentation-active #gameControls{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:10px auto;position:relative;max-width:400px}
+.game-presentation-active #gameControls button{min-width:48px;min-height:48px;padding:8px 14px;border:1.5px solid var(--game-ink);background:var(--game-paper);color:var(--game-ink)}
+.game-presentation-active #undoButton{margin-left:12px}
+.game-presentation-active :is(.status,.game-status,#status,#feedback){color:var(--game-ink);font-size:14px!important;line-height:1.6;letter-spacing:0;min-height:0;text-align:center;margin:6px 0}
+.game-presentation-active .game-ui-hosts{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:0 0 -2px;min-height:0;pointer-events:none}
+.game-presentation-active .game-ui-hosts img{display:block;object-fit:contain;max-width:25%;border:1px solid #bda586;border-radius:50%;background:var(--game-paper);box-shadow:0 2px 0 #49352712}
+.game-presentation-active .game-ui-hosts img[hidden]{display:none}
+.game-presentation-active .game-ui-hosts img:first-child{rotate:-5deg}.game-presentation-active .game-ui-hosts img:last-child{rotate:5deg}
+.game-presentation-active :is(.game-ui-dialog,.game-info-dialog,#resultDialog,#helpDialog){border:1.5px solid var(--game-ink)!important;border-radius:18px!important;background:var(--game-paper)!important;color:var(--game-ink)!important;box-shadow:0 12px 40px #24150c38;max-height:calc(100dvh - 32px);max-width:calc(100vw - 28px);overflow:auto}
+.game-presentation-active .game-ui-dialog{width:min(620px,calc(100vw - 28px));padding:0}
+.game-presentation-active .game-ui-dialog-heading{display:flex;justify-content:space-between;gap:16px;align-items:center;position:sticky;top:0;z-index:2;padding:12px 16px;border-bottom:1px solid #bda586;background:var(--game-paper)}
+.game-presentation-active .game-ui-dialog-heading h2{margin:0;font-size:21px}.game-presentation-active .game-ui-dialog-heading button{width:44px;font-size:24px!important;padding:0}
+.game-presentation-active .game-ui-dialog-content{padding:16px;line-height:1.8}
+.game-presentation-active .game-ui-dialog-content aside{padding:0;border:0;box-shadow:none;background:transparent}
+.game-presentation-active dialog::backdrop{background:#35271999}
+.game-presentation-active .sokoban-board{gap:4px}.game-presentation-active .soko-tile.wall{background:#84915c;border:1px solid #5b6948}.game-presentation-active .soko-tile{background:#f7eddc}.game-presentation-active .soko-goal{border-color:#4199d8}
+.game-presentation-active .choices{gap:10px!important}.game-presentation-active .choice{border:1.5px solid #b6a180;border-radius:12px;background:var(--game-paper);padding:8px;box-shadow:0 2px 0 #49352712}.game-presentation-active .choice.correct{outline:3px solid #308650}.game-presentation-active .choice.wrong{opacity:.65;outline:2px dashed #a34131}
+.game-presentation-active .rotation-board{gap:5px}.game-presentation-active .rotation-cell{border:1px solid #a58d6b;border-radius:9px;overflow:hidden;aspect-ratio:1}
+.game-presentation-active .room>.layout{display:block}.game-presentation-active .room .play{padding:0!important;border:0!important;box-shadow:none!important;background:transparent!important}
+.game-presentation-active .room .modes{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:8px 0 14px}
+.game-presentation-active .room .stage{height:clamp(260px,48dvh,460px);min-height:0!important;max-width:720px}
+.game-presentation-active .room .book-cover{background:linear-gradient(135deg,#a77141,#6b482e);border-color:#d7bd88}.game-presentation-active .room .result{background:var(--game-paper)!important;color:var(--game-ink)!important;border-color:#a48964!important}
+.game-presentation-active .room .result h2{color:var(--game-ink)!important}.game-presentation-active .room .result p{color:var(--game-ink)!important}
+.game-presentation-active .room .jar{background:linear-gradient(90deg,#ad7c49,#d2ad76,#a57544);border-color:#78583e}
+.game-presentation-active #gameQuestionControl{text-align:center;margin:10px auto}.game-presentation-active #gameQuestionControl button{padding:7px 18px;min-height:44px;border:1px solid var(--game-ink);background:var(--game-paper);color:var(--game-ink);border-radius:22px}
+.game-presentation-active .vault-room{max-width:var(--game-contentWidth,800px)!important}.game-presentation-active .vault-room .console{background:var(--game-paper)!important;color:var(--game-ink);border-color:#ad946f;margin-top:8px;padding:14px}
+.game-presentation-active .vault-room .safe{border-color:#816443;background:#ead5ad;height:280px}
+.game-presentation-active .vault-room .door{background:linear-gradient(110deg,#c5a274,#a67d4b 55%,#d2b989);border-color:#8b6a44;box-shadow:inset 0 0 0 6px #9a774a,inset 0 0 0 8px #e5d1aa}
+.game-presentation-active .vault-room .display{background:#fff4dc;border-color:#a78a5c}.game-presentation-active .vault-room :is(.display small,.display p,#signal,.serial,legend,.input-row label){color:#493527}.game-presentation-active .vault-room #signal{text-shadow:none}
+.game-presentation-active .vault-room .dial{background:#bc9458;border-color:#ead0a1}.game-presentation-active .vault-room .spokes{color:#fff1d2}
+.game-presentation-active .vault-room :is(button,input){color:var(--game-ink);background-color:var(--game-paper);border-color:#ac926c}.game-presentation-active .vault-room .symbols button[aria-pressed=true]{background:var(--game-accent);color:var(--game-accentInk);outline:2px solid #498ebf}
+.game-presentation-active .vault-room .symbols{grid-template-columns:repeat(6,minmax(0,1fr))}.game-presentation-active .vault-room .keypad{max-width:320px;gap:5px}
+.game-presentation-active .vault-room .keypad button{min-height:40px;font-size:18px}
+.game-presentation-active .game-ui-legacy-viewport{position:relative!important;height:min(70dvh,650px);min-height:240px;max-width:100%;overflow:hidden}
+.game-presentation-active .game-ui-legacy-viewport .game-tv-case{inset:0;margin:auto}
+.game-presentation-active .game-ui-load-status{position:absolute;inset:85px 0 auto;min-height:150px;z-index:10;background:var(--game-paper);color:var(--game-ink)}
+.game-presentation-active .game-ui-load-status[hidden]{display:none}
+.game-presentation-active .game-bar .game-title>span{display:none}.game-presentation-active .game-bar .game-title h1{font-size:var(--game-titleSize)!important;letter-spacing:.03em}
+.game-presentation-active .game-bar{display:flex!important;flex-wrap:wrap;gap:10px}.game-presentation-active .game-bar .game-navigation{display:flex;align-items:center;gap:8px}.game-presentation-active .game-bar .game-title{flex:1;min-width:80px}.game-presentation-active .game-bar .game-stats{flex-basis:100%;order:4}
+.game-presentation-active .game-bar .game-navigation .back img,.game-presentation-active .game-bar #backLabel{display:none}.game-presentation-active .game-bar .game-navigation .back .fallback-icon{display:inline!important}
+.game-presentation-active .game-shell .board{gap:12px;padding:10px}.game-presentation-active .game-shell .pane{border-width:1px;border-color:#aa906b;border-radius:12px}
+.game-presentation-active .game-shell .picture-card>footer{font-size:12px}.game-presentation-active .game-shell .desk-decoration{display:none}
+.game-presentation-active .game-shell .intro-companion .companion-face,.game-presentation-active .game-shell .completion-companion .companion-face{display:none}
+.game-ui-selection{position:fixed;z-index:2147483600;box-sizing:border-box;border:2px solid #219ee1;outline:1px solid #fff;pointer-events:none;box-shadow:0 0 0 1px #0877aa}
+.game-ui-selection[hidden]{display:none}.game-ui-resize-handle{position:absolute;right:-8px;bottom:-8px;display:block;width:16px;height:16px;background:#219ee1;border:2px solid #fff;border-radius:3px;pointer-events:auto;cursor:nwse-resize}
+@media(max-width:800px){.game-presentation-active .game-ui-heading{gap:6px;min-height:70px!important;padding-right:calc(var(--scroll-menu-icon-size,64px) + 4px)!important;grid-template-columns:40px minmax(0,1fr) 40px auto}.game-presentation-active [data-ui-title],.game-presentation-active .game-bar .game-title h1{font-size:var(--game-mobileTitleSize,23px)!important;letter-spacing:0!important}.game-presentation-active .game-ui-controlbar{gap:7px}.game-presentation-active .game-ui-controlbar button{font-size:14px;padding:8px 12px}.game-presentation-active .stats{gap:5px!important}.game-presentation-active .stats>span{font-size:12px!important;padding:3px 8px!important}.game-presentation-active .stats strong{font-size:16px!important}.game-presentation-active .game-ui-room{width:calc(100% - 12px)!important;padding-inline:4px!important}.game-presentation-active .game-ui-legacy-viewport{height:65dvh}.game-presentation-active .room .stage{height:43dvh;min-height:250px!important}.game-presentation-active .vault-room .safe{height:230px}.game-presentation-active .vault-room .console{padding:10px}.game-presentation-active .game-shell .board{padding:6px;gap:8px}.game-presentation-active .game-shell .board .pane{aspect-ratio:1}.game-presentation-active .game-ui-hosts img{max-width:100%}}
+@media(prefers-reduced-motion:reduce){.game-presentation-active *{scroll-behavior:auto!important}.game-presentation-active .game-ui-hosts img{rotate:none}}
+
+/* Legacy block alignment and first-screen controls. */
+.game-presentation-active .game-ui-room{justify-items:stretch!important;align-items:stretch!important}.game-presentation-active .game-ui-room>.game-ui-heading,.game-presentation-active .game-ui-legacy-viewport,.game-presentation-active .game-ui-room>.game-ui-controlbar,.game-presentation-active .game-ui-hosts{width:100%;justify-self:stretch}.game-presentation-active .site-privacy-footer{position:relative!important;inset:auto!important}
+@media(max-width:720px){.game-presentation-active .game-shell .board{grid-template-columns:1fr}.game-presentation-active .game-shell .picture-card{width:min(100%,max(160px,calc((100dvh - 300px)/2)));margin-inline:auto}.game-presentation-active .game-shell .picture-card .pane{width:100%;aspect-ratio:1}}
+
+.game-presentation-active[data-vault-mode=idle] #entry,.game-presentation-active[data-vault-mode=lost] #entry{display:none}
+
+.game-presentation-active .game-ui-metrics{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:6px 0 10px}.game-presentation-active .game-ui-metrics>.stats{margin:0!important}.game-presentation-active #gameLevelReadout{display:inline-flex;align-items:center;gap:7px;min-height:34px;padding:3px 12px;border:1px solid #aa9270;border-radius:30px;background:var(--game-paper);font-size:12px;white-space:nowrap}.game-presentation-active #gameLevelReadout strong{font-size:18px}
+
+.game-presentation-active .game-bar>#openLevels{display:inline-flex!important;width:44px;min-width:44px;padding:4px!important}.game-presentation-active .game-bar>#openLevels :is(b,small){display:none}.game-presentation-active .game-bar>#openLevels>span{font-size:22px}.game-presentation-active .game-bar .game-stats #progressDots{display:none}.game-presentation-active .game-ui-dialog-content .game-intro{display:block;padding:0;margin:0}.game-presentation-active .game-ui-dialog-content .companion:not(:has(img[src])){display:none}.game-presentation-active .vault-room .keypad button{min-height:44px}.game-presentation-active .game-ui-legacy-viewport{height:min(67dvh,620px)}
+@media(max-width:720px){.game-presentation-active .game-shell .picture-card{width:min(100%,max(150px,calc((100dvh - 400px)/2)))}.game-presentation-active .game-ui-legacy-viewport{height:65dvh}}
+
+body[data-game-ui-editor=true] .game-ui-hosts,body[data-game-ui-editor=true] .game-ui-hosts img{pointer-events:auto;cursor:move}
+
+/* Accepted storybook direction: paper, double-line mats and original-image stickers. */
+body.game-presentation-active{background-color:var(--game-background)!important;background-image:var(--game-backgroundImage,none),url("game-paper.svg")!important;background-size:cover,220px 220px!important}
+.game-presentation-active .game-ui-room{isolation:isolate;width:min(calc(100% - 28px),var(--game-contentWidth,1120px))!important;margin:12px auto 0!important;padding:14px 24px 12px!important}
+.game-ui-decoration{position:absolute;inset:0;z-index:-1;pointer-events:none;border:2px solid color-mix(in srgb,var(--game-ink) 75%,#b48a59);border-radius:30px 25px 32px 24px;background-color:color-mix(in srgb,var(--game-paper) 72%,transparent);background-image:url("game-paper.svg");box-shadow:inset 0 0 0 5px #fff9ed88,0 4px 0 #80613c12}
+.game-ui-decoration::before{content:"";position:absolute;inset:6px;border:1px solid #a880504f;border-radius:24px 20px 27px 19px;pointer-events:none}
+.game-ui-decoration::after{content:"";position:absolute;inset:auto 0 0;height:100px;background:url("game-sprigs.svg") left bottom/130px 96px no-repeat,url("game-sprigs.svg") right bottom/130px 96px no-repeat;opacity:.8;border-radius:inherit;pointer-events:none}
+.game-presentation-active .game-ui-heading{min-height:78px!important;margin-bottom:8px!important;gap:10px}
+.game-presentation-active [data-ui-title]{font-weight:900!important;letter-spacing:.045em!important;text-shadow:0 1px 0 var(--game-paper);overflow:visible;white-space:normal;line-height:1.2!important;overflow-wrap:anywhere}
+.game-presentation-active [data-ui-title]::before,.game-presentation-active [data-ui-title]::after{content:"";display:inline-block;vertical-align:middle;width:18px;height:20px;margin:0 10px;background:linear-gradient(35deg,transparent 42%,#d89b4b 43% 57%,transparent 58%) 0 0/7px 13px no-repeat,linear-gradient(15deg,transparent 42%,#d89b4b 43% 57%,transparent 58%) 10px 7px/7px 13px no-repeat}
+.game-presentation-active [data-ui-title]::after{transform:scaleX(-1)}
+.game-presentation-active [data-ui-back]{border-width:2px!important;box-shadow:0 3px 0 #80613c26!important;background-image:url("game-paper.svg")!important}
+.game-presentation-active .game-ui-heading :is(#gameHelpButton,#help,#gameOptionsButton,#openLevels){border-width:2px!important;box-shadow:0 3px 0 #80613c26;background-image:url("game-paper.svg")!important}
+.game-presentation-active :is(.game-ui-controlbar,.game-option-controls,.dialog-actions,.modes,.mode-bar) button{border-width:2px!important;font-weight:750;border-radius:var(--game-buttonRadius,24px)!important;box-shadow:0 4px 0 #80613c32, inset 0 0 0 3px #fffdf633;background-image:var(--game-buttonImage,none),url("game-paper.svg");background-size:100% 100%,180px;min-height:48px;transition:translate .12s,box-shadow .12s}
+.game-presentation-active :is(.game-ui-controlbar,.dialog-actions,.modes) button:active:not(:disabled){translate:0 2px;box-shadow:0 2px 0 #80613c32}
+.game-presentation-active .game-ui-controlbar{gap:14px;margin:15px 0 3px!important}
+.game-presentation-active .game-ui-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:24px;height:24px;line-height:1;color:var(--game-ink);pointer-events:none}
+.game-presentation-active .game-ui-icon svg,.game-presentation-active .game-ui-icon img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.game-presentation-active [data-ui-part=help]>.game-ui-icon,.game-presentation-active [data-ui-part=options]>.game-ui-icon{width:20px;height:20px}
+.game-presentation-active .game-ui-metrics{gap:8px;margin:3px 0 10px}.game-presentation-active .game-ui-metrics>.stats{display:contents!important}
+.game-presentation-active :is(.stats,.readouts,.game-stats){gap:8px;margin:3px 0 10px!important}
+.game-presentation-active :is(.game-ui-metric,.stat-pill){border:1.7px solid #8e673f!important;background-image:url("game-paper.svg")!important;border-radius:40% 35% 38% 42%/50% 50% 48% 45%!important;min-height:36px;box-shadow:0 3px 0 #8b623526,inset 0 0 0 3px #fffdf699;gap:6px;padding:4px 12px!important;font-weight:650}
+.game-presentation-active .game-ui-metric .game-ui-icon{width:22px;height:22px}
+.game-presentation-active .game-ui-metric [data-ui-metric-label]{font-size:11px;color:color-mix(in srgb,var(--game-ink) 82%,var(--game-paper));font-weight:550}
+.game-presentation-active :is(.stats,.readouts,.game-stats) strong,.game-presentation-active #gameLevelReadout strong{font-weight:800!important;font-size:18px}
+.game-presentation-active [data-ui-stage]{border:2px solid #a77b48;border-radius:28px 25px 28px 23px;padding:14px!important;background-color:color-mix(in srgb,var(--game-paper) 50%,#f2dcaf);background-image:var(--game-panelImage,none),url("game-paper.svg");background-size:100% 100%,180px 180px;box-shadow:0 0 0 4px color-mix(in srgb,var(--game-paper) 82%,#edd2a1),0 0 0 5.5px #bc976778,inset 0 0 0 4px #fff9ed77,0 5px 0 #80613c16;margin:12px auto!important}
+.game-presentation-active .board-wrap .board{max-width:920px;gap:12px}
+.game-presentation-active .card{aspect-ratio:1;border-radius:16px}
+.game-presentation-active .card-side{border:2px solid #fbf8ee;border-radius:15px;box-shadow:0 3px 0 #99744470,0 0 0 1px #a5865b,0 6px 10px #7a593821;inset:1px;background-color:var(--game-paper)}
+.game-presentation-active .card-back{background-image:url("game-feather.svg"),url("game-paper.svg");background-position:center;background-size:54% 54%,160px;background-repeat:no-repeat,repeat;color:transparent}
+.game-presentation-active .card-back::after{content:"";position:absolute;inset:6px;border:1.7px solid #6792ac;border-radius:11px;pointer-events:none}
+.game-presentation-active .card-back>span{border:0;background:transparent;color:transparent;font-size:0}
+.game-presentation-active .card-back:has(img){background-image:url("game-paper.svg")}
+.game-presentation-active .card-side img{padding:5px;border-radius:11px}
+.game-presentation-active .card.is-matched .card-front{border-color:#91ad67;background-color:#f0f2db;box-shadow:0 3px 0 #76934670,0 0 0 1px #6f8b4e}
+.game-presentation-active .card.is-matched .card-front::after{color:#41673b;background:#f9fff0e8;border:1px solid #6f8b4e;border-radius:50%;width:21px;height:21px;display:grid;place-items:center;bottom:6px;right:6px}
+.game-presentation-active .puzzle-board,.game-presentation-active .rotation-board{background:#fff9ed;padding:7px;border:2px solid #b08a58;border-radius:14px;box-shadow:0 3px 0 #99744444;gap:5px}
+.game-presentation-active .puzzle-tile,.game-presentation-active .rotation-cell{border:1px solid #c4a77e;border-radius:5px;box-shadow:inset 0 0 0 1px #fff6}
+.game-presentation-active .board-viewport .board{padding:4px;background:#f6e4c5;border:1px solid #b7976c;border-radius:12px;gap:4px}
+.game-presentation-active .board-viewport .cell{border:1px solid #79926c;background:linear-gradient(145deg,#dce8c5,#afc499);border-radius:6px;box-shadow:inset 0 2px 0 #fff9,0 2px 0 #738859;min-width:0;min-height:0;font-weight:850}
+.game-presentation-active .board-viewport .cell.revealed{background:#fff4dc;border-color:#d5c19c;box-shadow:inset 0 1px 2px #5c43241c}
+.game-presentation-active .sokoban-board{background:#f5e8d0;padding:7px;border:1px solid #b29469;border-radius:13px;box-shadow:0 3px 0 #9a795349;gap:3px}
+.game-presentation-active .soko-tile{background-color:#f7e9ce;background-image:linear-gradient(0deg,transparent 88%,#b2946922 89%);border:1px solid #dbc39c;border-radius:5px}
+.game-presentation-active .soko-tile.wall{background-color:#aa8151;background-image:linear-gradient(0deg,transparent 42%,#78563555 44% 49%,transparent 51%);box-shadow:inset 0 2px 0 #f7dfae,inset 0 -3px 0 #7d5a35;border-color:#86623f}
+.game-presentation-active .soko-box{background:#d5ac71;border-color:#946c40;box-shadow:inset 0 0 0 3px #f4cd8d}
+.game-presentation-active .soko-goal{border-color:#c58f36;background:#f7d75b33}
+.game-presentation-active :is(#questionArea,.clue-frame){overflow:hidden}.game-presentation-active #questionArea{padding:14px!important;min-height:250px}
+.game-presentation-active .clue-frame,.game-presentation-active .main-art,.game-presentation-active .memory-card{border:5px solid #fffdf6!important;outline:1px solid #b28d5b;border-radius:10px;box-shadow:0 4px 0 #9c784b33;background-color:#fff9ed}
+.game-presentation-active .choices{gap:10px!important;margin:14px auto 4px!important}.game-presentation-active .choice{border:2px solid #a88657;padding:8px;box-shadow:0 3px 0 #9c784b33;background-image:url("game-paper.svg");border-radius:14px}
+.game-presentation-active .choice img{border:3px solid #fffdf6;border-radius:7px;background:#fffdf6}.game-presentation-active .choice-label{font-weight:800;border-radius:30px;min-width:28px;min-height:24px;background:#f5e8cd}
+.game-presentation-active .choice.correct{outline:3px solid #678f50;background-color:#ebf2d9}.game-presentation-active .choice.wrong{outline:2px dashed #a34d3d}
+.game-presentation-active .swatches{border:2px solid #fffdf6;outline:1px solid #ba9a6a;border-radius:8px;box-shadow:0 2px 0 #a7875b33}
+.game-presentation-active .memory-card.absent{background:#fff8e8;border:2px dashed #a88657!important;color:#926a3d;outline:0}
+.game-presentation-active :is(.stage-wrap):has(canvas){width:100%!important;max-width:100%!important;background-image:var(--game-panelImage,none),url("game-garden.svg");background-position:center;background-size:100% 100%,cover;display:grid;place-items:center;padding:4px!important;overflow:hidden}
+.game-presentation-active .stage-wrap> #stage{width:min(100%,calc(var(--play-height,440px) * .75));max-width:480px;position:relative}
+.game-presentation-active .stage-wrap canvas{background:transparent!important;border:0;border-radius:20px;outline:none}
+.game-presentation-active[data-game-presentation=breakout] .stage-wrap:has(canvas){background-image:var(--game-panelImage,none),linear-gradient(#edf4f0dd,#c3d9d5bb),url("game-paper.svg");background-size:100% 100%,100% 100%,180px}
+.game-presentation-active #gameControls button{border-radius:14px!important;border-width:2px;box-shadow:0 3px 0 #80613c32;background-image:url("game-paper.svg")}
+.game-presentation-active #pauseCover{background:color-mix(in srgb,var(--game-paper) 90%,transparent)!important;border:0;border-radius:inherit;font-size:21px;font-weight:750;backdrop-filter:blur(4px)}
+.game-presentation-active .game-ui-hosts{min-height:78px;padding:0 7px;align-items:center;margin:0!important}
+.game-presentation-active .game-ui-hosts img{padding:4px;border:2px solid #fff9ed;border-radius:13px;background:#fffdf6;object-fit:contain;box-sizing:content-box;box-shadow:0 0 0 1px #a38259,0 4px 0 #80613c3d;max-width:20%;position:relative}
+.game-presentation-active .game-ui-hosts img:first-child{rotate:-8deg}.game-presentation-active .game-ui-hosts img:last-child{rotate:8deg}
+.game-presentation-active .room .stage{background-color:color-mix(in srgb,var(--game-paper) 65%,#e6d4a6);background-image:var(--game-panelImage,none),url("game-paper.svg");max-width:850px;border-radius:26px}
+.game-presentation-active .room .stage::before{background:radial-gradient(ellipse,#f8edcc,transparent 68%);width:80%;height:90%;border-radius:45%}
+.game-presentation-active .room .book-cover{background-image:repeating-linear-gradient(90deg,#85592b0a 0 2px,#ffeaab08 2px 4px),linear-gradient(110deg,#bb925c,#88633c);border:2px solid #6e4e2f;box-shadow:inset 6px 0 #e2c28e77,inset 10px 0 #8f6e45,7px 5px 0 #fcf4df,9px 7px 0 #ab8f63,13px 11px 0 #a37e3940;color:#fff9ed}
+.game-presentation-active .room .book-cover b{font-size:28px;text-shadow:0 2px 0 #684520}.game-presentation-active .room .jar{border:2px solid #76502a;border-top:9px solid #c7a064;background-image:linear-gradient(90deg,#b98b52,#e2c08a,#ad7944);box-shadow:inset 0 0 0 4px #ebce9977,0 4px 0 #88654466;color:#fff8dc}
+.game-presentation-active .room .sticks i{background:linear-gradient(90deg,#eac789,#fff0c5,#d1a45e);border-color:#8e693d}.game-presentation-active .room .result{border:2px solid #b18b55!important;box-shadow:0 3px 0 #9973424d;background-image:url("game-paper.svg")}
+.game-presentation-active .vault-room .safe{border-width:3px;border-color:#8e6f47;border-radius:22px;background-image:url("game-paper.svg");box-shadow:inset 0 0 0 5px #e8cf9b,0 4px 0 #9a785244}
+.game-presentation-active .vault-room .console{border-radius:24px;border:1.5px solid #b89c73;box-shadow:inset 0 0 0 4px #fffdf680}
+.game-presentation-active :is(.game-ui-dialog,.game-info-dialog,#resultDialog,#helpDialog){border:2px solid #8b663e!important;border-radius:24px 20px 24px 22px!important;background-image:var(--game-panelImage,none),url("game-paper.svg");box-shadow:0 0 0 5px #fff9edbb,0 20px 60px #49352744}
+.game-presentation-active .game-ui-legacy-viewport{padding:5px!important;box-shadow:0 0 0 4px #fff9ed,0 0 0 5px #b7996d77}
+.game-presentation-active .game-shell .pane{border:5px solid #fffdf6;outline:1px solid #a1845d;box-shadow:0 4px 0 #a2875d33;border-radius:12px}
+.game-presentation-active .game-shell .picture-card{background:transparent;border:0;box-shadow:none}.game-presentation-active .game-shell .board{background-image:var(--game-panelImage,none),url("game-paper.svg")}
+.game-presentation-active .site-privacy-footer{font-size:11px!important;margin-top:0!important;padding:10px 8px!important}
+@media(max-width:800px){
+ .game-presentation-active .game-ui-room{width:calc(100% - 14px)!important;margin-top:7px!important;padding:8px 11px 6px!important}
+ .game-presentation-active .game-ui-heading{min-height:76px!important;gap:5px}.game-presentation-active [data-ui-title]{font-size:var(--game-mobileTitleSize,23px)!important;letter-spacing:.02em!important}
+ .game-presentation-active [data-ui-title]::before,.game-presentation-active [data-ui-title]::after{width:9px;height:13px;margin:0 4px;background-size:5px 9px,4px 8px;background-position:0 0,5px 4px}
+ .game-presentation-active [data-ui-stage]{padding:9px!important;border-radius:21px 19px 23px 18px}
+ .game-presentation-active .game-ui-metrics{gap:5px}.game-presentation-active :is(.stats,.readouts,.game-stats){gap:5px!important}
+ .game-presentation-active :is(.game-ui-metric,.stat-pill){padding:4px 8px!important;gap:4px;min-height:33px}.game-presentation-active .game-ui-metric [data-ui-metric-label]{font-size:10px}.game-presentation-active .game-ui-metric .game-ui-icon{width:17px;height:17px}
+ .game-presentation-active :is(.stats,.readouts,.game-stats) strong,.game-presentation-active #gameLevelReadout strong{font-size:15px!important}
+ .game-presentation-active .game-ui-controlbar{gap:8px;margin-top:13px!important}.game-presentation-active .game-ui-controlbar button{min-height:44px;padding:7px 11px;font-size:14px}
+ .game-presentation-active .game-ui-icon{width:22px;height:22px}.game-presentation-active .game-ui-hosts{min-height:77px;padding:0 4px}
+ .game-presentation-active .game-ui-hosts img{max-width:20%}.game-presentation-active .game-ui-decoration::after{height:88px;background-size:105px 80px}
+ .game-presentation-active .board-wrap .board{gap:10px}.game-presentation-active .card-side{border-radius:12px}.game-presentation-active .card-back::after{inset:5px;border-radius:8px}
+ .game-presentation-active #questionArea{min-height:230px;padding:10px!important}.game-presentation-active .choices{gap:7px!important}.game-presentation-active .choice{padding:6px;border-radius:10px}
+ .game-presentation-active .room .stage{min-height:240px!important}.game-presentation-active .room .book-art{width:170px;height:220px}
+ .game-presentation-active .game-ui-legacy-viewport{height:min(59dvh,540px)}
+}
+@media(prefers-reduced-motion:reduce){.game-presentation-active button{transition:none!important}.game-presentation-active .game-ui-hosts img{rotate:none}}
+
+body.game-presentation-active [hidden]{display:none!important}
+.game-presentation-active .game-ui-heading{grid-template-columns:44px minmax(0,1fr) 44px!important}.game-presentation-active .game-bar.game-ui-heading{display:grid!important;grid-template-columns:44px minmax(0,1fr) 44px}.game-presentation-active .game-bar .game-stats{grid-column:1 / -1}.game-presentation-active .room #gameQuestionControl{display:inline-flex;align-items:center;margin:0!important}.game-presentation-active .room #gameQuestionControl button{min-height:48px}.game-presentation-active .room .actions{align-items:center}.game-presentation-active .room .stage{height:clamp(260px,39dvh,390px)}
+@media(max-width:800px){.game-presentation-active .game-ui-heading{grid-template-columns:42px minmax(0,1fr) 42px!important}.game-presentation-active .room .stage{height:35dvh;min-height:250px!important}.game-presentation-active .room #gameQuestionControl button{min-height:44px}}
+
+/* Layout trace: prevent collapsed body margins and inherited footer columns. */
+body.game-presentation-active{display:flow-root}
+.game-presentation-active .game-ui-controlbar{flex-direction:row!important}
+.game-presentation-active .site-privacy-footer{flex-direction:row!important;justify-content:center;align-items:center;gap:8px!important}
+body.game-presentation-active #questionArea{min-height:min(350px,var(--play-height,350px))}
+.game-presentation-active .memory-grid{width:100%;max-width:600px}
+.game-presentation-active #openLevels small{display:none}
+.game-presentation-active .room :is(#gameHistoryButton,#gameQuestionControl button){font-size:0!important;min-width:44px;width:44px;padding:8px;min-height:44px}
+.game-presentation-active .room #gameQuestionControl{margin:0!important}
+@media(min-width:801px){.game-presentation-active .game-ui-legacy-viewport{height:min(61dvh,555px)}}
+@media(min-width:721px){.game-presentation-active .game-shell .picture-card{width:min(100%,max(180px,calc(100dvh - 420px)));justify-self:center}}
+
+.game-presentation-active .room .book-cover b{white-space:nowrap;flex:none;line-height:1.15}.game-ui-custom-prop>:not(.game-ui-prop-image){visibility:hidden!important}.game-ui-prop-image{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;pointer-events:none}
+
+@media(min-width:721px){.game-presentation-active .game-shell .picture-card{width:min(100%,max(180px,calc(100dvh - 430px)))}}
+
+/* ===== Storybook Reference UI Alignment (2027-01-01) ===== */
+.game-presentation-active .game-ui-room{padding:12px 24px 10px!important}
+.game-ui-decoration{border-color:#7d5b3a;box-shadow:inset 0 0 0 5px #fff9ed99,0 5px 0 #7a58341c}
+.game-ui-decoration::before{border-color:#b28a5966}
+.game-ui-decoration::after{display:none!important;content:none!important;background:none!important}
+.game-presentation-active .game-ui-corners{position:absolute;inset:auto 0 0;display:flex;justify-content:space-between;align-items:flex-end;pointer-events:none;z-index:0;padding:0 6px 4px;border-radius:inherit;overflow:visible}
+.game-presentation-active .game-ui-corners img{display:block;max-width:180px;max-height:120px;width:auto;height:auto;object-fit:contain;pointer-events:none}
+.game-presentation-active .game-ui-corners img[hidden]{display:none!important}
+body[data-game-ui-editor=true] .game-ui-corners,body[data-game-ui-editor=true] .game-ui-corners img{pointer-events:auto;cursor:move}
+
+/* Exact mathematical centering for all circular & symbol buttons */
+.game-presentation-active :is([data-ui-back],#gameHelpButton,#help,.game-ui-dialog-heading button,.game-info-close){width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;padding:0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;letter-spacing:0!important;text-indent:0!important;text-align:center!important;border-radius:50%!important;box-sizing:border-box!important}
+.game-presentation-active .game-ui-glyph{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;line-height:1;pointer-events:none}
+.game-presentation-active .game-ui-glyph svg{display:block;width:100%;height:100%}
+.game-presentation-active .game-bar .game-navigation .back:has(.game-ui-glyph) .fallback-icon{display:none!important}
+.game-presentation-active :is(#gameControls button:not(#undoButton),.vault-room .symbols button,.vault-room .keypad button){display:inline-flex!important;align-items:center!important;justify-content:center!important;padding:0!important;line-height:1!important;letter-spacing:0!important;text-align:center!important}
+.game-presentation-active .card.is-matched .card-front::after{display:inline-flex!important;align-items:center!important;justify-content:center!important;line-height:1!important;padding:0!important}
+.game-presentation-active .vault-room .dial{display:flex!important;align-items:center!important;justify-content:center!important;padding:0!important}
+.game-presentation-active .vault-room .spokes{display:flex!important;align-items:center!important;justify-content:center!important;width:100%;height:100%;line-height:1!important;padding:0!important;margin:0!important}
+.game-presentation-active [data-ui-title]::before,.game-presentation-active [data-ui-title]::after{width:22px;height:20px;margin:0 8px;background:linear-gradient(38deg,transparent 38%,#ec9233 40% 60%,transparent 62%) 0 1px/8px 14px no-repeat,linear-gradient(14deg,transparent 38%,#ec9233 40% 60%,transparent 62%) 11px 7px/8px 12px no-repeat}
+.game-presentation-active :is(.game-ui-metric,.stat-pill){border-radius:999px!important;border:1.8px solid #7d5937!important;background:#fffdf7!important;box-shadow:0 2.5px 0 #7c583426!important;padding:4px 14px!important}
+.game-presentation-active :is(.game-ui-controlbar,.game-option-controls,.dialog-actions,.modes,.mode-bar) button{border:2px solid #5e4129!important;box-shadow:0 3.5px 0 #6e4e3133,inset 0 2px 0 #ffffff99;background-color:#fffdf6!important}
+.game-presentation-active :is(.game-ui-controlbar,.modes) :is(#startButton,#start,#draw,button[aria-pressed=true]){background-color:#6db3e8!important;color:#fffdf6!important;border-color:#493527!important;text-shadow:0 1px 0 #31699866}
+.game-presentation-active :is(.game-ui-controlbar,.modes) :is(#startButton,#start,#draw):disabled{background-color:#c6dfee!important;color:#556b7d!important;text-shadow:none}
+
+/* Corner hosts tucked neatly alongside bottom controls on desktop to match reference composition & preserve first-screen fit */
+.game-presentation-active .game-ui-controlbar{position:relative;z-index:2}
+@media(min-width:801px){
+ .game-presentation-active .game-ui-controlbar{padding-inline:86px!important}
+ .game-presentation-active .game-ui-hosts{min-height:60px!important;margin:-54px 0 0!important;padding:0 6px!important;align-items:end!important}
+}
+@media(max-width:800px){
+ .game-presentation-active [data-ui-title]::before,.game-presentation-active [data-ui-title]::after{width:13px;height:13px;margin:0 4px;background-size:5px 9px,5px 8px;background-position:0 1px,7px 4px}
+ .game-presentation-active :is([data-ui-back],#gameHelpButton,#help){width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important}
+ .game-presentation-active .game-ui-glyph{width:20px;height:20px}
+ .game-presentation-active .game-ui-hosts{min-height:46px!important;margin:-6px 0 0!important;padding:0 2px!important;align-items:end!important}
+ .game-presentation-active .game-ui-hosts img{width:42px!important;height:42px!important;padding:2px!important;border-radius:10px!important}
+ .game-presentation-active .game-ui-corners img{max-width:110px;max-height:74px}
+}
+
+/* Fix stage centering for arcade games (Sokoban, Puzzle, Catch, Breakout) */
+.game-presentation-active .stage-wrap{width:100%!important;max-width:100%!important;margin:8px auto!important;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.game-presentation-active .stage-wrap>#stage{width:100%!important;max-width:100%!important;margin:0 auto!important;display:flex;justify-content:center;align-items:center}
+.game-presentation-active .stage-wrap:has(canvas)>#stage{width:min(100%,calc(var(--play-height,440px) * .78))!important;max-width:460px!important}
+.game-presentation-active .puzzle-board{width:min(100%,400px)!important;margin:0 auto!important}
+
+/* 01. Magnifier: circular lens clue + 2x2 large artwork cards */
+.game-presentation-active[data-game-presentation=magnifier] #questionArea{min-height:0!important;max-height:none!important;overflow:visible!important;padding:12px 16px!important}
+.game-presentation-active[data-game-presentation=magnifier] .clue-frame{width:168px!important;height:168px!important;border-radius:50%!important;border:5px solid #fffdf6!important;outline:2.5px solid #6b4b2e!important;box-shadow:0 0 0 6px #faf0d8,0 0 0 8px #b0885788,0 5px 12px #52381c22!important;margin:0 auto 10px!important;overflow:hidden}
+.game-presentation-active[data-game-presentation=magnifier] #clue{width:100%;height:100%;border-radius:50%}
+.game-presentation-active[data-game-presentation=magnifier] .choices{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:600px;margin:10px auto 0!important;gap:12px!important}
+.game-presentation-active[data-game-presentation=magnifier] .choice{position:relative;padding:6px!important;border-radius:14px!important;background:#fffdf6!important;border:2px solid #9f7c50!important;box-shadow:0 3px 0 #8a643c2b}
+.game-presentation-active[data-game-presentation=magnifier] .choice img{height:108px!important;object-fit:cover;border:0!important;border-radius:9px!important;background:#f7ecd5}
+.game-presentation-active[data-game-presentation=magnifier] .choice span{position:absolute;top:9px;left:9px;width:24px;height:24px;min-width:24px;padding:0;border-radius:50%;background:#fffdf6eb;border:1.5px solid #7d5937;font-size:12px;font-weight:800;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+.game-presentation-active[data-game-presentation=magnifier] .choice.wrong span{width:auto;padding:0 8px;border-radius:999px}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=magnifier] .clue-frame{width:128px!important;height:128px!important}
+ .game-presentation-active[data-game-presentation=magnifier] .choice img{height:76px!important}
+ .game-presentation-active[data-game-presentation=magnifier] .choices{gap:8px!important}
+}
+
+/* 02. Palette: featured artwork + 2x2 (desktop) / 1x4 (mobile) horizontal swatch pills with radio indicator */
+.game-presentation-active[data-game-presentation=palette] #questionArea{min-height:0!important;max-height:none!important;overflow:visible!important;padding:12px 16px!important}
+.game-presentation-active[data-game-presentation=palette] .main-art{width:min(100%,440px)!important;height:196px!important;margin:0 auto!important;border-radius:15px!important;padding:4px}
+.game-presentation-active[data-game-presentation=palette] .choices{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:740px;margin:12px auto 0!important;gap:12px!important}
+.game-presentation-active[data-game-presentation=palette] .choice{flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;gap:10px!important;padding:8px 12px!important;border-radius:16px!important;border:2px solid #9f7c50!important;background:#fffdf6!important}
+.game-presentation-active[data-game-presentation=palette] .choice.correct{border-color:#3a8ad1!important;outline:2px solid #3a8ad1;background:#eef6fd!important}
+.game-presentation-active[data-game-presentation=palette] .choice-radio{flex:none;width:24px;height:24px;padding:0;border-radius:50%;border:2px solid #6b4b2e;background:#fffdf6;display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:900;line-height:1}
+.game-presentation-active[data-game-presentation=palette] .choice.correct .choice-radio{background:#3a8ad1;border-color:#2b6da8;color:#fff}
+.game-presentation-active[data-game-presentation=palette] .choice.correct .choice-radio::after{content:"✓"}
+.game-presentation-active[data-game-presentation=palette] .choice.wrong .choice-radio{background:#c55342;border-color:#913426;color:#fff}
+.game-presentation-active[data-game-presentation=palette] .choice.wrong .choice-radio::after{content:"×"}
+.game-presentation-active[data-game-presentation=palette] .swatches{flex:1;height:42px!important;border-radius:9px!important;border:1.5px solid #8a643c!important;outline:0!important}
+.game-presentation-active[data-game-presentation=palette] .choice-label{flex:none;font-size:12px!important;padding:2px 7px;min-width:24px}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=palette] .main-art{height:112px!important}
+ .game-presentation-active[data-game-presentation=palette] .choices{grid-template-columns:1fr!important;margin-top:6px!important;gap:6px!important}
+ .game-presentation-active[data-game-presentation=palette] .choice{padding:5px 9px!important;gap:8px!important}
+ .game-presentation-active[data-game-presentation=palette] .swatches{height:30px!important}
+ .game-presentation-active[data-game-presentation=palette] .choice-radio{width:20px;height:20px}
+}
+
+/* 03. Missing: horizontal framed memory tray + orange-sparkled prompt + 2x2 artwork cards */
+.game-presentation-active[data-game-presentation=missing] #questionArea{min-height:0!important;max-height:none!important;overflow:visible!important;padding:12px 16px!important}
+.game-presentation-active[data-game-presentation=missing] .memory-grid{display:grid!important;grid-template-columns:repeat(var(--count,3),minmax(0,1fr))!important;width:min(100%,640px)!important;max-width:640px!important;margin:0 auto!important;padding:10px!important;border:2px solid #b59062;border-radius:18px;background:#fff9edcc;box-shadow:0 0 0 3px #f5e6c5,0 0 0 4.5px #c5a27477;gap:10px!important}
+.game-presentation-active[data-game-presentation=missing] .memory-card{aspect-ratio:1;max-height:112px;width:100%;margin:auto;border-radius:12px!important;border:3px solid #fffdf6!important;outline:1.5px solid #a88354}
+.game-presentation-active[data-game-presentation=missing] .memory-card.absent{border:2.5px dashed #5e4129!important;outline:0!important;background:#fffaf0!important;color:#5e4129!important;font-size:34px!important;font-weight:900}
+.game-presentation-active .missing-prompt-heading{margin:12px 0 4px;text-align:center;font-size:18px;font-weight:850;color:#4e3626;letter-spacing:.04em}
+.game-presentation-active .missing-prompt-heading::before,.game-presentation-active .missing-prompt-heading::after{content:"";display:inline-block;vertical-align:middle;width:16px;height:14px;margin:0 7px;background:linear-gradient(38deg,transparent 38%,#ec9233 40% 60%,transparent 62%) 0 0/6px 11px no-repeat,linear-gradient(14deg,transparent 38%,#ec9233 40% 60%,transparent 62%) 8px 4px/6px 10px no-repeat}
+.game-presentation-active .missing-prompt-heading::after{transform:scaleX(-1)}
+.game-presentation-active[data-game-presentation=missing] .choices{grid-template-columns:repeat(2,minmax(0,1fr))!important;max-width:600px;margin:8px auto 0!important;gap:10px!important}
+.game-presentation-active[data-game-presentation=missing] .choice{position:relative;padding:6px!important;border-radius:14px!important;background:#fffdf6!important}
+.game-presentation-active[data-game-presentation=missing] .choice img{height:102px!important;object-fit:cover;border:0!important;border-radius:9px!important}
+.game-presentation-active[data-game-presentation=missing] .choice-label{position:absolute;top:9px;left:9px;width:24px;height:24px;min-width:24px;padding:0;border-radius:50%;font-size:12px!important;line-height:1;display:inline-flex;align-items:center;justify-content:center;background:#fffdf6eb;border:1.5px solid #7d5937}
+.game-presentation-active[data-game-presentation=missing] .choice.wrong .choice-label{width:auto;padding:0 8px;border-radius:999px}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=missing] .memory-grid{padding:7px!important;gap:6px!important}
+ .game-presentation-active[data-game-presentation=missing] .memory-card{max-height:66px;font-size:24px!important}
+ .game-presentation-active .missing-prompt-heading{font-size:15px;margin:8px 0 4px}
+ .game-presentation-active[data-game-presentation=missing] .choice img{height:72px!important}
+}
+
+/* 04. Sokoban: mossy olive stone walls, parchment checkerboard floor, blue ring goals, cross D-pad */
+.game-presentation-active[data-game-presentation=sokoban] .sokoban-board{width:min(100%,370px)!important;margin:0 auto!important;background:#efe0c3!important;padding:8px!important;border:2px solid #9d7d52!important;border-radius:16px!important;box-shadow:0 4px 0 #8a643c33!important;gap:3px!important}
+.game-presentation-active[data-game-presentation=sokoban] .soko-tile{background-color:#faf1de!important;background-image:none!important;border:1px solid #e1cca6!important;border-radius:6px!important}
+.game-presentation-active[data-game-presentation=sokoban] .soko-tile:nth-child(even){background-color:#f3e5c9!important}
+.game-presentation-active[data-game-presentation=sokoban] .soko-tile.wall{background:linear-gradient(155deg,#8f9e62,#73834c)!important;border:1.5px solid #556438!important;border-radius:7px!important;box-shadow:inset 0 2px 0 #b5c486,inset 0 -2px 0 #556438!important}
+.game-presentation-active[data-game-presentation=sokoban] .soko-goal{width:58%!important;height:58%!important;border:3.5px solid #4095db!important;background:transparent!important;border-radius:50%!important}
+.game-presentation-active[data-game-presentation=sokoban] .soko-box{background:linear-gradient(145deg,#e4b56c,#c68b40)!important;border:2px solid #6b4523!important;border-radius:7px!important;box-shadow:inset 0 0 0 3px #f3cf8f!important;color:#6b4523!important}
+.game-presentation-active[data-game-presentation=sokoban] .soko-box.on-goal{border-color:#3b8dd4!important;box-shadow:0 0 0 2.5px #5aaae9,inset 0 0 0 3px #f5d89e!important}
+.game-presentation-active[data-game-presentation=sokoban] #gameControls{display:grid!important;grid-template-columns:repeat(3,48px) auto;grid-template-rows:repeat(2,44px);gap:6px!important;justify-content:center;align-items:center;max-width:100%!important;margin:8px auto 4px!important}
+.game-presentation-active[data-game-presentation=sokoban] #gameControls button{min-width:44px!important;min-height:42px!important;padding:4px 8px!important;font-size:19px!important;border-radius:12px!important}
+.game-presentation-active[data-game-presentation=sokoban] .arcade-dir-up{grid-column:2;grid-row:1}
+.game-presentation-active[data-game-presentation=sokoban] .arcade-dir-left{grid-column:1;grid-row:2}
+.game-presentation-active[data-game-presentation=sokoban] .arcade-dir-down{grid-column:2;grid-row:2}
+.game-presentation-active[data-game-presentation=sokoban] .arcade-dir-right{grid-column:3;grid-row:2}
+.game-presentation-active[data-game-presentation=sokoban] #undoButton{grid-column:4;grid-row:1 / 3;margin-left:14px!important;padding:8px 16px!important;border-radius:999px!important;font-size:15px!important;align-self:center}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=sokoban] .sokoban-board{width:min(100%,286px)!important}
+ .game-presentation-active[data-game-presentation=sokoban] #gameControls{grid-template-columns:repeat(3,46px) auto;grid-template-rows:repeat(2,42px);gap:5px!important}
+ .game-presentation-active[data-game-presentation=sokoban] #undoButton{margin-left:8px!important;padding:7px 11px!important;font-size:13px!important}
+}
+
+/* 05. Rotation: centered square tiles with rounded cream borders & blue hover/active rotate badge */
+.game-presentation-active[data-game-presentation=rotation] #questionArea{min-height:0!important;max-height:none!important;overflow:visible!important;padding:12px 16px!important}
+.game-presentation-active[data-game-presentation=rotation] .rotation-board{width:min(100%,380px)!important;max-width:380px!important;margin:0 auto!important;gap:7px!important;padding:8px!important;border-radius:16px!important}
+.game-presentation-active[data-game-presentation=rotation] .rotation-cell{position:relative;border:3px solid #fffdf6!important;border-radius:10px!important;box-shadow:0 0 0 1.5px #b39266,0 3px 0 #8a643c26}
+.game-presentation-active[data-game-presentation=rotation] .rotation-cell:is(:hover,:focus-visible,.is-selected-tile){box-shadow:0 0 0 3px #57a2e0,0 4px 10px #3f82bc33!important;z-index:2}
+.game-presentation-active .rotation-hint-badge{position:absolute;top:5px;right:5px;width:26px;height:26px;padding:0;border-radius:50%;background:#fffdf6f2;border:1.5px solid #5e4129;color:#3d7cb8;font-size:14px;font-weight:900;line-height:1;display:inline-flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .12s;box-shadow:0 2px 4px #49352726}
+.game-presentation-active .rotation-cell:is(:hover,:focus-visible,.is-selected-tile) .rotation-hint-badge{opacity:1}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=rotation] .rotation-board{width:min(100%,290px)!important;max-width:290px!important}
+}
+
+/* 06 & 11. Catch & Breakout: warm storybook arenas */
+.game-presentation-active[data-game-presentation=breakout] .stage-wrap:has(canvas){background-color:#faf0d8!important;background-image:var(--game-panelImage,none),url("game-paper.svg")!important;background-size:100% 100%,180px!important}
+.game-presentation-active[data-game-presentation=catch] .stage-wrap:has(canvas),.game-presentation-active[data-game-presentation=breakout] .stage-wrap:has(canvas){--play-height:430px;padding:6px!important}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=catch] .stage-wrap:has(canvas),.game-presentation-active[data-game-presentation=breakout] .stage-wrap:has(canvas){--play-height:290px}
+ .game-presentation-active[data-game-presentation=catch] .stage-wrap:has(canvas)>#stage,.game-presentation-active[data-game-presentation=breakout] .stage-wrap:has(canvas)>#stage{max-width:220px!important}
+}
+
+/* 07 & 10. Fate Book & Fate Draw: compact mode pills, open storybook spread, bucket + fortune slip, readable control labels */
+.game-presentation-active .room .modes{max-width:520px;margin:2px auto 10px!important;gap:10px!important}
+.game-presentation-active .room .modes button{flex:0 1 auto!important;min-width:96px;padding:7px 20px!important;border-radius:999px!important;font-size:15px!important}
+.game-presentation-active .room :is(#gameHistoryButton,#gameQuestionControl button){font-size:15px!important;width:auto!important;min-width:44px!important;padding:8px 16px!important;min-height:44px!important}
+.game-presentation-active[data-game-presentation=fate-book] .room .stage{background:transparent!important;border:0!important;box-shadow:none!important;padding:6px!important;height:clamp(250px,42dvh,350px)!important}
+.game-presentation-active[data-game-presentation=fate-book] .room .stage::before{display:none}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-art{width:min(100%,540px)!important;height:256px!important;transform:none!important;padding:10px 14px 16px;background:linear-gradient(180deg,#e79642,#c87223);border:2.5px solid #5c3b20;border-radius:16px 16px 20px 20px;box-shadow:0 6px 0 #7a4c2140;position:relative}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-art::after{content:"";position:absolute;right:34%;bottom:-14px;width:24px;height:30px;background:#f7cf48;border:2px solid #5c3b20;clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%)}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-cover{width:100%;height:100%;border-radius:10px!important;background:linear-gradient(90deg,#fffaf0 0 47%,#e9d9ba 49.5%,#d3be97 50%,#e9d9ba 50.5%,#fffaf0 53% 100%)!important;border:2px solid #6b4b2e!important;box-shadow:inset 0 -8px 0 #f2e4c7,inset 0 -10px 0 #b8986b66!important;color:#493527!important;padding:22px 28px!important;display:grid!important;grid-template-columns:1fr 1fr;align-items:center;justify-items:center;gap:24px}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-cover span{grid-column:1;font-size:12px;color:#8e6b44;font-weight:700}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-cover b{grid-column:2;grid-row:1 / 3;writing-mode:horizontal-tb!important;font-size:28px!important;color:#493527!important;text-shadow:none!important;white-space:normal!important;text-align:center}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-cover i{grid-column:1;font-size:38px;color:#ec9233}
+.game-presentation-active[data-game-presentation=fate-book] .room .book-cover small{display:none}
+.game-presentation-active[data-game-presentation=fate-book] .room .result{width:min(100%,540px);min-height:230px;display:flex;flex-direction:column;justify-content:center;align-items:center;border:10px solid #dc8a39!important;outline:2.5px solid #5c3b20;border-radius:16px!important;background:linear-gradient(90deg,#fffaf0 0 48%,#efe0c2 50%,#fffaf0 52% 100%)!important;box-shadow:inset 0 0 0 2px #6b4b2e,0 6px 0 #7a4c2138!important;padding:22px 28px!important}
+.game-presentation-active[data-game-presentation=fate-book] .room .result h2{font-size:clamp(22px,3vw,30px)!important;margin:8px 0!important}
+
+/* Fate Draw: golden yellow theme + side-by-side fortune bucket and curled parchment slip */
+body.game-presentation-active[data-game-presentation=fate-draw] .room .modes button[aria-pressed=true],
+body.game-presentation-active[data-game-presentation=fate-draw] .room .game-ui-controlbar #draw:enabled{background-color:#f8d463!important;color:#493527!important;text-shadow:none!important;border-color:#5e4129!important}
+.game-presentation-active[data-game-presentation=fate-draw] .room .stage{display:flex!important;align-items:center;justify-content:center;gap:28px;padding:18px 24px!important;height:clamp(250px,41dvh,340px)!important}
+.game-presentation-active[data-game-presentation=fate-draw] .room .revealed .draw-art{display:block!important}
+.game-presentation-active[data-game-presentation=fate-draw] .room .draw-art{flex:none;width:168px!important;height:232px!important;padding-top:78px!important}
+.game-presentation-active[data-game-presentation=fate-draw] .room .sticks i:nth-child(3){background:linear-gradient(180deg,#ffdf68,#f3be3b)!important;border-color:#6b4b2e!important;box-shadow:0 0 0 2px #fff7d688}
+.game-presentation-active[data-game-presentation=fate-draw] .room .jar{height:152px!important;border-radius:14px 14px 28px 28px!important;border:2.5px solid #5e4129!important;border-top:8px solid #c99452!important;background:repeating-linear-gradient(90deg,#cf9c5c 0 14px,#c08a4a 14px 16px,#d8a86a 16px 30px)!important}
+.game-presentation-active[data-game-presentation=fate-draw] .room .result{flex:1;max-width:390px;padding:22px 24px!important;border-radius:4px 4px 22px 4px!important;border:2px solid #7d5937!important;box-shadow:inset 0 0 0 6px #fffaf0,inset 0 0 0 8px #edc688,0 5px 12px #52381c20!important;background:#fffaf0!important}
+@media(max-width:800px){
+ .game-presentation-active .room .modes button{min-width:74px;padding:6px 12px!important;font-size:13px!important}
+ .game-presentation-active .room :is(#gameHistoryButton,#gameQuestionControl button){font-size:13px!important;padding:6px 11px!important}
+ .game-presentation-active[data-game-presentation=fate-book] .room .book-art{height:210px!important;padding:8px 10px 12px}
+ .game-presentation-active[data-game-presentation=fate-book] .room .book-cover{padding:14px!important;gap:12px}
+ .game-presentation-active[data-game-presentation=fate-book] .room .book-cover b{font-size:20px!important}
+ .game-presentation-active[data-game-presentation=fate-draw] .room .stage{flex-direction:column!important;gap:10px;height:auto!important;min-height:240px!important;padding:12px!important}
+ .game-presentation-active[data-game-presentation=fate-draw] .room .draw-art{width:136px!important;height:186px!important;padding-top:62px!important}
+ .game-presentation-active[data-game-presentation=fate-draw] .room .jar{height:122px!important}
+ .game-presentation-active[data-game-presentation=fate-draw] .room .result{padding:14px 16px!important}
+}
+
+/* 08. Vault Memory: arched golden-rimmed wooden vault door + tactile cream keys */
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .console{background:transparent!important;border:0!important;box-shadow:none!important;padding:4px 0!important;margin-top:0!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .safe{background:transparent!important;border:0!important;box-shadow:none!important;overflow:visible!important;height:262px!important;padding:0!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .door{left:0!important;right:0!important;width:min(100%,410px)!important;margin:0 auto!important;transform:none;border-radius:205px 205px 18px 18px!important;border:11px solid #e8be56!important;outline:2.5px solid #5c3c20;background:repeating-linear-gradient(90deg,#9c693b 0 26px,#89592f 26px 28px,#a87443 28px 54px)!important;box-shadow:inset 0 0 0 3px #6b4523,inset 0 12px 22px #4e2f1344,0 5px 0 #7a553040!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .safe.open .door{transform:rotateY(-108deg)}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .bolt{background:#f7dc84!important;border:1.5px solid #6b4523;width:10px;height:10px}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room :is(.b1,.b2){display:none}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .dial{left:auto!important;right:-20px!important;top:54%!important;width:64px!important;height:64px!important;background:radial-gradient(#fae08a,#d19937)!important;border:4px solid #5c3c20!important;box-shadow:0 3px 0 #5c3c2044!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .spokes{color:#5c3c20!important;font-size:48px!important;line-height:54px!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .display{left:14%!important;right:14%!important;top:40px!important;height:160px!important;border-radius:18px!important;border:2.5px solid #6b4523!important;background:#fff6e2!important;box-shadow:inset 0 2px 6px #78552f24}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .serial{color:#f9e6bc!important;bottom:10px!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room fieldset{border:2px solid #b59062!important;border-radius:18px!important;background:#fff9edcc!important}
+.game-presentation-active[data-game-presentation=vault-memory] .vault-room .symbols button,.game-presentation-active[data-game-presentation=vault-memory] .vault-room .keypad button{border:2px solid #6b4b2e!important;border-radius:14px!important;background:#fffdf6!important;box-shadow:0 3px 0 #7a58342b;font-weight:800}
+@media(max-width:800px){
+ .game-presentation-active[data-game-presentation=vault-memory] .vault-room .safe{height:224px!important}
+ .game-presentation-active[data-game-presentation=vault-memory] .vault-room .door{width:min(calc(100% - 24px),292px)!important;border-width:8px!important}
+ .game-presentation-active[data-game-presentation=vault-memory] .vault-room .dial{right:-10px!important;width:42px!important;height:42px!important}
+ .game-presentation-active[data-game-presentation=vault-memory] .vault-room .spokes{font-size:30px!important;line-height:34px!important}
+ .game-presentation-active[data-game-presentation=vault-memory] .vault-room .display{top:30px!important;height:142px!important}
+}

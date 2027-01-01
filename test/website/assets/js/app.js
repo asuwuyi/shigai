@@ -390,7 +390,8 @@ async function loadWebsiteData() {
     const [worksResponse,framesResponse,settings]=await Promise.all([fetch('../database/website/works.json'),fetch('../database/website/frames.json'),settingsReady]);
     if(!worksResponse.ok)throw Error('Website export data could not be loaded.');
     const [works,frames]=await Promise.all([worksResponse.json(),framesResponse.ok?framesResponse.json():[]]);
-    state.works=Array.isArray(works)?works:[];state.frames=Array.isArray(frames)?frames:[];
+    const isVisualWork=w=>Boolean(w&&w.type!=='text'&&(w.file||(w.externalMedia||[]).some(item=>item?.platform==='youtube')));
+    state.works=Array.isArray(works)?works.filter(isVisualWork):[];state.frames=Array.isArray(frames)?frames:[];
     state.characters=[...new Set(state.works.flatMap(w=>w.characters||[]))].map(name=>({name}));state.categories=[...new Set(state.works.map(w=>w.category).filter(Boolean))];
     let scenes=[];discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
     const controls = settings?.websiteBrand?.controls || {};

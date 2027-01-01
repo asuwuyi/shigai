@@ -1,13 +1,14 @@
 /* Near view promotes the existing stage into the top layer; media is never reparented. */
 (function (root) {
   'use strict';
-  let options, state = null, tap = null, apiPromise;
+  let options, state = null, preparing = null, tap = null, apiPromise;
   const players = new WeakMap();
   const words = {
     fit: ['符合畫面', 'Fit'], original: ['原圖尺寸', 'Original size'],
     less: ['縮小', 'Zoom out'], more: ['放大', 'Zoom in'],
     play: ['播放', 'Play'], pause: ['暫停', 'Pause'],
     mute: ['靜音', 'Mute'], sound: ['開啟聲音', 'Sound on'], seek: ['播放進度', 'Seek'],
+    imageLoading: ['圖片載入中…', 'Loading image…'], imageRetry: ['圖片未載入，點圖重試', 'Image unavailable. Tap to retry'],
     loading: ['載入清晰圖片…', 'Loading full image…'], failed: ['清晰圖片未載入，暫用預覽圖。', 'Using preview. Full image unavailable.'],
     videoLoading: ['影片載入中…', 'Loading video…'], videoFailed: ['影片無法播放，請稍後重試。', 'Video unavailable. Try again later.'],
     playerLoading: ['連接播放器…', 'Connecting player…'], playerFailed: ['播放器未連接，可在 YouTube 觀看。', 'Player unavailable. Open on YouTube.'],
@@ -29,23 +30,50 @@
     const element = node('button', 'work-near-button ' + className, label);
     element.type = 'button'; element.addEventListener('click', action); return element;
   }
+  function infoIcon(collapsed) {
+    const ns = 'http://www.w3.org/2000/svg', svg = document.createElementNS(ns, 'svg');
+    svg.setAttribute('viewBox', '0 0 24 24'); svg.setAttribute('aria-hidden', 'true'); svg.setAttribute('focusable', 'false');
+    svg.setAttribute('fill', 'none'); svg.setAttribute('stroke', 'currentColor'); svg.setAttribute('stroke-width', '2'); svg.setAttribute('stroke-linecap', 'round'); svg.setAttribute('stroke-linejoin', 'round');
+    if (collapsed) { const circle = document.createElementNS(ns, 'circle'); circle.setAttribute('cx', '12'); circle.setAttribute('cy', '12'); circle.setAttribute('r', '9'); svg.append(circle); }
+    const path = document.createElementNS(ns, 'path'); path.setAttribute('d', collapsed ? 'M12 11v6 M12 7h.01' : 'M6 9l6 6 6-6'); svg.append(path); return svg;
+  }
+  function decodedImage(image, signal, timeout = 12000, retrySource = '') {
+    return new Promise((resolve, reject) => {
+      let done = false, decoding = false;
+      const finish = error => { if (done) return; done = true; clearTimeout(timer); image.removeEventListener('load', ready); image.removeEventListener('error', failed); signal?.removeEventListener('abort', aborted); error ? reject(error) : resolve(); };
+      const failed = () => finish(new Error('Image unavailable'));
+      const aborted = () => finish(new Error('Image preparation cancelled'));
+      const ready = async () => {
+        if (done || decoding) return; decoding = true;
+        try { if (!image.naturalWidth || !image.naturalHeight) throw new Error('Empty image'); await image.decode?.(); if (signal?.aborted) throw new Error('Cancelled'); finish(); } catch (error) { finish(error); }
+      };
+      const timer = setTimeout(failed, timeout);
+      image.addEventListener('load', ready); image.addEventListener('error', failed); signal?.addEventListener('abort', aborted, { once: true });
+      if (signal?.aborted) aborted(); else if (retrySource) image.src = retrySource; else if (image.complete) image.naturalWidth ? ready() : failed();
+    });
+  }
+  function preparationStatus(panel, message) {
+    const wrap = panel.querySelector('.work-detail-media-wrap'); if (!wrap) return;
+    let status = wrap.querySelector('.work-near-preparation-status');
+    if (!message) { status?.remove(); wrap.classList.remove('has-near-status'); return; }
+    if (!status) { status = node('p', 'work-near-preparation-status'); status.setAttribute('role', 'status'); wrap.append(status); }
+    status.textContent = message; wrap.classList.add('has-near-status');
+  }
+  function finishPreparation(request, failed = false) {
+    if (preparing !== request) return;
+    preparing = null; request.controller.abort();
+    for (const [name, value] of request.attributes) value === null ? request.target.removeAttribute(name) : request.target.setAttribute(name, value);
+    request.loading === null ? request.image.removeAttribute('loading') : request.image.setAttribute('loading', request.loading);
+    preparationStatus(request.panel, failed ? text('imageRetry') : '');
+  }
+  function cancelPreparation() { if (preparing) finishPreparation(preparing); }
   function refresh() {
     if (!options) return;
     for (const panel of options.track.querySelectorAll('[data-work-id]')) {
-      const content = panel.querySelector('.work-detail-content');
-      if (!content) continue;
-      let entry = content.querySelector('.work-near-entry');
-      if (!entry) {
-        entry = button('', () => open(panel), 'work-near-entry');
-        content.prepend(entry);
-      }
-      entry.textContent = copy('viewerLabel'); entry.setAttribute('aria-haspopup', 'dialog');
-      for (const image of panel.querySelectorAll('.work-frame-opening > img')) {
-        if (image.getAttribute('aria-hidden') === 'true' || image.parentElement.querySelector('video, iframe')) { image.tabIndex = -1; image.removeAttribute('role'); image.removeAttribute('aria-haspopup'); image.removeAttribute('aria-label'); continue; }
-        image.tabIndex = 0; image.setAttribute('role', 'button');
-        image.setAttribute('aria-haspopup', 'dialog');
-        image.setAttribute('aria-label', copy('viewerLabel') + ' · ' + (image.alt || panel.dataset.workId));
-      }
+      const media = panel.querySelector('.work-detail-media'); if (!media) continue;
+      media.dataset.nearViewEntry = ''; media.tabIndex = 0; media.setAttribute('role', 'button'); media.setAttribute('aria-haspopup', 'dialog');
+      const work = options.work(panel.dataset.workId); media.setAttribute('aria-label', copy('viewerLabel') + ' · ' + (work?.title || panel.dataset.workId));
+      for (const image of media.querySelectorAll('.work-frame-opening > img')) { image.tabIndex = -1; image.removeAttribute('role'); image.removeAttribute('aria-haspopup'); image.removeAttribute('aria-label'); }
     }
   }
   function lockOutside(stage) {
@@ -65,10 +93,10 @@
   function paint(s) {
     if (s !== state) return;
     const bounds = s.viewport.getBoundingClientRect();
-    if (s.video && s.info && s.playback) s.info.style.bottom = (s.playback.offsetHeight + 16) + 'px';
+    if (s.video && s.infoDock && s.playback) s.infoDock.style.bottom = (s.playback.offsetHeight + 32) + 'px';
     if (s.youtube) {
       // Keep the entire rectangular player visible, including its 200px minimum height.
-      const infoHeight = s.info.hidden ? 0 : Math.min(s.info.scrollHeight, 300, innerHeight * .42) + 24;
+      const infoHeight = s.infoDock.offsetHeight + 24;
       const availableHeight = Math.max(200, s.stage.clientHeight - s.toolbar.offsetHeight - (s.playback?.offsetHeight || 0) - infoHeight - s.borderY - 24);
       const width = Math.max(200, Math.min(bounds.width - s.borderX - 24, availableHeight * 16 / 9));
       const height = Math.max(200, width * 9 / 16);
@@ -111,27 +139,36 @@
     const meta = node('p', 'work-near-meta', [s.work.id, s.work.category].filter(Boolean).join(' · '));
     panel.append(heading, description, meta); return panel;
   }
+  function syncInfo(s) {
+    s.infoDock.classList.toggle('is-collapsed', s.info.hidden);
+    s.infoToggle.replaceChildren(infoIcon(s.info.hidden));
+    s.infoToggle.setAttribute('aria-expanded', String(!s.info.hidden));
+    const label = copy('viewerInfoLabel') + ' · ' + (s.info.hidden ? (english() ? 'Show' : '展開') : (english() ? 'Hide' : '收合'));
+    s.infoToggle.setAttribute('aria-label', label); s.infoToggle.title = label;
+  }
   function toggleInfo(s) {
     s.info.hidden = !s.info.hidden;
-    s.infoToggle.setAttribute('aria-expanded', String(!s.info.hidden));
+    syncInfo(s);
     paint(s);
   }
   function loadImage(s) {
     const source = s.work.file;
-    if (!source || !s.image) return;
+    if (!source || !s.previewImage) return;
     const url = new URL('../' + source, document.baseURI);
-    // Only the public projection's same-origin file is eligible; never private originals.
-    if (url.origin !== location.origin || !['http:', 'https:'].includes(url.protocol)) return;
-    if (url.href === s.image.src) return;
+    // Only the public same-origin file is eligible; preview remains until decoded pixels are ready.
+    if (url.origin !== location.origin || !['http:', 'https:'].includes(url.protocol) || url.href === s.previewImage.src) return;
     announce(s, 'loading'); s.original.disabled = true;
-    const image = new Image(); s.preload = image; image.decoding = 'async';
-    image.onload = async () => {
-      try { await image.decode?.(); } catch {} // A decoded preview remains usable on failure.
-      if (state !== s) return;
-      s.image.src = url.href; s.original.disabled = false; announce(s, ''); paint(s);
-    };
-    image.onerror = () => { if (state === s) { s.original.disabled = false; announce(s, 'failed'); } };
-    image.src = url.href;
+    const image = new Image(); s.preload = image; image.decoding = 'async'; image.draggable = false;
+    image.className = 'work-near-full-image'; image.alt = s.previewImage.alt; image.tabIndex = -1; image.setAttribute('aria-hidden', 'true');
+    s.fullController = new AbortController(); image.src = url.href;
+    decodedImage(image, s.fullController.signal).then(() => {
+      if (state !== s || !s.previewImage.isConnected) return;
+      s.opening.append(image); s.image = image; s.original.disabled = false; announce(s, ''); paint(s);
+      requestAnimationFrame(() => requestAnimationFrame(() => {
+        if (state !== s) return;
+        s.previewImage.style.visibility = 'hidden'; s.previewImage.setAttribute('aria-hidden', 'true'); image.removeAttribute('aria-hidden');
+      }));
+    }).catch(() => { if (state === s) { s.original.disabled = false; announce(s, 'failed'); } });
   }
   function youtubeApi() {
     if (root.YT?.Player) return Promise.resolve(root.YT);
@@ -149,7 +186,8 @@
   function clock(value) { const seconds = Number.isFinite(value) ? Math.max(0, Math.floor(value)) : 0; return Math.floor(seconds / 60) + ':' + String(seconds % 60).padStart(2, '0'); }
   async function playback(s) {
     const bar = node('div', 'work-near-playback');
-    const play = button(text('play'), () => {}), mute = button(text('sound'), () => {});
+    const play = button('▶', () => {}), mute = button('🔇', () => {});
+    play.setAttribute('aria-label', text('play')); mute.setAttribute('aria-label', text('sound'));
     const seek = node('input', 'work-near-seek'); seek.type = 'range'; seek.min = '0'; seek.max = '1'; seek.step = '.1'; seek.value = '0'; seek.setAttribute('aria-label', text('seek'));
     const time = node('span', 'work-near-time', '0:00 / 0:00');
     bar.append(play, mute, seek, time); s.exhibit.append(bar); s.playback = bar;
@@ -157,8 +195,8 @@
     const sync = () => {
       if (state !== s || !adapter) return;
       const rawDuration = adapter.duration(), duration = Number.isFinite(rawDuration) ? Math.max(0, rawDuration) : 0, current = adapter.time();
-      play.textContent = text(adapter.paused() ? 'play' : 'pause');
-      mute.textContent = text(adapter.muted() ? 'sound' : 'mute');
+      play.textContent = adapter.paused() ? '▶' : '❚❚'; play.title = text(adapter.paused() ? 'play' : 'pause'); play.setAttribute('aria-label', play.title);
+      mute.textContent = adapter.muted() ? '🔇' : '🔊'; mute.title = text(adapter.muted() ? 'sound' : 'mute'); mute.setAttribute('aria-label', mute.title);
       seek.disabled = Boolean(s.video?.error) || !(duration > 0); seek.max = String(duration || 1);
       if (document.activeElement !== seek) seek.value = String(Math.min(current, duration || current));
       time.textContent = clock(current) + ' / ' + clock(duration);
@@ -195,10 +233,31 @@
     }
     sync(); s.timer = setInterval(sync, 400);
   }
-  function open(requested) {
+  async function open(requested) {
     if (state || !requested?.isConnected) return;
+    cancelPreparation();
     const panel = options.prepare(requested) || requested;
     const work = options.work(panel.dataset.workId);
+    const opening = panel.querySelector('.work-frame-opening');
+    const image = opening && !opening.querySelector('video, iframe') ? opening.querySelector('img') : null;
+    if (!work || !opening) return;
+    if (!image) { openReady(panel, work); return; }
+    const target = panel.querySelector('[data-near-view-entry]');
+    const request = preparing = { panel, image, target, controller: new AbortController(), loading: image.getAttribute('loading'), attributes: ['aria-busy'].map(name => [name, target.getAttribute(name)]) };
+    image.loading = 'eager'; target.setAttribute('aria-busy', 'true'); preparationStatus(panel, text('imageLoading'));
+    try {
+      const retrySource = image.complete && !image.naturalWidth ? image.currentSrc || image.src : '';
+      await decodedImage(image, request.controller.signal, 12000, retrySource);
+      await new Promise(resolve => requestAnimationFrame(resolve));
+      if (preparing !== request) return;
+      if (!panel.isConnected || !image.isConnected) { finishPreparation(request); return; }
+      const bounds = opening.getBoundingClientRect();
+      if (!(bounds.width > 0 && bounds.height > 0)) throw new Error('Image layout not ready');
+      finishPreparation(request);
+      openReady(panel, work);
+    } catch { if (preparing === request) finishPreparation(request, true); }
+  }
+  function openReady(panel, work) {
     const stage = panel.querySelector('.work-detail-stage'), media = panel.querySelector('.work-detail-media');
     if (!work || !stage || !media) return;
     const opening = media.querySelector('.work-frame-opening');
@@ -207,27 +266,29 @@
     const style = getComputedStyle(media), video = opening.querySelector('video'), iframe = opening.querySelector('iframe');
     const image = video || iframe ? null : opening.querySelector('img');
     const spacer = node('div', 'work-near-spacer'); spacer.style.height = stage.getBoundingClientRect().height + 'px'; spacer.setAttribute('aria-hidden', 'true'); stage.before(spacer);
-    const s = state = { work, panel, stage, media, opening, spacer, video, iframe, image, youtube: Boolean(iframe), outerWidth: bounds.width, outerHeight: bounds.height, openWidth: openBounds.width, zoom: 1, x: 0, y: 0, fit: 1, points: new Map(), focus: document.activeElement, scroll: [options.viewport.scrollLeft, options.viewport.scrollTop], overflow: document.body.style.overflow, stageAttributes: ['role', 'aria-modal', 'aria-label', 'tabindex', 'popover'].map(name => [name, stage.getAttribute(name)]), mediaStyle: media.getAttribute('style'), imageSource: image?.getAttribute('src') };
+    const s = state = { work, panel, stage, media, opening, spacer, video, iframe, image, previewImage: image, previewVisibility: image?.style.visibility || '', youtube: Boolean(iframe), outerWidth: bounds.width, outerHeight: bounds.height, openWidth: openBounds.width, zoom: 1, x: 0, y: 0, fit: 1, points: new Map(), focus: document.activeElement, scroll: [options.viewport.scrollLeft, options.viewport.scrollTop], overflow: document.body.style.overflow, stageAttributes: ['role', 'aria-modal', 'aria-label', 'tabindex', 'popover'].map(name => [name, stage.getAttribute(name)]), mediaStyle: media.getAttribute('style'), imageSource: image?.getAttribute('src') };
     s.borderX = parseFloat(style.borderLeftWidth) + parseFloat(style.borderRightWidth);
     s.borderY = parseFloat(style.borderTopWidth) + parseFloat(style.borderBottomWidth);
     for (const [name, value] of Object.entries({ 'media-w': style.width, 'media-h': style.height, 'open-w': getComputedStyle(opening).width, 'open-h': getComputedStyle(opening).height })) media.style.setProperty('--near-' + name, value);
     s.exhibit = stage.querySelector('.work-detail-exhibit'); s.viewport = media.parentElement;
     s.viewportClass = s.viewport.className; s.viewport.classList.add('work-near-viewport');
+    s.mediaAttributes = ['role','tabindex','aria-label','aria-haspopup','data-near-view-entry'].map(name => [name,media.getAttribute(name)]);
+    for (const [name] of s.mediaAttributes) media.removeAttribute(name); media.tabIndex = -1;
     s.toolbar = node('div', 'work-near-toolbar');
-    s.closeButton = button(copy('viewerCloseLabel'), close);
-    s.infoToggle = button(copy('viewerInfoLabel'), () => toggleInfo(s)); s.infoToggle.setAttribute('aria-controls', 'workNearInfo');
+    s.closeButton = button('←', close); s.closeButton.setAttribute('aria-label', copy('viewerCloseLabel')); s.closeButton.title = copy('viewerCloseLabel');
+    s.infoToggle = button('', () => toggleInfo(s), 'work-near-info-toggle'); s.infoToggle.setAttribute('aria-controls', 'workNearInfo');
     s.fitButton = button(text('fit'), () => { s.zoom = 1; s.x = s.y = 0; paint(s); });
-    s.original = button(text('original'), () => zoom(s, originalZoom(s)));
+    s.original = button('1:1', () => zoom(s, originalZoom(s))); s.original.setAttribute('aria-label', text('original')); s.original.title = text('original');
+    s.fitButton.textContent = '⤢'; s.fitButton.setAttribute('aria-label', text('fit')); s.fitButton.title = text('fit');
     s.less = button('−', () => zoom(s, s.zoom / 1.4)); s.less.setAttribute('aria-label', text('less'));
     s.more = button('＋', () => zoom(s, s.zoom * 1.4)); s.more.setAttribute('aria-label', text('more'));
     s.percent = node('output', 'work-near-percent', '100%');
     s.toolbar.append(s.closeButton);
     if (image) { const group = node('div', 'work-near-zoom'); group.append(s.fitButton, s.original, s.less, s.percent, s.more); s.toolbar.append(group); }
-    if (image) { s.imageAttributes = ['role','tabindex','aria-label','aria-haspopup'].map(name => [name,image.getAttribute(name)]); image.removeAttribute('role'); image.removeAttribute('aria-haspopup'); image.removeAttribute('aria-label'); image.tabIndex = -1; }
-    s.toolbar.append(s.infoToggle);
+    if (image) { s.imageAttributes = ['role','tabindex','aria-label','aria-haspopup','aria-hidden'].map(name => [name,image.getAttribute(name)]); image.removeAttribute('role'); image.removeAttribute('aria-haspopup'); image.removeAttribute('aria-label'); image.tabIndex = -1; }
     s.status = node('p', 'work-near-status'); s.status.setAttribute('role', 'status');
     s.info = info(s); s.info.hidden = !image;
-    s.infoToggle.setAttribute('aria-expanded', String(!s.info.hidden));
+    s.infoDock = node('div', 'work-near-info-dock'); s.infoDock.append(s.info, s.infoToggle); syncInfo(s);
     stage.prepend(s.toolbar); stage.append(s.status);
     stage.classList.add('work-near-stage'); stage.classList.toggle('is-youtube', s.youtube); stage.classList.toggle('is-video', Boolean(video || iframe));
     if (s.youtube) { const after = getComputedStyle(media); s.borderX = parseFloat(after.borderLeftWidth) + parseFloat(after.borderRightWidth); s.borderY = parseFloat(after.borderTopWidth) + parseFloat(after.borderBottomWidth); }
@@ -236,40 +297,44 @@
     s.inert = lockOutside(stage);
     if (stage.showPopover) { stage.setAttribute('popover', 'manual'); stage.showPopover(); }
     if (video || iframe) playback(s);
-    s.exhibit.append(s.info);
+    s.exhibit.append(s.infoDock);
     if (iframe) {
       const link = node('a', 'work-near-youtube-link', text('youtube'));
       link.href = 'https://www.youtube.com/watch?v=' + new URL(iframe.src).pathname.split('/').pop(); link.target = '_blank'; link.rel = 'noopener noreferrer';
-      s.toolbar.insertBefore(link, s.infoToggle);
+      s.toolbar.append(link);
     }
     paint(s); s.resize = new ResizeObserver(() => paint(s)); s.resize.observe(s.viewport);
     s.closeButton.focus({ preventScroll: true });
     if (image) loadImage(s);
   }
   function close() {
+    cancelPreparation();
     const s = state; if (!s) return;
     state = null; clearInterval(s.timer); s.resize?.disconnect(); s.videoListeners?.();
-    if (s.preload) { s.preload.onload = s.preload.onerror = null; s.preload.src = ''; }
+    s.fullController?.abort(); if (s.preload) { s.preload.remove(); s.preload.removeAttribute('src'); }
     if (s.stage.hidePopover && s.stage.matches(':popover-open')) s.stage.hidePopover();
     s.stage.classList.remove('work-near-stage', 'is-youtube', 'is-video', 'is-zoomed');
     for (const [name, value] of s.stageAttributes) value === null ? s.stage.removeAttribute(name) : s.stage.setAttribute(name, value);
     s.mediaStyle === null ? s.media.removeAttribute('style') : s.media.setAttribute('style', s.mediaStyle);
-    if (s.image && s.imageSource !== null) s.image.setAttribute('src', s.imageSource);
-    for (const [name,value] of s.imageAttributes || []) value === null ? s.image.removeAttribute(name) : s.image.setAttribute(name,value);
+    for (const [name,value] of s.mediaAttributes) value === null ? s.media.removeAttribute(name) : s.media.setAttribute(name,value);
+    if (s.previewImage) s.previewImage.style.visibility = s.previewVisibility;
+    for (const [name,value] of s.imageAttributes || []) value === null ? s.previewImage.removeAttribute(name) : s.previewImage.setAttribute(name,value);
     s.viewport.className = s.viewportClass; s.viewport.style.removeProperty('min-height');
-    for (const element of [s.toolbar, s.info, s.status, s.playback, s.spacer]) element?.remove();
+    for (const element of [s.toolbar, s.infoDock, s.status, s.playback, s.spacer]) element?.remove();
     for (const [element, value] of s.inert) element.inert = value;
     document.body.style.overflow = s.overflow; document.body.classList.remove('work-near-open');
     options.viewport.scrollTo({ left: s.scroll[0], top: s.scroll[1], behavior: 'instant' });
     if (s.focus?.isConnected && s.focus !== document.body) s.focus.focus({ preventScroll: true });
-    else s.panel.querySelector('.work-near-entry')?.focus({ preventScroll: true });
+    else s.panel.querySelector('[data-near-view-entry]')?.focus({ preventScroll: true });
     options.layout?.();
   }
   function pointerDown(event) {
     const s = state;
     if (!s) {
-      const image = event.target.closest?.('.work-frame-opening > img');
-      if (event.isPrimary && event.button === 0 && image && !image.closest('[aria-hidden="true"]')) tap = { image, id: event.pointerId, x: event.clientX, y: event.clientY };
+      cancelPreparation();
+      const media = event.target.closest?.('[data-near-view-entry]');
+      const control = event.target.closest?.('a, button, input, video[controls], iframe');
+      if (event.isPrimary && event.button === 0 && media && !control) tap = { media, id: event.pointerId, x: event.clientX, y: event.clientY };
       else tap = null;
       return;
     }
@@ -297,11 +362,15 @@
     if (state) { state.points.delete(event.pointerId); return; }
     const prior = tap; tap = null;
     if (event.type === 'pointercancel' || !prior || prior.id !== event.pointerId || Math.hypot(event.clientX - prior.x, event.clientY - prior.y) > 7) return;
-    open(prior.image.closest('[data-work-id]'));
+    open(prior.media.closest('[data-work-id]'));
   }
   function keydown(event) {
+    if (preparing && !state) {
+      if (event.key === 'Escape') { event.preventDefault(); event.stopImmediatePropagation(); cancelPreparation(); return; }
+      if (['ArrowLeft','ArrowRight','ArrowUp','ArrowDown'].includes(event.key)) cancelPreparation();
+    }
     if (!state) {
-      if (['Enter', ' '].includes(event.key) && event.target.matches?.('.work-frame-opening > img[role="button"]')) { event.preventDefault(); open(event.target.closest('[data-work-id]')); }
+      if (['Enter', ' '].includes(event.key) && event.target.matches?.('[data-near-view-entry]')) { event.preventDefault(); open(event.target.closest('[data-work-id]')); }
       return;
     }
     const s = state;
@@ -327,11 +396,16 @@
   function init(value) {
     options = value;
     document.addEventListener('pointerdown', pointerDown, true);
+    document.addEventListener('click', event => {
+      if (state || event.detail !== 0 || event.target.closest?.('a, button, input, video[controls], iframe')) return;
+      const media = event.target.closest?.('[data-near-view-entry]'); if (media) open(media.closest('[data-work-id]'));
+    });
     document.addEventListener('pointermove', pointerMove, { passive: false });
     document.addEventListener('pointerup', pointerUp);
     document.addEventListener('pointercancel', pointerUp);
     document.addEventListener('keydown', keydown, true);
     document.addEventListener('wheel', event => {
+      if (!state) cancelPreparation();
       if (!state?.image || !state.viewport.contains(event.target)) return;
       event.preventDefault(); event.stopImmediatePropagation();
       zoom(state, state.zoom * Math.exp(-event.deltaY * .002), { x: event.clientX, y: event.clientY });
@@ -340,5 +414,5 @@
     root.addEventListener('shigai:notice-language', () => { close(); refresh(); });
     refresh();
   }
-  root.ShiGaiWorkViewer = Object.freeze({ init, refresh, close, get isOpen() { return Boolean(state); } });
+  root.ShiGaiWorkViewer = Object.freeze({ init, refresh, close, get isOpen() { return Boolean(state); }, get isPreparing() { return Boolean(preparing); } });
 })(window);

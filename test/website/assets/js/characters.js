@@ -34,10 +34,13 @@ function characterColor(name) {
   return palette[hash % palette.length];
 }
 
-function characterWorks(name) { return window.ShiGaiWorkOrder.newestFirst(state.works.filter((work) => (work.characters || []).includes(name))); }
+function isVisualWork(work) { return Boolean(work && work.type !== "text" && (work.file || (work.externalMedia || []).some((item) => item?.platform === "youtube"))); }
+
+function characterWorks(name) { return window.ShiGaiWorkOrder.newestFirst(state.works.filter((work) => isVisualWork(work) && (work.characters || []).includes(name))); }
 
 function representativeArtwork(works) {
-  return works.find((work) => work.type === "image" || work.type === "gif") || works[0] || null;
+  const visual = works.filter(isVisualWork);
+  return visual.find((work) => work.type === "image" || work.type === "gif") || visual[0] || null;
 }
 
 function artworkUrl(work) { const youtube = work.externalMedia?.find((item) => item.platform === "youtube")?.url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]; return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : new URL(`../${work.thumbnail || work.file}`, document.baseURI).href; }

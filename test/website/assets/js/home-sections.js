@@ -206,7 +206,13 @@
     const link = document.createElement("a"); link.className = "home-journal-link"; link.href = `journal.html?id=${encodeURIComponent(work.id)}`; link.textContent = labels.actionLabel;
     window.ShiGaiVisualText?.apply(link, labels.actionLabel, labels.visuals?.actionLabel);
     link.addEventListener("click", () => track(analyticsEvents.sectionInteraction, { section_id: "latest-journal", content_id: work.id, action: "open_journal" }));
-    copy.append(date, title, body, link); article.append(framedMediaNode(work, frames), copy);
+    copy.append(date, title, body, link);
+    if (work.type !== "text" && safeMediaSource(work)) {
+      article.append(framedMediaNode(work, frames), copy);
+    } else {
+      article.classList.add("is-text-only");
+      article.append(copy);
+    }
     return article;
   }
   function sectionShell(config, labels, href) {

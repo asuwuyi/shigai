@@ -1,5 +1,5 @@
 (() => {
-'use strict';
+'use strict';const controlText=(node,value)=>{const write=window.ShiGaiGamePresentation?.setControlText;if(write)write(node,value);else if(node.textContent!==value)node.textContent=value;};
 const $=id=>document.getElementById(id),kind=document.body.dataset.demo,M=window.ShiGaiArcadeModels;
 const Types={catch:M.Catch,puzzle:M.Puzzle,sokoban:M.Sokoban,breakout:M.Breakout};
 const instructions={catch:'拖動角色左右移動，或按左右按鈕／方向鍵。\n接到食物得分；碰到石頭或漏接食物扣一顆心。集滿目標就過關，三顆心用完可重試。',puzzle:'先按開始，再拖動一塊到另一塊交換位置；也可依序點選兩塊。\n依作品的線條與色塊判斷，全部拼回正確位置即過關。下方可展開原圖參考。',sokoban:'先按開始，用方向鍵／下方按鈕移動，也可在棋盤滑動或點角色旁一格。\n箱子只能推、不能拉。把全部箱子推到虛線圓點上。走錯可退一步；卡住也能重玩。',breakout:'先按開始，拖動底板左右移動，或按左右按鈕／方向鍵。\n反彈球清除磚塊；球掉落扣一顆心，短暫準備後再次發球。底板不同位置會改變反彈方向。'};
@@ -10,8 +10,8 @@ const elapsed=()=>played+(startedAt?performance.now()-startedAt:0),timeText=()=>
 function stopClock(){if(startedAt)played+=performance.now()-startedAt;startedAt=0;}
 function running(){return model?.status==='playing'&&!preparing&&!paused&&!ended;}
 function listen(element,name,handler,options={}){element.addEventListener(name,handler,{...options,signal:abort.signal});}
-function stats(){if(!model)return;let text='';if(kind==='catch')text=`目標 ${model.score} / ${model.level.target}　愛心 ${'♥'.repeat(model.lives)}`;if(kind==='puzzle')text=`位置正確 ${model.tiles.filter((_,i)=>model.isCorrect(i)).length} / ${model.tiles.length}　交換 ${model.moves} 次`;if(kind==='sokoban')text=`到位 ${[...model.boxes].filter(i=>model.goals.has(i)).length} / ${model.goals.size}　步數 ${model.moves}　推動 ${model.pushes}`;if(kind==='breakout')text=`磚塊 ${model.bricks.filter(b=>b.hp>0).length}　愛心 ${'♥'.repeat(model.lives)}　擊中 ${model.score}`;text+='　時間 '+timeText();if($('stats').textContent!==text)$('stats').textContent=text;
- $('pauseButton').disabled=model.status!=='playing'||ended;$('pauseButton').textContent=paused?'繼續':'暫停';$('nextButton').disabled=model.status!=='won'||levelIndex>=config.levels.length-1;$('startButton').disabled=model.status==='playing'||model.status==='won';$('pauseCover').hidden=!paused;
+function stats(){if(!model)return;let text='';if(kind==='catch')text=`目標 ${model.score} / ${model.level.target}　愛心 ${'♥'.repeat(model.lives)}`;if(kind==='puzzle')text=`位置正確 ${model.tiles.filter((_,i)=>model.isCorrect(i)).length} / ${model.tiles.length}　交換 ${model.moves} 次`;if(kind==='sokoban')text=`到位 ${[...model.boxes].filter(i=>model.goals.has(i)).length} / ${model.goals.size}　步數 ${model.moves}　推動 ${model.pushes}`;if(kind==='breakout')text=`磚塊 ${model.bricks.filter(b=>b.hp>0).length}　愛心 ${'♥'.repeat(model.lives)}　擊中 ${model.score}`;text+='　時間 '+timeText();if(window.ShiGaiGamePresentation){let items=[];if(kind==='catch')items=[{key:'progress',label:'目標',value:model.score+' / '+model.level.target},{key:'lives',label:'生命',value:'♥'.repeat(model.lives)}];if(kind==='puzzle')items=[{key:'progress',label:'到位',value:model.tiles.filter((_,i)=>model.isCorrect(i)).length+' / '+model.tiles.length},{key:'moves',label:'交換',value:model.moves}];if(kind==='sokoban')items=[{key:'progress',label:'到位',value:[...model.boxes].filter(i=>model.goals.has(i)).length+' / '+model.goals.size},{key:'moves',label:'步數',value:model.moves},{key:'score',label:'推動',value:model.pushes}];if(kind==='breakout')items=[{key:'progress',label:'磚塊',value:model.bricks.filter(b=>b.hp>0).length},{key:'lives',label:'生命',value:'♥'.repeat(model.lives)},{key:'score',label:'擊中',value:model.score}];items.push({key:'time',label:'時間',value:timeText()});ShiGaiGamePresentation.setMetrics($('stats'),items);}else if($('stats').textContent!==text)$('stats').textContent=text;
+ $('pauseButton').disabled=model.status!=='playing'||ended;controlText($('pauseButton'),paused?'繼續':'暫停');$('nextButton').disabled=model.status!=='won'||levelIndex>=config.levels.length-1;$('startButton').disabled=model.status==='playing'||model.status==='won';$('pauseCover').hidden=!paused;
 }
 function update(){view?.draw();stats();if(['won','lost'].includes(model.status)&&!ended)finish();}
 function finish(){ended=true;paused=false;keys.clear();stopClock();cancelAnimationFrame(frame);frame=0;const won=model.status==='won';if(won){window.ShiGaiMembers?.capture({gameId:kind,levelId:String(levelIndex+1),value:levelIndex+1});completed.add(levelIndex);$('levelSelect').options[levelIndex].textContent=levelLabel(levelIndex);}$('gameStatus').textContent=won?'完成了！可以挑戰下一關或重玩。':'三顆心用完了，再試一次吧。';$('resultTitle').textContent=won?'第 '+(levelIndex+1)+' 關完成！':'再挑戰一次';$('resultText').textContent='用時 '+timeText()+'。'+(won&&levelIndex===config.levels.length-1?'已完成最後一關，也能回頭再玩。':won?'準備好下一關了嗎？':'重新開始會恢復三顆心。');$('resultNext').hidden=!won||levelIndex===config.levels.length-1;stats();$('resultDialog').showModal();window.ShiGaiAnalytics?.track('game_complete',{game_id:kind,source:'game_page',duration_ms:Math.round(elapsed())});}
@@ -36,7 +36,7 @@ async function newRound(i){if(!config.levels[i])return;const token=++roundToken;
  listen(window,'keydown',event=>{if(!running()||/^(INPUT|SELECT|TEXTAREA)$/.test(event.target.tagName))return;const direction={ArrowLeft:'left',ArrowRight:'right',ArrowUp:'up',ArrowDown:'down'}[event.key];if(!direction)return;if(kind==='sokoban'){event.preventDefault();model.move(direction);update();if(model.corner&&model.status==='playing')$('gameStatus').textContent='箱子可能卡在角落，可按「退一步」。';}else if(kind==='catch'||kind==='breakout'){if(direction==='left'||direction==='right'){event.preventDefault();keys.add(direction);}}});listen(window,'keyup',event=>{const direction={ArrowLeft:'left',ArrowRight:'right'}[event.key];if(direction)keys.delete(direction);});
 }
 function imageNode(slot,className=''){const image=images.get(slot);if(!image)return null;const node=document.createElement('img');node.src=image.src;node.alt='';node.draggable=false;if(className)node.className=className;return node;}
-function control(label,direction){const button=document.createElement('button');button.type='button';button.textContent=label;button.setAttribute('aria-label',direction==='left'?'往左':direction==='right'?'往右':direction==='up'?'往上':'往下');$('gameControls').append(button);
+function control(label,direction){const button=document.createElement('button');button.type='button';button.className='arcade-dir-'+direction;button.textContent=label;button.setAttribute('aria-label',direction==='left'?'往左':direction==='right'?'往右':direction==='up'?'往上':'往下');$('gameControls').append(button);
  if(kind==='sokoban')listen(button,'click',()=>{if(running()){model.move(direction);update();if(model.corner)$('gameStatus').textContent='箱子可能卡在角落，可按「退一步」。';}});
  else{listen(button,'pointerdown',e=>{if(!running()||e.button!==0)return;e.preventDefault();button.setPointerCapture(e.pointerId);keys.add(direction);});for(const name of ['pointerup','pointercancel','lostpointercapture'])listen(button,name,()=>keys.delete(direction));listen(button,'keydown',e=>{if([' ','Enter'].includes(e.key)&&running()){e.preventDefault();keys.add(direction);}});listen(button,'keyup',()=>keys.delete(direction));listen(button,'blur',()=>keys.delete(direction));}
 }
@@ -44,16 +44,50 @@ function canvasView(){const canvas=document.createElement('canvas');canvas.width
  const move=e=>{if(!running()||pointer!==e.pointerId)return;const rect=canvas.getBoundingClientRect();model.x=M.clamp((e.clientX-rect.left)/rect.width*480,kind==='catch'?44:48,kind==='catch'?436:432);draw();};listen(canvas,'pointerdown',e=>{if(!running()||e.button!==0)return;e.preventDefault();pointer=e.pointerId;canvas.setPointerCapture(pointer);move(e);});listen(canvas,'pointermove',move);for(const event of ['pointerup','pointercancel','lostpointercapture'])listen(canvas,event,()=>{pointer=null;});control('←','left');control('→','right');
  function sprite(slot,x,y,w,h,fallback){const image=images.get(slot);if(image){const scale=Math.min(w/image.width,h/image.height);ctx.drawImage(image,x+(w-image.width*scale)/2,y+(h-image.height*scale)/2,image.width*scale,image.height*scale);}else fallback();}
  function ellipse(x,y,rx,ry,color){ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,0,0,Math.PI*2);ctx.fill();}
- function draw(){ctx.clearRect(0,0,480,640);const bg=images.get('background');if(bg){const scale=Math.max(480/bg.width,640/bg.height);ctx.drawImage(bg,(480-bg.width*scale)/2,(640-bg.height*scale)/2,bg.width*scale,bg.height*scale);}else{ctx.fillStyle=kind==='catch'?'#d5e4d9':'#d9e7e6';ctx.fillRect(0,0,480,640);ctx.fillStyle='#b2c9b5';ctx.fillRect(0,615,480,25);}
- if(kind==='catch'){
-  for(const item of model.items)sprite(item.bad?'bad':'good',item.x-20,item.y-20,40,40,()=>{ellipse(item.x,item.y,18,item.bad?15:20,item.bad?'#7e776c':'#e3ac49');if(!item.bad){ctx.fillStyle='#64845a';ctx.fillRect(item.x-2,item.y-27,5,10);}});
-  sprite('player',model.x-44,548,88,82,()=>{ellipse(model.x,589,32,38,'#4d7f9a');ellipse(model.x,596,24,27,'#fff9ed');ellipse(model.x-12,570,8,10,'#fff9ed');ellipse(model.x+12,570,8,10,'#fff9ed');ellipse(model.x-10,571,3,4,'#382b24');ellipse(model.x+10,571,3,4,'#382b24');ctx.fillStyle='#e3ac49';ctx.beginPath();ctx.moveTo(model.x-12,583);ctx.lineTo(model.x+12,583);ctx.lineTo(model.x,591);ctx.fill();});
- }else{
-  for(const brick of model.bricks)if(brick.hp){const img=images.get('brick');if(img)ctx.drawImage(img,brick.x,brick.y,brick.w,brick.h);else{ctx.fillStyle=['#cc997b','#97b3a0','#a4a6bf'][brick.hp-1];ctx.fillRect(brick.x,brick.y,brick.w,brick.h);ctx.strokeStyle='#fff9ed';ctx.strokeRect(brick.x+1,brick.y+1,brick.w-2,brick.h-2);}if(brick.hp>1){ctx.fillStyle='#382b24';ctx.font='bold 14px sans-serif';ctx.textAlign='center';ctx.fillText(brick.hp,brick.x+brick.w/2,brick.y+17);}}
-  sprite('paddle',model.x-48,580,96,16,()=>{ctx.fillStyle='#4f7067';ctx.fillRect(model.x-48,580,96,16);});sprite('ball',model.ball.x-9,model.ball.y-9,18,18,()=>ellipse(model.ball.x,model.ball.y,8,8,'#b56c4d'));
-  if(model.serve>0){ctx.fillStyle='#3d6357';ctx.font='20px sans-serif';ctx.textAlign='center';ctx.fillText('準備再次發球',240,350);}
+ function rrect(x,y,w,h,r){ctx.beginPath();if(ctx.roundRect)ctx.roundRect(x,y,w,h,r);else ctx.rect(x,y,w,h);}
+ function drawCatchSprite(item){
+  ctx.save();ctx.strokeStyle='#4a3222';ctx.lineWidth=2.2;ctx.lineCap='round';ctx.lineJoin='round';
+  ctx.beginPath();ctx.strokeStyle='rgba(74,50,34,0.38)';ctx.lineWidth=1.6;ctx.moveTo(item.x-7,item.y-28);ctx.lineTo(item.x-7,item.y-42);ctx.moveTo(item.x,item.y-32);ctx.lineTo(item.x,item.y-50);ctx.moveTo(item.x+7,item.y-27);ctx.lineTo(item.x+7,item.y-40);ctx.stroke();
+  ctx.strokeStyle='#4a3222';ctx.lineWidth=2.2;
+  if(item.bad){
+   ctx.fillStyle='#9b9790';ctx.beginPath();ctx.moveTo(item.x-16,item.y+4);ctx.lineTo(item.x-11,item.y-13);ctx.lineTo(item.x+5,item.y-16);ctx.lineTo(item.x+18,item.y-4);ctx.lineTo(item.x+13,item.y+13);ctx.lineTo(item.x-6,item.y+15);ctx.closePath();ctx.fill();ctx.stroke();
+   ctx.fillStyle='#b8b4ac';ctx.beginPath();ctx.moveTo(item.x-9,item.y-10);ctx.lineTo(item.x+3,item.y-13);ctx.lineTo(item.x+11,item.y-3);ctx.lineTo(item.x-2,item.y-1);ctx.closePath();ctx.fill();
+  }else{
+   const kindSeed=Math.abs(Math.round(item.x*13))%3;
+   if(kindSeed===0){
+    ctx.fillStyle='#eb5b42';ctx.beginPath();ctx.arc(item.x,item.y+2,16,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='rgba(255,255,255,0.45)';ctx.beginPath();ctx.ellipse(item.x-5,item.y-3,4,6,-.4,0,Math.PI*2);ctx.fill();
+    ctx.beginPath();ctx.moveTo(item.x,item.y-13);ctx.quadraticCurveTo(item.x+1,item.y-21,item.x+5,item.y-23);ctx.stroke();
+    ctx.fillStyle='#78a653';ctx.beginPath();ctx.ellipse(item.x+8,item.y-17,6,3.5,-.3,0,Math.PI*2);ctx.fill();ctx.stroke();
+   }else if(kindSeed===1){
+    ctx.translate(item.x,item.y);ctx.rotate(-.25);
+    ctx.fillStyle='#f6c96e';ctx.beginPath();ctx.ellipse(0,0,21,12,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.strokeStyle='#b9772c';ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(-9,-8);ctx.lineTo(-4,4);ctx.moveTo(0,-10);ctx.lineTo(5,4);ctx.moveTo(9,-8);ctx.lineTo(13,3);ctx.stroke();
+   }else{
+    ctx.translate(item.x,item.y);ctx.rotate(.15);
+    ctx.fillStyle='#62ace6';ctx.beginPath();ctx.ellipse(-2,0,17,10,0,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.beginPath();ctx.moveTo(13,0);ctx.lineTo(22,-8);ctx.lineTo(22,8);ctx.closePath();ctx.fill();ctx.stroke();
+    ctx.fillStyle='#fffdf6';ctx.beginPath();ctx.arc(-9,-2,3.5,0,Math.PI*2);ctx.fill();ctx.stroke();
+    ctx.fillStyle='#4a3222';ctx.beginPath();ctx.arc(-9,-2,1.5,0,Math.PI*2);ctx.fill();
+   }
+  }
+  ctx.restore();
  }
- if(model.status==='ready'){ctx.fillStyle='#fff9ede6';ctx.fillRect(85,270,310,85);ctx.fillStyle='#3d6357';ctx.font='bold 24px sans-serif';ctx.textAlign='center';ctx.fillText('按上方「開始」',240,321);}
+ function draw(){ctx.clearRect(0,0,480,640);const bg=images.get('background');if(bg){const scale=Math.max(480/bg.width,640/bg.height);ctx.drawImage(bg,(480-bg.width*scale)/2,(640-bg.height*scale)/2,bg.width*scale,bg.height*scale);}else if(!document.body.dataset.gamePresentation){ctx.fillStyle=kind==='catch'?'#d5e4d9':'#d9e7e6';ctx.fillRect(0,0,480,640);ctx.fillStyle='#b2c9b5';ctx.fillRect(0,615,480,25);}
+ if(kind==='catch'){
+  for(const item of model.items)sprite(item.bad?'bad':'good',item.x-20,item.y-20,40,40,()=>drawCatchSprite(item));
+  const playerImg=images.get('player');
+  if(playerImg){ctx.save();rrect(model.x-38,546,76,76,16);ctx.fillStyle='#fffdf6';ctx.fill();ctx.lineWidth=2.5;ctx.strokeStyle='#6e4f32';ctx.stroke();ctx.clip();const scale=Math.min(68/playerImg.width,68/playerImg.height);ctx.drawImage(playerImg,model.x-playerImg.width*scale/2,584-playerImg.height*scale/2,playerImg.width*scale,playerImg.height*scale);ctx.restore();}
+  else sprite('player',model.x-44,548,88,82,()=>{ctx.fillStyle='#79b8e8';rrect(model.x-30,565,60,55,18);ctx.fill();ctx.strokeStyle='#4a3222';ctx.lineWidth=2.4;ctx.stroke();});
+  if(model.status==='playing'){ctx.save();rrect(134,606,212,26,13);ctx.fillStyle='rgba(255,252,242,0.88)';ctx.fill();ctx.strokeStyle='rgba(116,84,52,0.45)';ctx.lineWidth=1.4;ctx.stroke();ctx.fillStyle='#5c432c';ctx.font='600 13px sans-serif';ctx.textAlign='center';ctx.fillText('← 左右拖曳移動 →',240,624);ctx.restore();}
+ }else{
+  const rowColors=['#f8ead0','#68b3ec','#f8cf4e','#f4984d'];
+  for(const brick of model.bricks)if(brick.hp){const img=images.get('brick');if(img)ctx.drawImage(img,brick.x,brick.y,brick.w,brick.h);else{const rowIdx=Math.max(0,Math.floor((brick.y-50)/Math.max(1,brick.h+6)))%rowColors.length;ctx.save();rrect(brick.x+1,brick.y+1,brick.w-2,brick.h-2,6);ctx.fillStyle=brick.hp>1?['#f8ead0','#539ed8','#e3a730','#df7634'][Math.min(3,brick.hp)]:rowColors[rowIdx];ctx.fill();ctx.fillStyle='rgba(255,255,255,0.34)';rrect(brick.x+4,brick.y+3,Math.max(2,brick.w-8),Math.max(2,(brick.h-4)*0.34),3);ctx.fill();ctx.strokeStyle='#543927';ctx.lineWidth=1.8;rrect(brick.x+1,brick.y+1,brick.w-2,brick.h-2,6);ctx.stroke();ctx.restore();}if(brick.hp>1){ctx.fillStyle='#4a3222';ctx.font='bold 13px sans-serif';ctx.textAlign='center';ctx.fillText(brick.hp,brick.x+brick.w/2,brick.y+brick.h/2+5);}}
+  sprite('paddle',model.x-48,576,96,20,()=>{ctx.save();rrect(model.x-48,576,96,20,10);ctx.fillStyle='#5ea9e6';ctx.fill();ctx.fillStyle='rgba(255,255,255,0.38)';rrect(model.x-42,579,84,6,3);ctx.fill();ctx.strokeStyle='#4a3222';ctx.lineWidth=2.2;rrect(model.x-48,576,96,20,10);ctx.stroke();ctx.restore();});
+  sprite('ball',model.ball.x-10,model.ball.y-10,20,20,()=>{ctx.save();const vx=model.ball.vx||0,vy=model.ball.vy||0,sp=Math.hypot(vx,vy)||1,nx=-vx/sp,ny=-vy/sp;if(model.status==='playing'&&sp>10){ctx.strokeStyle='rgba(122,87,52,0.36)';ctx.lineWidth=2;ctx.lineCap='round';for(const off of [-4,0,4]){ctx.beginPath();ctx.moveTo(model.ball.x+nx*13+ny*off,model.ball.y+ny*13-nx*off);ctx.lineTo(model.ball.x+nx*(off===0?32:24)+ny*off,model.ball.y+ny*(off===0?32:24)-nx*off);ctx.stroke();}}ctx.fillStyle='#fff4da';ctx.strokeStyle='#4a3222';ctx.lineWidth=2.2;ctx.beginPath();ctx.arc(model.ball.x,model.ball.y,9,0,Math.PI*2);ctx.fill();ctx.stroke();ctx.restore();});
+  if(model.serve>0){ctx.fillStyle='#543927';ctx.font='700 20px sans-serif';ctx.textAlign='center';ctx.fillText('準備再次發球',240,350);}
+ }
+ if(model.status==='ready'){ctx.save();rrect(78,274,324,78,22);ctx.fillStyle='rgba(255,252,243,0.95)';ctx.fill();ctx.strokeStyle='#6e4f32';ctx.lineWidth=2.4;ctx.stroke();ctx.fillStyle='#493527';ctx.font='700 23px sans-serif';ctx.textAlign='center';ctx.fillText(window.ShiGaiGameConfig?.entry()?.play?.ui?.phrases?.['按「開始」挑戰']||'按「開始」挑戰',240,321);ctx.restore();}
  }
  return{draw};}
 function puzzleView(){const board=document.createElement('div');board.className='puzzle-board';board.style.setProperty('--size',model.size);$('stage').append(board);let selected=null,drag=null,suppress=false;const tiles=model.tiles.map((_,i)=>{const tile=document.createElement('button');tile.type='button';tile.className='puzzle-tile';tile.dataset.index=i;tile.setAttribute('aria-label','位置 '+(i+1));board.append(tile);return tile;});

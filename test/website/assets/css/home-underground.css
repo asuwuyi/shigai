@@ -19,6 +19,7 @@
 .home-living-section .home-journal-media,.home-living-section .home-archive-media { position: relative; z-index: 2; width: 100%; padding: 0; margin: 0; min-height: 0; background: transparent; border: 0; box-shadow: none; }
 .home-living-section .home-journal-artwork { width: 100%; max-width: 540px; }
 .home-living-section[data-home-section] .home-journal-copy,.home-living-section[data-home-section] .home-archive-copy { position: relative; z-index: 1; box-sizing: border-box; width: min(calc(100% - 28px),490px); margin: -22px auto 0; padding: 42px 32px 28px; border: 0; border-radius: 0; background: linear-gradient(rgba(65,43,24,.17),transparent 32px),#e4c68c; box-shadow: 0 4px 12px rgba(42,25,15,.16); clip-path: polygon(0 0,100% 0,100% calc(100% - 7px),94% calc(100% - 3px),87% calc(100% - 8px),78% calc(100% - 4px),68% calc(100% - 2px),58% calc(100% - 7px),49% 100%,40% calc(100% - 5px),30% calc(100% - 8px),20% calc(100% - 3px),10% calc(100% - 6px),0 calc(100% - 4px)); }
+.home-living-section[data-home-section] .home-journal-entry.is-text-only .home-journal-copy { margin-top: 0; padding-top: 28px; }
 .home-living-section .home-journal-copy::before,.home-living-section .home-archive-copy::before { display: none; }
 .home-journal-body,.home-archive-body { max-width: 44ch; }
 .home-game-embed { position: relative; isolation: isolate; width: min(100%,1160px); margin: 0 auto; overflow: visible; background: transparent; }
@@ -38,5 +39,6 @@
  .home-living-section .home-journal-entry,.home-living-section .home-archive-entry { width: min(100%,320px); }
  .home-living-section .home-journal-artwork { max-width: 320px; }
  .home-living-section[data-home-section] .home-journal-copy,.home-living-section[data-home-section] .home-archive-copy { width: min(calc(100% - 28px),292px); margin-top: -18px; padding: 36px 22px 24px; }
+ .home-living-section[data-home-section] .home-journal-entry.is-text-only .home-journal-copy { margin-top: 0; padding-top: 24px; }
  .home-game-frame { aspect-ratio: 9 / 16; }
 }
