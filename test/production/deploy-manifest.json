@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
   "releaseTarget": "production",
-  "createdAt": "2026-12-29T09:13:31.842Z",
+  "createdAt": "2027-01-01T09:33:14.337Z",
   "entry": "website/index.html",
   "counts": {
-    "works": 1250,
+    "works": 1251,
     "characters": 11,
     "categories": 5,
     "tags": 0,
     "scenes": 3,
     "games": 0,
     "spotDifferenceLevels": 0,
-    "assets": 1448,
-    "files": 1602
+    "assets": 1449,
+    "files": 1606
   },
-  "bytes": 202571101,
+  "bytes": 202835991,
   "imageDelivery": [
     {
       "preset": "lossless-animation-v1",
@@ -1296,6 +1296,7 @@
     "assets/published/works/SG-001161/primary-v1.webp",
     "assets/published/works/SG-001162/poster-v1.webp",
     "assets/published/works/SG-001162/primary-v1.webm",
+    "assets/published/works/SG-001273/primary-v1.webp",
     "assets/published/works/SG-L014165747dcd54fc/poster-v1.webp",
     "assets/published/works/SG-L014165747dcd54fc/primary-v1.webm",
     "assets/published/works/SG-L016fa68d43d0a607/primary-v1.webp",

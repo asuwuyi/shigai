@@ -90,8 +90,9 @@
   function makeExhibitResponsive(library) {
     const resize = () => {
       if (mobile) {
-        const availableWidth = Math.max(1, innerWidth);
-        const availableHeight = Math.max(1, innerHeight);
+        const uiViewport=body.dataset.desktopExport==='goddessD'?document.getElementById('gameLegacyViewport'):null;
+        const availableWidth = Math.max(1, uiViewport?.clientWidth||innerWidth);
+        const availableHeight = Math.max(1, uiViewport?.clientHeight||innerHeight);
         const ratio = Math.min(availableWidth / width, availableHeight / height);
         const screenWidth = width * ratio;
         const screenHeight = height * ratio;
@@ -106,8 +107,9 @@
         return;
       }
       const gutter = mobile ? 18 : Math.min(92, Math.max(34, innerWidth * .055));
-      const availableWidth = Math.max(1, innerWidth - gutter * 2);
-      const availableHeight = Math.max(1, innerHeight - gutter * 2);
+      const uiViewport=body.dataset.desktopExport==='goddessD'?document.getElementById('gameLegacyViewport'):null;
+      const availableWidth = Math.max(1, uiViewport?.clientWidth||innerWidth - gutter * 2);
+      const availableHeight = Math.max(1, uiViewport?.clientHeight||innerHeight - gutter * 2);
       const screen = { left: .125, top: .117, width: .75, height: .633 };
       const screenWidthLimit = availableWidth * screen.width;
       const screenHeightLimit = availableHeight * screen.height;
@@ -125,7 +127,7 @@
       stage.scaleX = pixelRatio * ratio; stage.scaleY = pixelRatio * ratio;
       stage.tickOnUpdate = false; stage.update(); stage.tickOnUpdate = true;
     };
-    window.addEventListener("resize", resize); resize();
+    window.addEventListener("resize", resize);window.addEventListener("shigai:game-presentation-painted",resize); resize();
   }
   document.addEventListener("visibilitychange", () => setTicker(!document.hidden));
   function fail(message, source = "runtime") { status.hidden = false; status.dataset.debug = source; status.textContent = message || "遊戲暫時無法載入，請返回 Games 後再試一次。"; }
