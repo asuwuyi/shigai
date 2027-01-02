@@ -4,10 +4,10 @@ const desktopWorksPerPage = 50;
 const mobileWorksPerPage = 24;
 const mobileWorksQuery = matchMedia("(max-width: 767px)");
 const state = { works: [], characters: [], categories: [], frames: [], filteredWorks: [], page: 1, pageSize: mobileWorksQuery.matches ? mobileWorksPerPage : desktopWorksPerPage, showFirstPage: true, showPreviousPage: true, showPagePicker: true, showNextPage: true, showLastPage: true, copy: { archiveLabel: "SHI-GAI ARCHIVE", menuTitle: "作品瀏覽", navigationLabel: "前往", searchLabel: "尋找作品", searchPlaceholder: "搜尋作品、角色或標籤", allCharacters: "全部角色", allCategories: "全部分類", allYears: "全部年份", clearFilters: "清除篩選", quickPageLabel: "快速換頁", firstPage: "第一頁", previousPage: "← 上一頁", nextPage: "下一頁 →", lastPage: "最後一頁", emptyTitle: "作品正在創作中。", emptyBody: "很快就會有新的故事來這裡報到。", noResultsTitle: "沒有符合條件的作品。", noResultsBody: "試試看不同的搜尋或篩選條件。", errorTitle: "作品資料暫時無法載入。", errorBody: "請確認網站是透過本機或網站伺服器開啟。" } };
-const exhibitionWallpapers = ["cocoa-proposal"];
 let publishedCorridorScenes = [];
 let discoveryConfig = window.ShiGaiDiscovery.normalize(),activeExhibitId='';
 let wallDragActive = false, wallDragMoved = false, wallDragStartX = 0, wallDragStartScroll = 0, suppressCardClickUntil = 0;
+let layoutRaf = 0, edgeMoveRaf = 0, searchDebounceTimer = 0;
 
 const elements = {
   wall: document.getElementById("worksWallViewport") || document.querySelector(".works-exhibition-wall"),
@@ -35,9 +35,15 @@ elements.closeMenu = document.getElementById("closeWorksMenu");
 elements.corridor = document.getElementById("worksCorridor");
 elements.corridorScene = document.getElementById("worksCorridorScene");
 
+const exhibitionWallpapers = ["cocoa-proposal"];
 function selectExhibitionWallpaper() {
-  const selected = "cocoa-proposal";
-  // Unified warm cocoa damask wallpaper matching the salon proposal.
+  const key = "shi-gai:works-wallpaper:v1";
+  let selected = exhibitionWallpapers[0];
+  try {
+    const stored = sessionStorage.getItem(key);
+    if (exhibitionWallpapers.includes(stored)) selected = stored;
+    else { selected = exhibitionWallpapers[Math.floor(Math.random() * exhibitionWallpapers.length)]; sessionStorage.setItem(key, selected); }
+  } catch { selected = exhibitionWallpapers[0]; }
   document.body.style.setProperty("--works-wallpaper", `url("../images/wallpapers/salon-wallpaper-${selected}.webp")`);
   document.body.dataset.worksWallpaper = selected;
 }
@@ -148,27 +154,6 @@ function mediaUrl(work) {
   return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : videoFallbackPoster(work);
 }
 
-function characterColor(name) {
-  const palette = ["#79B8E8", "#FF9B6A", "#8fc590", "#a98cda", "#e5a6bd", "#d2ad55"];
-  const hash = [...name].reduce((total, character) => total + character.codePointAt(0), 0);
-  return palette[hash % palette.length];
-}
-
-function renderCharacters(container, characters) {
-  container.replaceChildren();
-  (characters || []).forEach((name) => {
-    const chip = document.createElement("span");
-    chip.className = "character-chip";
-    const symbol = document.createElement("span");
-    symbol.className = "character-symbol";
-    symbol.style.background = characterColor(name);
-    symbol.textContent = [...name][0] || "•";
-    symbol.setAttribute("aria-hidden", "true");
-    chip.append(symbol, document.createTextNode(name));
-    container.append(chip);
-  });
-}
-
 function createMedia(work, eager = false) {
   const usePoster = work.type === "video" && work.thumbnail;
   const media = document.createElement(work.type === "video" && !usePoster ? "video" : "img");
@@ -269,17 +254,6 @@ function detailUrl(work) {
   const href=`work.html?${query.toString()}`;return window.ShiGaiRoutes?.href(href)||href;
 }
 
-function workGallerySize(work) {
-  const hash = [...String(work.id || "")].reduce((total, character) => ((total * 31) + character.codePointAt(0)) >>> 0, 0);
-  return hash % 5 === 0 ? "wide" : "standard";
-}
-
-function workFrameNumber(work) {
-  const selected = String(work.frame?.id || "");
-  if (/^salon-(?:0[1-9]|1[0-4])$/.test(selected)) return Number(selected.slice(-2));
-  const hash = [...String(work.id || work.title || "")].reduce((total, character) => ((total * 33) + character.codePointAt(0)) >>> 0, 5381);
-  return (hash % 12) + 1;
-}
 function customFrame(work) { return state.frames.find((frame) => frame.id === work.frame?.id) || null; }
 
 function applyWorkFrame(container, work, slotFrame = "p-gold-02") {
@@ -367,8 +341,6 @@ function updateWallScrollArrows() {
   elements.scrollNext.disabled = wall.scrollLeft >= maxScroll - 6;
 }
 
-function layoutWorkCard() {}
-
 function layoutWorkGallery() {
   const wall = elements.wall;
   const grid = elements.grid;
@@ -430,9 +402,8 @@ function getFilteredWorks() {
   const collection=discoveryConfig.collections.find(c=>c.id===activeExhibitId&&c.enabled);
   const pool=collection?window.ShiGaiDiscovery.select(collection,state.works):state.works;
   const filtered=pool.filter((work) => {
-    const searchable = [work.id, work.title, work.description, work.category, ...(work.characters || []), ...splitTags(work.tags), work.series].filter(Boolean).join(" ").toLocaleLowerCase();
     const date = work.publishDate || work.createDate || "";
-    return (!keyword || searchable.includes(keyword))
+    return (!keyword || work._search.includes(keyword))
       && (!elements.characterFilter.value || (work.characters || []).includes(elements.characterFilter.value))
       && (!elements.categoryFilter.value || work.category === elements.categoryFilter.value)
       && (!elements.yearFilter.value || date.startsWith(elements.yearFilter.value));
@@ -501,6 +472,7 @@ function renderWorks() {
   for (let bi = 0; slotFrames.length < visibleWorks.length; bi++) {
     for (const s of activeBays[bi % activeBays.length].slots) slotFrames.push(s.frame);
   }
+  const eagerLimit = mobileWorksQuery.matches ? 8 : 16;
   visibleWorks.forEach((work, index) => {
     const fragment = elements.template.content.cloneNode(true);
     const card = fragment.querySelector(".work-card");
@@ -513,14 +485,11 @@ function renderWorks() {
     };
     button.setAttribute("aria-label", `開啟作品 ${work.title || work.id}`);
     const mediaContainer = fragment.querySelector(".work-media");
-    const media = createMedia(work, index < 18);
+    const media = createMedia(work, index < eagerLimit);
     const frameOpening = document.createElement("div");
     frameOpening.className = "work-frame-opening";
     frameOpening.append(media);
     mediaContainer.append(frameOpening);
-    const syncMediaRatio = () => updateWallScrollArrows();
-    media.addEventListener(media.tagName === "VIDEO" ? "loadedmetadata" : "load", syncMediaRatio, { once: true });
-    if (media.tagName === "IMG" && media.complete) syncMediaRatio();
     if (["gif", "video"].includes(work.type)) {
       const type = document.createElement("span");
       type.className = "work-media-type";
@@ -528,13 +497,16 @@ function renderWorks() {
       type.setAttribute("aria-hidden", "true");
       mediaContainer.append(type);
     }
-    const title = fragment.querySelector(".work-title");
-    if (String(work.title || "").trim()) title.textContent = work.title; else title.remove();
-    renderCharacters(fragment.querySelector(".character-list"), work.characters);
+    fragment.querySelector(".work-content")?.remove();
     button.addEventListener("click", openWork);
     elements.grid.append(fragment);
   });
-  requestAnimationFrame(layoutWorkGallery);
+  scheduleGalleryLayout();
+}
+
+function scheduleGalleryLayout() {
+  if (layoutRaf) cancelAnimationFrame(layoutRaf);
+  layoutRaf = requestAnimationFrame(() => { layoutRaf = 0; layoutWorkGallery(); });
 }
 
 function renderSkeletons() {
@@ -555,7 +527,7 @@ async function loadWebsiteData() {
     if(!worksResponse.ok)throw Error('Website export data could not be loaded.');
     const [works,frames]=await Promise.all([worksResponse.json(),framesResponse.ok?framesResponse.json():[]]);
     const isVisualWork=w=>Boolean(w&&w.type!=='text'&&(w.file||(w.externalMedia||[]).some(item=>item?.platform==='youtube')));
-    state.works=Array.isArray(works)?works.filter(isVisualWork):[];state.frames=Array.isArray(frames)?frames:[];
+    state.works=Array.isArray(works)?works.filter(isVisualWork).map(work=>({...work,_search:[work.id,work.title,work.description,work.category,...(work.characters||[]),...splitTags(work.tags),work.series].filter(Boolean).join(" ").toLocaleLowerCase()})):[];state.frames=Array.isArray(frames)?frames:[];
     state.characters=[...new Set(state.works.flatMap(w=>w.characters||[]))].map(name=>({name}));state.categories=[...new Set(state.works.map(w=>w.category).filter(Boolean))];
     let scenes=[];discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
     const controls = settings?.websiteBrand?.controls || {};
@@ -588,8 +560,6 @@ function resetPageAndRender() { state.page = 1; renderWorks(); }
 function goToPage(nextPage) {
   const pageCount = Math.max(1, Math.ceil(state.filteredWorks.length / state.pageSize));
   state.page = Math.min(pageCount, Math.max(1, nextPage));
-  const query = galleryQuery();
-  history.replaceState(null, "", worksPageUrl(query));
   renderWorks();
   elements.wall?.scrollTo({ left: 0, behavior: "smooth" });
 }
@@ -610,10 +580,15 @@ if (elements.wall) {
     }
   }, { passive: false });
   elements.wall.addEventListener("mousemove", (event) => {
-    const edge = 96;
-    elements.scrollPrev?.classList.toggle("is-visible", event.clientX < edge);
-    elements.scrollNext?.classList.toggle("is-visible", event.clientX > window.innerWidth - edge);
-  });
+    const x = event.clientX;
+    if (edgeMoveRaf) return;
+    edgeMoveRaf = requestAnimationFrame(() => {
+      edgeMoveRaf = 0;
+      const edge = 96;
+      elements.scrollPrev?.classList.toggle("is-visible", x < edge);
+      elements.scrollNext?.classList.toggle("is-visible", x > window.innerWidth - edge);
+    });
+  }, { passive: true });
   elements.wall.addEventListener("mouseleave", () => {
     elements.scrollPrev?.classList.remove("is-visible");
     elements.scrollNext?.classList.remove("is-visible");
@@ -654,7 +629,10 @@ window.addEventListener("keydown", (event) => {
   else if (event.key === "ArrowRight") { event.preventDefault(); scrollWorksWall(1); }
 });
 
-elements.search.addEventListener("input", resetPageAndRender);
+elements.search.addEventListener("input", () => {
+  clearTimeout(searchDebounceTimer);
+  searchDebounceTimer = setTimeout(resetPageAndRender, 140);
+});
 elements.search.addEventListener("keydown", (event) => {
   if (event.key === "Escape") { elements.search.value = ""; resetPageAndRender(); elements.search.blur(); }
 });
@@ -689,13 +667,9 @@ elements.corridorScene?.addEventListener("click", handleCorridorInteraction);
 elements.corridorScene?.addEventListener("keydown", (event) => {
   if (event.key === "Enter" || event.key === " ") { event.preventDefault(); handleCorridorInteraction(event); }
 });
-if (typeof ResizeObserver === "function") new ResizeObserver(() => requestAnimationFrame(layoutWorkGallery)).observe(elements.wall || elements.grid);
-else window.addEventListener("resize", () => requestAnimationFrame(layoutWorkGallery));
-mobileWorksQuery.addEventListener?.("change", () => {
-  renderWorks();
-  const query = galleryQuery();
-  history.replaceState(null, "", worksPageUrl(query));
-});
+if (typeof ResizeObserver === "function") new ResizeObserver(scheduleGalleryLayout).observe(elements.wall || elements.grid);
+else window.addEventListener("resize", scheduleGalleryLayout);
+mobileWorksQuery.addEventListener?.("change", renderWorks);
 
 selectExhibitionWallpaper();
 renderSkeletons();

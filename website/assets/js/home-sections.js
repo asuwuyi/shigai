@@ -145,7 +145,8 @@
     const frame = work?.frame || {};
     const selectedFrame = frames.find((frame) => frame?.id === work?.frame?.id);
     const frameSource = safeFrameSource(selectedFrame);
-    artwork.dataset.frame = frame.id === "none" ? "none" : frameSource ? "custom" : String(workFrameNumber(work)).padStart(2, "0");
+    const selected = String(frame.id || "");
+    artwork.dataset.frame = frame.id === "none" ? "none" : frameSource ? "custom" : (selected === "salon-13" || selected === "salon-14") ? selected.slice(-2) : "p-gold-02";
     if (frameSource) {
       artwork.dataset.frameShape = selectedFrame.shape;
       artwork.style.setProperty("--salon-frame", `url("${frameSource}")`);
@@ -179,7 +180,6 @@
     const meta = document.createElement("p"); meta.className = "home-living-card-date";
     meta.textContent = [workDate(work), work.category].filter(Boolean).join(" · ");
     const title = document.createElement("h3");
-    const character = String(work.characters?.[0] || "").trim();
     title.textContent = work.title || ""; title.hidden = !title.textContent;
     const body = document.createElement("p"); body.className = "home-archive-body"; body.textContent = work.description || ""; body.hidden = !body.textContent;
     copy.classList.toggle("is-minimal", title.hidden && body.hidden);
@@ -305,22 +305,30 @@
     const sections = [...document.querySelectorAll(".home-living-section")];
     if ((!transitions.length && !sections.length) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     let frame = 0;
+    let sectionStrength = 20;
+    let transitionStrengths = [];
+    const measureConfig = () => {
+      sectionStrength = matchMedia("(min-width: 780px)").matches ? 20 : 12;
+      const layout = sectionStrength === 20 ? "desktop" : "mobile";
+      transitionStrengths = transitions.map((node) => Number(getComputedStyle(node).getPropertyValue(`--transition-${layout}-parallax`)) || 0);
+    };
     const update = () => {
       frame = 0;
-      transitions.forEach((node) => {
+      const transitionOffsets = transitions.map((node, i) => {
         const rect = node.parentElement.getBoundingClientRect();
         const progress = Math.max(-1, Math.min(1, (innerHeight / 2 - rect.top) / innerHeight));
-        const layout = matchMedia("(min-width: 780px)").matches ? "desktop" : "mobile";
-        const strength = Number(getComputedStyle(node).getPropertyValue(`--transition-${layout}-parallax`)) || 0;
-        node.style.setProperty("--transition-parallax-offset", `${(progress * strength).toFixed(2)}px`);
+        return `${(progress * (transitionStrengths[i] || 0)).toFixed(2)}px`;
       });
-      sections.forEach((section) => {
+      const sectionOffsets = sections.map((section) => {
         const rect = section.getBoundingClientRect();
         const progress = Math.max(-1, Math.min(1, (innerHeight / 2 - rect.top) / innerHeight));
-        const strength = matchMedia("(min-width: 780px)").matches ? 20 : 12;
-        section.style.setProperty("--home-background-parallax-offset", `${(progress * strength).toFixed(2)}px`);
+        return `${(progress * sectionStrength).toFixed(2)}px`;
       });
+      transitions.forEach((node, i) => node.style.setProperty("--transition-parallax-offset", transitionOffsets[i]));
+      sections.forEach((section, i) => section.style.setProperty("--home-background-parallax-offset", sectionOffsets[i]));
     };
+    measureConfig();
+    addEventListener("resize", () => { measureConfig(); if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
     addEventListener("scroll", () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
     update();
   }
@@ -399,12 +407,15 @@
     update();
   }
 
+  function publicFeed(preferred, fallback) {
+    return publicData(preferred).catch(() => publicData(fallback));
+  }
   registry.set("latest-journal", async (config) => {
     const copy = await homeCopy(config.id);
     const section = sectionShell(config, copy, "journal.html");
     const content = document.createElement("div"); content.className = "home-journal-content"; section.append(content);
     try {
-      const [works, frames] = await Promise.all([publicData("works"), publicData("frames", true)]);
+      const [works, frames] = await Promise.all([publicFeed("journal-feed", "works"), publicData("frames", true)]);
       const work = works.filter((item) => item?.status === "published" && item?.journal?.enabled === true).sort(newestFirst)[0];
       if (work) { section.dataset.contentId = work.id; content.append(latestJournalEntry(work, frames, copy)); }
       else { const empty = document.createElement("p"); empty.className = "home-living-empty"; empty.textContent = "今天的故事還在路上。先在 Scene 裡四處看看吧。"; content.append(empty); }
@@ -446,7 +457,7 @@
     const section = sectionShell(config, copy, "works.html");
     const content = document.createElement("div"); content.className = "home-archive-content"; section.append(content);
     try {
-      const [allWorks, frames] = await Promise.all([publicData("works"), publicData("frames", true)]);
+      const [allWorks, frames] = await Promise.all([publicFeed("home-archive-feed", "works"), publicData("frames", true)]);
       const works = allWorks.filter((item) => item?.status === "published" && safeMediaSource(item));
       let index = dailyEngine.selectIndex(works.length, dailyContext, "archive-discovery");
       let revealCount = 0;

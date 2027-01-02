@@ -1,0 +1,105 @@
+[
+  {
+    "id": "SG-001095",
+    "title": "雞翅好吃嗎？",
+    "description": "雞翅至少要吃五隻以上才過癮吧",
+    "type": "image",
+    "status": "published",
+    "publishDate": "2026-10-19",
+    "createDate": "",
+    "createdAt": "2026-10-19T18:34:11.161Z",
+    "category": "插畫",
+    "characters": [
+      "雞"
+    ],
+    "file": "assets/published/works/SG-001095/primary-v1.webp",
+    "thumbnail": "",
+    "journal": {
+      "enabled": true,
+      "text": "不知道從什麼時候，我開始迷戀吃雞翅\n而且也對它有莫名的堅持\n例如：三節翅才是真雞翅，兩節翅我都覺得不能稱之為雞翅\n但也不是每個雞翅都好吃\n有難吃的。喔！我只喜歡吃炸的或烤的....\n這是我難得有的食物的堅持"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "externalMedia": [],
+    "media": {
+      "optimized": {
+        "outputs": {
+          "primary": "assets/published/works/SG-001095/primary-v1.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "SG-001096",
+    "title": "綠色的極光",
+    "description": "懂的都懂\n（股市）",
+    "type": "image",
+    "status": "published",
+    "publishDate": "2026-11-07",
+    "createDate": "",
+    "createdAt": "2026-11-07T06:01:22.484Z",
+    "category": "插畫",
+    "characters": [
+      "企鵝"
+    ],
+    "file": "assets/published/works/SG-001096/primary-v1.webp",
+    "thumbnail": "",
+    "journal": {
+      "enabled": true,
+      "text": "就不多說了\n\n祝大家平安喜樂"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "externalMedia": [],
+    "media": {
+      "optimized": {
+        "outputs": {
+          "primary": "assets/published/works/SG-001096/primary-v1.webp"
+        }
+      }
+    }
+  },
+  {
+    "id": "SG-001273",
+    "title": "2027",
+    "description": "",
+    "type": "image",
+    "status": "published",
+    "publishDate": "2027-01-01",
+    "createDate": "2027-01-01",
+    "createdAt": "2027-01-01T08:37:31.895Z",
+    "category": "",
+    "characters": [],
+    "file": "assets/published/works/SG-001273/primary-v1.webp",
+    "thumbnail": "",
+    "journal": {
+      "enabled": true,
+      "text": "2027來的如此的快速"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "externalMedia": [],
+    "media": {
+      "optimized": {
+        "outputs": {
+          "primary": "assets/published/works/SG-001273/primary-v1.webp"
+        }
+      }
+    }
+  }
+]

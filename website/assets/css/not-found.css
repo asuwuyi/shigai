@@ -26,7 +26,7 @@ body[data-page="not-found"] .site-nav { color: inherit; }
   background-size: 180px 180px;
   background-clip: padding-box;
   border: clamp(32px, 5.2vw, 56px) solid transparent;
-  border-image: url("../images/frames/salon-02.webp") 28% / 1 / 0 stretch;
+  border-image: url("../images/frames/proposal-gold-02.webp") 28% / 1 / 0 stretch;
   filter: drop-shadow(0 0 22px rgba(248, 206, 120, .22)) drop-shadow(0 20px 26px rgba(8, 12, 22, .6));
 }
 

@@ -82,9 +82,11 @@ function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLangua
     previous.onclick = () => navigatePage(safePage - 1); next.onclick = () => navigatePage(safePage + 1);
   }
   function navigatePage(page) { const url = new URL(location.href); url.searchParams.set("page", page); location.href = url.href; }
-  Promise.all([settingsReady, fetch("../database/website/works.json", { cache: "no-cache" })])
-    .then(([, response]) => { if (!response.ok) throw new Error("Journal data unavailable"); return response.json(); })
-    .then((works) => {
+  const loadJournalWorks = () => fetch("../database/website/journal-feed.json", { cache: "no-cache" })
+    .then((response) => response.ok ? response.json() : fetch("../database/website/works.json", { cache: "no-cache" }).then((fallback) => { if (!fallback.ok) throw new Error("Journal data unavailable"); return fallback.json(); }))
+    .catch(() => fetch("../database/website/works.json", { cache: "no-cache" }).then((fallback) => { if (!fallback.ok) throw new Error("Journal data unavailable"); return fallback.json(); }));
+  Promise.all([settingsReady, loadJournalWorks()])
+    .then(([, works]) => {
       journalWorks = window.ShiGaiWorkOrder.newestFirst(works.filter((work) => work.status === "published" && work.journal?.enabled === true));
       empty.hidden = journalWorks.length !== 0;
       if (!journalWorks.length) return;

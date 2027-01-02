@@ -15,11 +15,11 @@
 .site-section-heading h2 { margin: 0; font-size: var(--font-size-xl); letter-spacing: -.035em; }
 
 /* Shared components */
-.site-button, .home-button, .detail-media-control, .clear-filters, .mobile-search-button { display: inline-flex; min-height: var(--control-height); align-items: center; justify-content: center; border-radius: var(--radius-button); font-size: var(--font-size-sm); font-weight: 800; transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast); }
-.site-button:hover, .home-button:hover, .detail-media-control:hover, .clear-filters:hover, .mobile-search-button:hover { transform: translateY(-1px); }
+.site-button, .home-button, .clear-filters { display: inline-flex; min-height: var(--control-height); align-items: center; justify-content: center; border-radius: var(--radius-button); font-size: var(--font-size-sm); font-weight: 800; transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform var(--transition-fast); }
+.site-button:hover, .home-button:hover, .clear-filters:hover { transform: translateY(-1px); }
 .site-card, .home-work-card, .home-character-card, .character-card, .character-work-card, .game-card, .work-detail-media, .character-detail-media { border: 1px solid var(--border); border-radius: var(--card-radius); box-shadow: var(--shadow-card); }
 .home-work-card, .home-character-card, .character-card, .character-work-card { transition: transform var(--transition-standard), box-shadow var(--transition-standard); }
-.site-media, .work-media, .home-work-media, .character-card-media, .character-work-media, .work-detail-media, .character-detail-media { background: var(--surface-media); }
+.site-media, .home-work-media, .character-card-media, .character-work-media, .work-detail-media, .character-detail-media { background: var(--surface-media); }
 .site-badge, .game-status { display: inline-flex; align-items: center; justify-content: center; padding: 7px 10px; color: #607f98; background: var(--surface-soft-blue); border-radius: var(--radius-pill); font-size: var(--font-size-xs); font-weight: 800; line-height: 1.2; }
 .site-tag, .tag-chip { display: inline-flex; align-items: center; justify-content: center; padding: 5px 10px; color: #6c5c4d; background: var(--surface-warm); border-radius: var(--radius-pill); font-size: var(--font-size-xs); font-weight: 700; line-height: 1.2; }
 .search-field, .filter-row select, .clear-filters { font-size: var(--font-size-sm); }
@@ -98,7 +98,7 @@ body[data-page="home"] .site-nav.is-open { display: flex; }
    Register by that character, not by the total artwork width. The character
    stays natural; only the lower paper below source y=1100 extends vertically. */
 :root { --scroll-menu-icon-size: 80px; --scroll-menu-top: max(12px, env(safe-area-inset-top)); --scroll-menu-right: max(12px, env(safe-area-inset-right)); }
-body .has-scroll-icon:is(.site-menu-toggle, .works-exhibition-menu-button, .characters-menu-button) { position: fixed; z-index: 102; top: var(--scroll-menu-top); right: var(--scroll-menu-right); display: grid; align-items: start; width: var(--scroll-menu-icon-size); height: calc(var(--scroll-menu-icon-size) * .9875); padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; color: transparent; font-size: 0; pointer-events: auto; cursor: pointer; overflow: visible; }
+body .has-scroll-icon.site-menu-toggle { position: fixed; z-index: 102; top: var(--scroll-menu-top); right: var(--scroll-menu-right); display: grid; align-items: start; width: var(--scroll-menu-icon-size); height: calc(var(--scroll-menu-icon-size) * .9875); padding: 0; border: 0; border-radius: 0; background: transparent; box-shadow: none; backdrop-filter: none; color: transparent; font-size: 0; pointer-events: auto; cursor: pointer; overflow: visible; }
 .scroll-menu-icon { display: block; width: 100%; height: 100%; object-fit: contain; backface-visibility: hidden; }
 .has-scroll-icon:not(.is-scroll-menu-open) > .scroll-menu-icon { animation: scroll-menu-idle-float 3.6s ease-in-out infinite; pointer-events: none; }
 .has-scroll-icon:hover > .scroll-menu-icon, .has-scroll-icon:focus-visible > .scroll-menu-icon { animation-play-state: paused; }
@@ -174,11 +174,11 @@ body .page-browse-panel.is-open { display: flex; }
 body .works-page-picker select, body #menuPageSelect { appearance: none; -webkit-appearance: none; min-height: 36px; padding-inline: 24px; text-align: center; text-align-last: center; line-height: 1.2; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%234f3d2d' stroke-width='1.5'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-size: 10px 7px; background-position: right 8px center; }
 @media (max-width: 767px) { body .works-page-picker select { min-height: 32px; padding-inline: 10px 20px; } }
 .works-page-picker select option, #menuPageSelect option { text-align: center; }
-body #closeWorksMenu, body #menuPreviousPage, body #menuNextPage, body .games-tv-arrow, body .work-side-navigation:not(.has-custom-button-media) { display: inline-grid; place-items: center; padding: 0; font-size: 0; line-height: 1; }
-body #closeWorksMenu, body #menuPreviousPage, body #menuNextPage, body .games-tv-arrow { position: relative; }
-body #closeWorksMenu::before, body #menuPreviousPage::before, body #menuNextPage::before, body .games-tv-arrow::before, body .work-side-navigation:not(.has-custom-button-media)::before { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(var(--control-turn, 0deg)); display: block; width: 22px; height: 22px; background: currentColor; -webkit-mask: var(--control-arrow) center / contain no-repeat; mask: var(--control-arrow) center / contain no-repeat; pointer-events: none; }
+body #closeWorksMenu, body #menuPreviousPage, body #menuNextPage, body .work-side-navigation:not(.has-custom-button-media) { display: inline-grid; place-items: center; padding: 0; font-size: 0; line-height: 1; }
+body #closeWorksMenu, body #menuPreviousPage, body #menuNextPage { position: relative; }
+body #closeWorksMenu::before, body #menuPreviousPage::before, body #menuNextPage::before, body .work-side-navigation:not(.has-custom-button-media)::before { content: ""; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(var(--control-turn, 0deg)); display: block; width: 22px; height: 22px; background: currentColor; -webkit-mask: var(--control-arrow) center / contain no-repeat; mask: var(--control-arrow) center / contain no-repeat; pointer-events: none; }
 body #closeWorksMenu::before { -webkit-mask-image: var(--control-x); mask-image: var(--control-x); }
-#menuNextPage, .games-tv-next, .work-side-next { --control-turn: 180deg; }
+#menuNextPage, .work-side-next { --control-turn: 180deg; }
 body[data-standalone-game] .site-header { font: 800 16px/1.2 system-ui,sans-serif; }
 html[data-game-embed="home"] body[data-standalone-game] > .site-header { display: none; }
 body[data-standalone-game] #closeLevels { width: 44px; height: 44px; display: grid; place-items: center; padding: 0; }
