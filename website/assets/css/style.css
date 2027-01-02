@@ -70,7 +70,6 @@ body[data-page="works"] {
   scrollbar-width: none;
   background: transparent;
   cursor: grab;
-  -webkit-overflow-scrolling: touch;
 }
 .works-exhibition-wall::-webkit-scrollbar { display: none; }
 .works-exhibition-wall.is-dragging { cursor: grabbing; user-select: none; }
@@ -289,7 +288,7 @@ body[data-page="works"] .works-exhibition-wall .work-media { background: transpa
 .work-detail-media[data-frame="14"] .work-frame-opening { width: 68%; height: 74%; margin: 13% auto; border-radius: 50%; clip-path: ellipse(50% 50% at 50% 50%); isolation: isolate; }
 .work-detail-media[data-frame="13"] .work-frame-opening img, .work-detail-media[data-frame="13"] .work-frame-opening video, .work-detail-media[data-frame="14"] .work-frame-opening img, .work-detail-media[data-frame="14"] .work-frame-opening video { width: 100%; height: 100%; max-height: none; object-fit: var(--work-frame-fit, cover); }
 .work-content { display: none; }
-.works-pagination { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 78; display: inline-flex; align-items: center; justify-content: center; gap: 4px; width: fit-content; max-width: calc(100vw - 24px); margin: 0; padding: 5px 8px; background: #fffdf6fa; border: 2px solid #7d5b3a; border-radius: 999px; box-shadow: inset 0 0 0 3px #f6e7c7, 0 6px 20px rgba(20, 12, 6, .38); }
+.works-pagination { position: fixed; left: 50%; bottom: max(16px, env(safe-area-inset-bottom)); transform: translateX(-50%); z-index: 82; display: inline-flex; align-items: center; justify-content: center; gap: 4px; width: fit-content; max-width: calc(100vw - 24px); margin: 0; padding: 5px 8px; background: #fffdf6fa; border: 2px solid #7d5b3a; border-radius: 999px; box-shadow: inset 0 0 0 3px #f6e7c7, 0 6px 20px rgba(20, 12, 6, .38); }
 .works-pagination[hidden] { display: none; }
 .works-pagination #firstPage, .works-pagination #lastPage { display: none; }
 .works-pagination button, .works-pagination span { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; padding: 4px 8px; color: #493527; background: transparent; border: 0; border-radius: 999px; box-shadow: none; font-size: 16px; font-weight: 850; line-height: 1; text-align: center; }
@@ -343,7 +342,7 @@ body[data-page="works"] .works-exhibition-wall .work-media { background: transpa
   .clear-filters { grid-column: span 2; }
   .result-summary { margin: 0 10px 10px; font-size: 13px; }
   .works-exhibition-menu .result-summary { margin: 0; }
-  body[data-page="works"] { --works-floor-height: 70px; }
+  body[data-page="works"] { --works-floor-height: calc(68px + env(safe-area-inset-bottom)); }
   .works-exhibition-wall { padding: 58px 12px 14px; }
   .works-wall-arrow { display: none !important; }
   .work-card { padding: 0; border-radius: 0; }
@@ -373,9 +372,9 @@ body[data-page="works"] .works-exhibition-wall .work-media { background: transpa
   .works-menu-pagination button { flex-basis: 46px; }
   .works-menu-pagination button, .works-menu-pagination select { min-height: 40px; }
   .works-exhibition-corridor { height: 76px; }
-  .works-pagination { left: auto; right: max(10px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); transform: none; padding: 3px 5px; gap: 2px; }
-  .works-pagination button { min-width: 32px; min-height: 34px; padding: 2px 5px; font-size: 14px; }
-  .works-page-picker select { min-width: 78px; min-height: 34px; padding: 2px 20px 2px 8px; font-size: 12.5px; }
+  .works-pagination { left: auto; right: max(8px, env(safe-area-inset-right)); bottom: max(12px, env(safe-area-inset-bottom)); transform: none; z-index: 82; padding: 3px 4px; gap: 1px; }
+  .works-pagination button { min-width: 30px; min-height: 34px; padding: 2px 4px; font-size: 14px; }
+  .works-page-picker select { min-width: 66px; min-height: 34px; padding: 2px 18px 2px 8px; font-size: 12.5px; }
 }
 .works-exhibits-toggle[hidden], .active-exhibit[hidden] { display: none; }
 .active-exhibit { position: fixed; left: 50%; top: max(14px, env(safe-area-inset-top)); transform: translateX(-50%); z-index: 79; display: inline-flex; align-items: center; justify-content: center; gap: 8px; margin: 0; padding: 6px 18px; max-width: min(62vw, 440px); border: 2px solid #7d5b3a; border-radius: 999px; background-color: #fffdf6fa; background-image: url("../../games/common/game-paper.svg"); background-size: 160px 160px; color: #493527; box-shadow: inset 0 0 0 3px #f6e7c7, 0 8px 22px rgba(20, 12, 6, .38); font-size: 15px; font-weight: 850; text-align: center; }

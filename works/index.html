@@ -35,6 +35,14 @@
       <button id="mobileSearchButton" class="page-browse-toggle" type="button" aria-controls="worksBrowsePanel" aria-label="尋找作品" aria-expanded="false">尋找作品</button>
       <button id="worksExhibitsButton" class="page-browse-toggle works-exhibits-toggle" type="button" hidden>主題小展</button>
     </div>
+    <nav id="worksPagination" class="works-pagination" aria-label="作品分頁" hidden>
+      <button id="firstPage" type="button">第一頁</button>
+      <button id="previousPage" type="button">← 上一頁</button>
+      <label class="works-page-picker"><span class="visually-hidden">選擇頁碼</span><select id="pageSelect" aria-label="選擇作品頁碼"></select></label>
+      <span id="pageStatus" class="visually-hidden" aria-live="polite"></span>
+      <button id="nextPage" type="button">下一頁 →</button>
+      <button id="lastPage" type="button">最後一頁</button>
+    </nav>
     <div id="activeExhibit" class="active-exhibit" hidden></div>
     <section id="worksBrowsePanel" class="browse-panel page-browse-panel" aria-label="作品搜尋與篩選">
       <div class="works-menu-header"><div><span>SHI-GAI ARCHIVE</span><strong>作品瀏覽</strong></div><button id="closeWorksMenu" type="button" aria-label="關閉作品選單">×</button></div>
@@ -62,14 +70,6 @@
     <button id="worksScrollNext" class="works-wall-arrow works-wall-arrow-next" type="button" aria-label="向右移動作品牆" hidden>›</button>
     <section id="worksWallViewport" class="works-exhibition-wall" aria-label="沙龍作品展牆">
       <div id="worksGrid" class="works-grid" aria-live="polite"></div>
-      <nav id="worksPagination" class="works-pagination" aria-label="作品分頁" hidden>
-        <button id="firstPage" type="button">第一頁</button>
-        <button id="previousPage" type="button">← 上一頁</button>
-        <label class="works-page-picker"><span class="visually-hidden">選擇頁碼</span><select id="pageSelect" aria-label="選擇作品頁碼"></select></label>
-        <span id="pageStatus" class="visually-hidden" aria-live="polite"></span>
-        <button id="nextPage" type="button">下一頁 →</button>
-        <button id="lastPage" type="button">最後一頁</button>
-      </nav>
       <div id="emptyState" class="empty-state site-empty-state" hidden>
         <span aria-hidden="true">☁</span>
         <h2>作品正在創作中。</h2>
