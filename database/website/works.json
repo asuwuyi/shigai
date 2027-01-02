@@ -62698,5 +62698,42 @@
     },
     "createdAt": "2027-01-02T13:30:54.072Z",
     "updatedAt": "2027-01-02T13:30:54.072Z"
+  },
+  {
+    "id": "SG-001311",
+    "title": "Test2",
+    "publishDate": "2027-01-02",
+    "createDate": "2027-01-02",
+    "source": "original",
+    "originalFilename": "",
+    "type": "text",
+    "favorite": false,
+    "status": "published",
+    "characters": [],
+    "category": "",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": true,
+      "text": "Test2"
+    },
+    "file": "",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "none",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:17:35.413Z",
+    "updatedAt": "2027-01-02T14:17:35.413Z"
   }
 ]

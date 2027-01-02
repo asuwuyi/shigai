@@ -101,5 +101,31 @@
         }
       }
     }
+  },
+  {
+    "id": "SG-001311",
+    "title": "Test2",
+    "description": "",
+    "type": "text",
+    "status": "published",
+    "publishDate": "2027-01-02",
+    "createDate": "2027-01-02",
+    "createdAt": "2027-01-02T14:17:35.413Z",
+    "category": "",
+    "characters": [],
+    "file": "",
+    "thumbnail": "",
+    "journal": {
+      "enabled": true,
+      "text": "Test2"
+    },
+    "frame": {
+      "id": "none",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "externalMedia": []
   }
 ]
