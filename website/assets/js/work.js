@@ -118,7 +118,11 @@ function customFrame(work) { return loadedFrames.find((frame) => frame.id === wo
 function applyWorkFrame(container, work) {
   const frame = work.frame || {};
   const custom = customFrame(work);
-  container.dataset.frame = frame.id === "none" ? "none" : custom ? "custom" : String(workFrameNumber(work)).padStart(2, "0");
+  const selected = String(frame.id || "");
+  if (frame.id === "none") container.dataset.frame = "none";
+  else if (custom) container.dataset.frame = "custom";
+  else if (selected === "salon-13" || selected === "salon-14") container.dataset.frame = selected.slice(-2);
+  else container.dataset.frame = "p-gold-02";
   if (custom) {
     container.dataset.frameShape = custom.shape;
     container.style.setProperty("--salon-frame", `url("${new URL(`../${custom.asset}`, document.baseURI).href}")`);

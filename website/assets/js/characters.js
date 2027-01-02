@@ -44,7 +44,7 @@ function representativeArtwork(works) {
   return visual.find((work) => work.type === "image" || work.type === "gif") || visual[0] || null;
 }
 
-function artworkUrl(work) { const youtube = work.externalMedia?.find((item) => item.platform === "youtube")?.url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]; return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : new URL(`../${work.thumbnail || work.file}`, document.baseURI).href; }
+function artworkUrl(work) { if (work.thumbnail || work.file) return new URL(`../${work.thumbnail || work.file}`, document.baseURI).href; const youtube = work.externalMedia?.find((item) => item.platform === "youtube")?.url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]; return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : ""; }
 function characterImageUrl(character) {
   const image = String(character.image || "").trim();
   if (!image) return "";

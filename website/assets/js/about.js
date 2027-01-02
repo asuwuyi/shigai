@@ -7,15 +7,7 @@ const aboutDefaults = {
   introLabel: "關於作者", contactKicker: "LET'S MAKE SOMETHING", contactTitle: "合作／工作邀約", socialsLabel: "社群連結"
 };
 
-const wallpaperChoices = ["burgundy-01", "sage-02", "navy-03", "ochre-04"];
-const wallpaperKey = "shi-gai:works-wallpaper:v1";
-let wallpaper = wallpaperChoices[0];
-try {
-  const stored = sessionStorage.getItem(wallpaperKey);
-  if (wallpaperChoices.includes(stored)) wallpaper = stored;
-  else { wallpaper = wallpaperChoices[Math.floor(Math.random() * wallpaperChoices.length)]; sessionStorage.setItem(wallpaperKey, wallpaper); }
-} catch { wallpaper = wallpaperChoices[0]; } // Decoration must never block content.
-const wallpaperUrl = new URL(`assets/images/wallpapers/salon-wallpaper-${wallpaper}.webp`, document.baseURI).href;
+const wallpaperUrl = new URL("assets/images/wallpapers/salon-wallpaper-burgundy-01.webp", document.baseURI).href;
 document.body.style.setProperty("--about-wallpaper", `url("${wallpaperUrl}")`);
 
 function safeHttpUrl(value) {

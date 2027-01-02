@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "releaseTarget": "production",
-  "createdAt": "2027-01-02T09:04:30.708Z",
+  "createdAt": "2027-01-02T12:16:13.113Z",
   "entry": "website/index.html",
   "counts": {
     "works": 1285,
@@ -12,9 +12,9 @@
     "games": 0,
     "spotDifferenceLevels": 0,
     "assets": 1493,
-    "files": 1669
+    "files": 1683
   },
-  "bytes": 207930856,
+  "bytes": 208278574,
   "imageDelivery": [
     {
       "preset": "lossless-animation-v1",

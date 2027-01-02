@@ -22,6 +22,15 @@
 
   let games = [];
   const previews = { lottery: "lottery-preview.webp", goddess: "goddess-preview.webp", "spot-difference": "spot-difference-preview.webp" };
+  const storybookArt = {
+    "fate-book": "games/common/proposal/lobby-fate-book.webp",
+    "fate-draw": "games/common/proposal/lobby-fate-draw.webp",
+    "vault-memory": "games/common/proposal/vault-door.webp",
+    sokoban: "games/common/proposal/lobby-sokoban.webp",
+    magnifier: "games/common/proposal/lobby-magnifier.webp",
+    catch: "games/common/proposal/lobby-catch.webp",
+    wheel: "games/common/proposal/lobby-wheel.webp"
+  };
   const prefetched = new Set();
   function renderGames() {
     grid.replaceChildren();
@@ -30,7 +39,10 @@
       const card = document.createElement("article"); card.className = "game-entry";
       card.id = `game-${game.id}`;
       const art = document.createElement("div"); art.className = "game-entry-art";
-      const preview = game.icon ? new URL(`../${game.icon}`, document.baseURI).href : previews[game.id] ? `assets/images/games/${previews[game.id]}` : "";
+      const isDefaultIcon = !game.icon || /^assets\/games\/icons\/[^/]+\.svg$/i.test(game.icon);
+      const preview = (isDefaultIcon && storybookArt[game.id])
+        ? storybookArt[game.id]
+        : game.icon ? new URL(`../${game.icon}`, document.baseURI).href : previews[game.id] ? `assets/images/games/${previews[game.id]}` : "";
       if (preview) {
         const image = document.createElement("img"); image.src = preview; image.alt = ""; image.loading = "lazy"; image.decoding = "async";
         image.addEventListener("error", () => { image.remove(); art.textContent = game.mark || "✦"; }, { once: true });

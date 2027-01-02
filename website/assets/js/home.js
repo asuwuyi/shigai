@@ -517,7 +517,7 @@ function enableTouchCameraPeek() {
   hero.addEventListener("pointercancel", finish);
   window.addEventListener("blur", reset);
 }
-function homeMediaUrl(work) { const youtube = work.externalMedia?.find((item) => item.platform === "youtube")?.url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]; return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : new URL(`../${work.thumbnail || work.file}`, document.baseURI).href; }
+function homeMediaUrl(work) { if (work.thumbnail || work.file) return new URL(`../${work.thumbnail || work.file}`, document.baseURI).href; const youtube = work.externalMedia?.find((item) => item.platform === "youtube")?.url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]; return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : ""; }
 function homeCharacterColor(name) {
   const palette = ["#79B8E8", "#FF9B6A", "#8fc590", "#a98cda", "#e5a6bd", "#d2ad55"];
   const hash = [...name].reduce((total, character) => total + character.codePointAt(0), 0);

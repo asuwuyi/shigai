@@ -58,7 +58,9 @@
       </nav>
     </section>
 
-    <section class="works-exhibition-wall" aria-label="沙龍作品展牆">
+    <button id="worksScrollPrev" class="works-wall-arrow works-wall-arrow-prev" type="button" aria-label="向左移動作品牆" hidden>‹</button>
+    <button id="worksScrollNext" class="works-wall-arrow works-wall-arrow-next" type="button" aria-label="向右移動作品牆" hidden>›</button>
+    <section id="worksWallViewport" class="works-exhibition-wall" aria-label="沙龍作品展牆">
       <div id="worksGrid" class="works-grid" aria-live="polite"></div>
       <nav id="worksPagination" class="works-pagination" aria-label="作品分頁" hidden>
         <button id="firstPage" type="button">第一頁</button>
@@ -79,7 +81,7 @@
         <p>請確認網站是透過本機或網站伺服器開啟。</p>
       </div>
     </section>
-    <section id="worksCorridor" class="works-exhibition-corridor" aria-label="作品展廊">
+    <section id="worksCorridor" class="works-exhibition-corridor" aria-label="作品展廊" hidden>
       <div id="worksCorridorScene" class="works-corridor-scene"></div>
     </section>
   </main>
