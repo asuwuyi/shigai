@@ -101,5 +101,31 @@
         }
       }
     }
+  },
+  {
+    "id": "SG-001322",
+    "title": "測試3",
+    "description": "",
+    "type": "text",
+    "status": "published",
+    "publishDate": "2027-01-02",
+    "createDate": "2027-01-02",
+    "createdAt": "2027-01-02T15:10:12.741Z",
+    "category": "",
+    "characters": [],
+    "file": "",
+    "thumbnail": "",
+    "journal": {
+      "enabled": true,
+      "text": "這是測試3"
+    },
+    "frame": {
+      "id": "none",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "externalMedia": []
   }
 ]

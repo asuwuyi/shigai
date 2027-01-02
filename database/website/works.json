@@ -63183,5 +63183,42 @@
         "error": ""
       }
     }
+  },
+  {
+    "id": "SG-001322",
+    "title": "測試3",
+    "publishDate": "2027-01-02",
+    "createDate": "2027-01-02",
+    "source": "original",
+    "originalFilename": "",
+    "type": "text",
+    "favorite": false,
+    "status": "published",
+    "characters": [],
+    "category": "",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": true,
+      "text": "這是測試3"
+    },
+    "file": "",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "none",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T15:10:12.741Z",
+    "updatedAt": "2027-01-02T15:10:12.741Z"
   }
 ]
