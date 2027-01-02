@@ -82,9 +82,16 @@ function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLangua
     previous.onclick = () => navigatePage(safePage - 1); next.onclick = () => navigatePage(safePage + 1);
   }
   function navigatePage(page) { const url = new URL(location.href); url.searchParams.set("page", page); location.href = url.href; }
-  const loadJournalWorks = () => fetch("../database/website/journal-feed.json", { cache: "no-cache" })
-    .then((response) => response.ok ? response.json() : fetch("../database/website/works.json", { cache: "no-cache" }).then((fallback) => { if (!fallback.ok) throw new Error("Journal data unavailable"); return fallback.json(); }))
-    .catch(() => fetch("../database/website/works.json", { cache: "no-cache" }).then((fallback) => { if (!fallback.ok) throw new Error("Journal data unavailable"); return fallback.json(); }));
+  const fetchWorksFallback = () => fetch("../database/website/works.json", { cache: "no-cache" }).then((fallback) => { if (!fallback.ok) throw new Error("Journal data unavailable"); return fallback.json(); });
+  const loadJournalWorks = () => Promise.all([
+    fetch("../database/website/journal-feed.json", { cache: "no-cache" }).then((response) => response.ok ? response.json() : null).catch(() => null),
+    fetch("../mobile-content.json", { cache: "no-cache" }).then((response) => response.ok ? response.json() : null).catch(() => null)
+  ]).then(([feed, mobile]) => {
+    if (!Array.isArray(feed)) return fetchWorksFallback();
+    const mobileWorkId = typeof mobile?.workId === "string" ? mobile.workId : "";
+    if (mobileWorkId && !feed.some((work) => work?.id === mobileWorkId)) return fetchWorksFallback();
+    return feed;
+  }).catch(() => fetchWorksFallback());
   Promise.all([settingsReady, loadJournalWorks()])
     .then(([, works]) => {
       journalWorks = window.ShiGaiWorkOrder.newestFirst(works.filter((work) => work.status === "published" && work.journal?.enabled === true));

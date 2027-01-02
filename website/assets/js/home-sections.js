@@ -407,15 +407,33 @@
     update();
   }
 
-  function publicFeed(preferred, fallback) {
-    return publicData(preferred).catch(() => publicData(fallback));
+  let mobileMarkerRequest = null;
+  function mobileMarker() {
+    if (!mobileMarkerRequest) {
+      mobileMarkerRequest = fetch("../mobile-content.json", { cache: "no-cache", priority: "low" })
+        .then((response) => response.ok ? response.json() : null)
+        .catch(() => null);
+    }
+    return mobileMarkerRequest;
+  }
+  async function publicFeed(preferred, fallback, { checkMobile = false } = {}) {
+    try {
+      const [feed, mobile] = await Promise.all([publicData(preferred), checkMobile ? mobileMarker() : Promise.resolve(null)]);
+      const mobileWorkId = typeof mobile?.workId === "string" ? mobile.workId : "";
+      if (checkMobile && mobileWorkId && Array.isArray(feed) && !feed.some((item) => item?.id === mobileWorkId)) {
+        return publicData(fallback);
+      }
+      return feed;
+    } catch {
+      return publicData(fallback);
+    }
   }
   registry.set("latest-journal", async (config) => {
     const copy = await homeCopy(config.id);
     const section = sectionShell(config, copy, "journal.html");
     const content = document.createElement("div"); content.className = "home-journal-content"; section.append(content);
     try {
-      const [works, frames] = await Promise.all([publicFeed("journal-feed", "works"), publicData("frames", true)]);
+      const [works, frames] = await Promise.all([publicFeed("journal-feed", "works", { checkMobile: true }), publicData("frames", true)]);
       const work = works.filter((item) => item?.status === "published" && item?.journal?.enabled === true).sort(newestFirst)[0];
       if (work) { section.dataset.contentId = work.id; content.append(latestJournalEntry(work, frames, copy)); }
       else { const empty = document.createElement("p"); empty.className = "home-living-empty"; empty.textContent = "今天的故事還在路上。先在 Scene 裡四處看看吧。"; content.append(empty); }
