@@ -476,7 +476,7 @@
     const content = document.createElement("div"); content.className = "home-archive-content"; section.append(content);
     try {
       const [allWorks, frames] = await Promise.all([publicFeed("home-archive-feed", "works"), publicData("frames", true)]);
-      const works = allWorks.filter((item) => item?.status === "published" && safeMediaSource(item));
+      const works = allWorks.filter((item) => item?.status === "published" && item?.type !== "text" && safeMediaSource(item));
       let index = dailyEngine.selectIndex(works.length, dailyContext, "archive-discovery");
       let revealCount = 0;
       if (index < 0) throw new Error("Archive discovery unavailable");

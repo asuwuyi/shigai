@@ -62663,24 +62663,26 @@
     }
   },
   {
-    "id": "SG-001310",
-    "title": "測試",
-    "publishDate": "2027-01-02",
-    "createDate": "2027-01-02",
+    "id": "SG-001312",
+    "title": "你吃了幾顆粽！",
+    "publishDate": "2020-06-25",
+    "createDate": "",
     "source": "original",
-    "originalFilename": "",
-    "type": "text",
+    "originalFilename": "shigaishigai_1593086382_2339300581591800248_16821.jpg",
+    "type": "image",
     "favorite": false,
     "status": "published",
-    "characters": [],
-    "category": "",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
     "tags": [],
-    "description": "",
+    "description": "來喔！\n請報數⋯\n你吃了幾顆粽！",
     "journal": {
-      "enabled": true,
-      "text": "測試"
+      "enabled": false,
+      "text": ""
     },
-    "file": "",
+    "file": "assets/published/works/SG-L0c74cf6df9ded045/primary-v1.webp",
     "thumbnail": "",
     "externalMedia": [],
     "publishingStatus": {
@@ -62690,34 +62692,47 @@
       "threads": "pending"
     },
     "frame": {
-      "id": "none",
+      "id": "auto",
       "fit": "contain",
       "scale": 1,
       "positionX": 50,
       "positionY": 50
     },
-    "createdAt": "2027-01-02T13:30:54.072Z",
-    "updatedAt": "2027-01-02T13:30:54.072Z"
+    "createdAt": "2027-01-02T14:43:08.265Z",
+    "updatedAt": "2027-01-02T14:43:08.265Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c163b4371180ce8fedc6663fc05fd03cd6e5c3af8d7ccf72747c9e37b7a88949",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L0c74cf6df9ded045/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
   },
   {
-    "id": "SG-001311",
-    "title": "Test2",
-    "publishDate": "2027-01-02",
-    "createDate": "2027-01-02",
+    "id": "SG-001313",
+    "title": "冷飲",
+    "publishDate": "2020-06-28",
+    "createDate": "",
     "source": "original",
-    "originalFilename": "",
-    "type": "text",
+    "originalFilename": "shigaishigai_1593347811_2341493610088179254_16821.jpg",
+    "type": "image",
     "favorite": false,
     "status": "published",
-    "characters": [],
-    "category": "",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
     "tags": [],
-    "description": "",
+    "description": "當你在炎熱的天氣裡\n獲得一罐冷飲的時候",
     "journal": {
-      "enabled": true,
-      "text": "Test2"
+      "enabled": false,
+      "text": ""
     },
-    "file": "",
+    "file": "assets/published/works/SG-L04f82359a07c37bf/primary-v1.webp",
     "thumbnail": "",
     "externalMedia": [],
     "publishingStatus": {
@@ -62727,13 +62742,446 @@
       "threads": "pending"
     },
     "frame": {
-      "id": "none",
+      "id": "auto",
       "fit": "contain",
       "scale": 1,
       "positionX": 50,
       "positionY": 50
     },
-    "createdAt": "2027-01-02T14:17:35.413Z",
-    "updatedAt": "2027-01-02T14:17:35.413Z"
+    "createdAt": "2027-01-02T14:48:09.178Z",
+    "updatedAt": "2027-01-02T14:48:09.178Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "f9e272b90808d86fe3fe4d679c68c323c9b2a0c135dbfaecdd70e9ca984618e8",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L04f82359a07c37bf/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001314",
+    "title": "熱",
+    "publishDate": "2020-06-27",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1593234407_2340542308403179626_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "熊"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "醒來被冷氣機上的溫度嚇到！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L28ede12b0312d19e/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:46:35.297Z",
+    "updatedAt": "2027-01-02T14:46:35.297Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "feed681babe8046bc0b20563245230e5c318ef0a352c4ca9d4a2ecb534aa1287",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L28ede12b0312d19e/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001315",
+    "title": "勇者標記",
+    "publishDate": "2020-06-27",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1593261542_2340769930345258063_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝",
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "你身邊出現勇者標記的人了嗎？\n還是你本身就是勇者？",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L77e3220591b505af/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:47:07.722Z",
+    "updatedAt": "2027-01-02T14:47:07.722Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "de3485c39d2b52b8f9f4568e4512bc5f86ce655e0bb6b89c41f1b6849f8f874a",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L77e3220591b505af/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001316",
+    "title": "熱醒",
+    "publishDate": "2020-06-28",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1593314266_2341212216623540164_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "雖然這已經是我每天的日常\n但睜開眼睛第一眼看的\n就是冷氣機上的溫度\n這數字每天都還是可以把我嚇醒",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L883b48b3f6b96d1e/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:47:44.515Z",
+    "updatedAt": "2027-01-02T14:47:44.515Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "d67380a7fc91cfa8c427628ffe7f1218a0f58c8be7e0c110bcb95a86e5476bd0",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L883b48b3f6b96d1e/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001317",
+    "title": "端午節",
+    "publishDate": "2020-06-25",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1593059789_2339077510897355455_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "雞"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "端午節～\n復刻粽雞再現！！",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L9533dcc13ece5492/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:42:43.393Z",
+    "updatedAt": "2027-01-02T14:42:43.393Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "c1056f89c110bbb376196da26cd107d752a9c174b0f82faba65589e1585f6c32",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L9533dcc13ece5492/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001318",
+    "title": "很熱很熱",
+    "publishDate": "2020-06-24",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1592991231_2338502397848328718_16821.jpg",
+    "type": "image",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "作者本人"
+    ],
+    "category": "插畫",
+    "tags": [],
+    "description": "每天都在說很熱很熱\n那夏天到底有什麼好處？\n1.可以吹冷氣？\n2.可以狂曬棉被衣服\n3.可以穿很少？\n4....想不出來了",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-L755663225bd35ab9/primary-v1.webp",
+    "thumbnail": "",
+    "externalMedia": [],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:41:53.208Z",
+    "updatedAt": "2027-01-02T14:41:53.208Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "160bda6ab78d1f876c5c4edb0dbd32b5c4be87c4becbf605f2e1cf89df75ed73",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-L755663225bd35ab9/primary-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001319",
+    "title": "抖",
+    "publishDate": "2020-06-29",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1593435117_2342222752542815967_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lafbd00941614ecf9/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lafbd00941614ecf9/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=ns_EPmaya_Y",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:50:26.049Z",
+    "updatedAt": "2027-01-02T14:50:26.049Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "29a7456d85755d19046ce37453df800be9f37900acb2f266be06e795ba489d59",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lafbd00941614ecf9/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lafbd00941614ecf9/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001320",
+    "title": "涼快",
+    "publishDate": "2020-06-26",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1593175744_2340046071363062073_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "企鵝"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "如果花可以產出風！\n那在花園裡一定很涼快⋯",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lb8534023799264ea/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lb8534023799264ea/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=6xSQnPoG5ho",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:44:55.519Z",
+    "updatedAt": "2027-01-02T14:44:55.519Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "7f42b2e76a30ff3a2ea2ab3d2cedfd044bd0421658e3178e1d7c4f538fbd8853",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lb8534023799264ea/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lb8534023799264ea/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
+  },
+  {
+    "id": "SG-001321",
+    "title": "旋轉",
+    "publishDate": "2020-06-24",
+    "createDate": "",
+    "source": "original",
+    "originalFilename": "shigaishigai_1592977550_2338384360260359249_16821.mp4",
+    "type": "video",
+    "favorite": false,
+    "status": "published",
+    "characters": [
+      "Shi-Gai"
+    ],
+    "category": "動畫",
+    "tags": [],
+    "description": "",
+    "journal": {
+      "enabled": false,
+      "text": ""
+    },
+    "file": "assets/published/works/SG-Lfe794b1773f9e501/primary-v1.webm",
+    "thumbnail": "assets/published/works/SG-Lfe794b1773f9e501/poster-v1.webp",
+    "externalMedia": [
+      {
+        "platform": "youtube",
+        "url": "https://www.youtube.com/watch?v=yJZq3q2mXIw",
+        "label": "YouTube"
+      }
+    ],
+    "publishingStatus": {
+      "website": "published",
+      "youtube": "pending",
+      "instagram": "pending",
+      "threads": "pending"
+    },
+    "frame": {
+      "id": "auto",
+      "fit": "contain",
+      "scale": 1,
+      "positionX": 50,
+      "positionY": 50
+    },
+    "createdAt": "2027-01-02T14:41:19.874Z",
+    "updatedAt": "2027-01-02T14:41:19.875Z",
+    "media": {
+      "optimized": {
+        "status": "ready",
+        "sourceHash": "5d6bddcf2e853f174443f4c966137fa34f015746b2c8e9d7241225a90fa0fbfa",
+        "presetVersion": 1,
+        "outputs": {
+          "primary": "assets/published/works/SG-Lfe794b1773f9e501/primary-v1.webm",
+          "poster": "assets/published/works/SG-Lfe794b1773f9e501/poster-v1.webp"
+        },
+        "error": ""
+      }
+    }
   }
 ]
