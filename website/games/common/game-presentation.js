@@ -80,6 +80,9 @@
       }
     }
     const options=document.getElementById('gameOptionsButton')||document.getElementById('openLevels'),controls=room.querySelector('[data-ui-controls]');if(options&&controls)controls.append(options);if(id.startsWith('fate-')){const question=document.getElementById('gameQuestionControl');if(question&&controls)controls.append(question);}
+    const corners=make('div',undefined,'game-ui-corners');corners.setAttribute('aria-hidden','true');
+    for(const [key,name]of [['Left','左下角裝飾'],['Right','右下角裝飾']]){const image=make('img');image.id='gameCorner'+key;image.alt='';image.draggable=false;image.decoding='async';image.loading='lazy';image.hidden=true;image.dataset.cornerDecoration=name;corners.append(image);}
+    room.append(corners);
     const hosts=make('div',undefined,'game-ui-hosts');hosts.setAttribute('aria-hidden','true');
     for(const [key,name]of [['Left','企鵝原圖'],['Right','雞原圖']]){const image=make('img');image.id='gameHost'+key;image.alt='';image.draggable=false;image.decoding='async';image.loading='lazy';image.dataset.originalMaterial=name;hosts.append(image);}
     room.append(hosts);
@@ -102,8 +105,24 @@
     if(value.align)node.style.setProperty('text-align',value.align,'important');
     if(value.opacity!==undefined)node.style.setProperty('opacity',String(value.opacity),'important');
     const pointer='ui.presentation.parts.'+spec.key+'.image';
-    const src=assetSource(value.image||'',pointer);
-    if(node.tagName==='IMG'){if(src&&node.src!==src)node.src=src;if(!src)node.removeAttribute('src');node.hidden=value.hidden===true||!src;}
+    let src=assetSource(value.image||'',pointer);
+    if(spec.key==='cornerLeft'||spec.key==='cornerRight'){
+      if(!src&&value.hidden!==true)src=new URL('../common/proposal/'+(spec.key==='cornerLeft'?'corner-left.webp':'corner-right.webp'),document.baseURI).href;
+    }
+    if(node.tagName==='IMG'){
+      if(src&&node.src!==src)node.src=src;
+      if(!src)node.removeAttribute('src');
+      let autoHideHost=false;
+      if(spec.key==='hostLeft'||spec.key==='hostRight'){
+        const cornerKey=spec.key==='hostLeft'?'cornerLeft':'cornerRight';
+        const cornerVal=ui.presentation?.parts?.[cornerKey]||{};
+        const defaultOrig=spec.key==='hostLeft'?M.originals.penguin:M.originals.chicken;
+        const untouchedHost=(!value.image||value.image===defaultOrig)&&!value.x&&!value.y&&!previewAssets[pointer];
+        const cornerShowing=cornerVal.hidden!==true;
+        if(untouchedHost&&cornerShowing)autoHideHost=true;
+      }
+      node.hidden=value.hidden===true||!src||autoHideHost;
+    }
     else if(spec.imageReplace){node.classList.toggle('game-ui-custom-prop',!!src);let image=node.querySelector(':scope > .game-ui-prop-image');if(src){if(!image){image=make('img',undefined,'game-ui-prop-image');image.alt='';image.draggable=false;node.append(image);}if(image.getAttribute('src')!==src)image.setAttribute('src',src);}else image?.remove();}
     else if(src){node.style.setProperty('background-image','url("'+src+'")','important');node.style.setProperty('background-size',(value.imageSize||100)+'% 100%','important');node.style.setProperty('background-repeat','no-repeat','important');}
     if(spec.optional&&node.tagName!=='IMG')node.hidden=value.hidden===true;
@@ -119,12 +138,30 @@
     const parts=M.parts(id);for(const spec of parts){const node=document.querySelector(spec.selector);if(node)nodes.set(spec.key,node);else nodes.delete(spec.key);}
     for(const[part,node]of nodes){if(!node.dataset.uiPart)node.dataset.uiPart=part;}
   }
+  function svgSymbol(name){const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),use=document.createElementNS(svg.namespaceURI,'use');svg.setAttribute('viewBox','0 0 24 24');use.setAttribute('href',new URL('../common/game-ui-icons.svg#'+name,document.baseURI).href);svg.append(use);return svg;}
+  function centerSymbolButton(node,symbolName,customText){
+    if(customText!==undefined&&customText!=='')return;
+    if(node.querySelector(':scope > img[src]'))return;
+    let glyph=node.querySelector(':scope > .game-ui-glyph');
+    if(!glyph){
+      for(const child of [...node.childNodes]){
+        if(child.nodeType===3)child.remove();
+        else if(child.nodeType===1&&!child.classList.contains('sr-only')&&!child.id&&!child.matches('img'))child.hidden=true;
+      }
+      for(const fallback of node.querySelectorAll('.fallback-icon'))fallback.hidden=true;
+      glyph=make('span',undefined,'game-ui-glyph');glyph.setAttribute('aria-hidden','true');glyph.append(svgSymbol(symbolName));
+      node.prepend(glyph);
+    }
+  }
   function decorateIcon(node,spec,value){
+    if(spec.key==='back'){centerSymbolButton(node,'back-arrow',value.text);return;}
+    if(spec.key==='help'&&!value.iconImage&&!previewAssets['ui.presentation.parts.help.iconImage']){centerSymbolButton(node,'help-mark');return;}
     if(!spec.icon)return;if(spec.key==='question')node=node.querySelector('button')||node;let icon=node.querySelector(':scope > .game-ui-icon');const key=spec.key,labels=node.textContent||'';
     const symbols={options:'stack',start:'play',restart:'reset',next:'next',hint:'lens',undo:'undo',confirm:'key',question:'question',history:'history',copy:'copy',reveal:'eye',flag:'flag',metricLevel:'stack',metricScore:'star',metricTime:'clock',metricLives:'heart',metricMoves:'steps',metricProgress:id==='minesweeper'?'flag':id==='vault-memory'?'key':'star',metricHints:'lens'};
     const symbol=key==='pause'?(/繼續|resume/i.test(node.dataset.gameControlText||labels)?'play':'pause'):symbols[key];const pointer='ui.presentation.parts.'+key+'.iconImage',custom=previewAssets[pointer]||value.iconImage,source=custom?assetSource(value.iconImage||'',pointer):'';
     for(const fallback of node.querySelectorAll(':scope > span[aria-hidden=true]:not(.game-ui-icon)'))fallback.hidden=true;const originalIcon=node.querySelector(':scope > img.config-icon[src]');if(!source&&originalIcon?.getAttribute('src')){icon?.remove();return;}if(!source&&(value.iconImage===''||!symbol)){icon?.remove();return;}if(!node.title&&['question','history'].includes(key))node.title=key==='question'?'想問的事':'近期結果';
     if(!icon){icon=make('span',undefined,'game-ui-icon');icon.setAttribute('aria-hidden','true');node.prepend(icon);}
+    if(key==='undo'){for(const child of [...node.childNodes]){if(child.nodeType===3&&/^\s*↶\s*/.test(child.textContent))child.textContent=child.textContent.replace(/^\s*↶\s*/,'');}}
     const mode=source?'image':'symbol:'+symbol;if(icon.dataset.iconMode!==mode){icon.replaceChildren();icon.dataset.iconMode=mode;if(source){const img=make('img');img.alt='';img.draggable=false;icon.append(img);}else{const svg=document.createElementNS('http://www.w3.org/2000/svg','svg'),use=document.createElementNS(svg.namespaceURI,'use');svg.setAttribute('viewBox','0 0 24 24');use.setAttribute('href',new URL('../common/game-ui-icons.svg#'+symbol,document.baseURI).href);svg.append(use);icon.append(svg);}}
     if(source&&icon.firstElementChild.getAttribute('src')!==source)icon.firstElementChild.setAttribute('src',source);
     icon.style.width=value.iconSize?value.iconSize+'px':'';icon.style.height=value.iconSize?value.iconSize+'px':'';

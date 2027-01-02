@@ -139,24 +139,54 @@ function applyScrollMenus() {
     }
     panel.querySelector(":scope > .scroll-menu-art")?.remove();
     panel.querySelector(":scope > .scroll-menu-paper")?.remove();
-    const art = document.createElement("img"); art.className = "scroll-menu-art"; art.alt = ""; art.setAttribute("aria-hidden", "true");
-    art.addEventListener("load", () => panel.classList.add("has-scroll-paper"));
-    art.addEventListener("error", () => panel.classList.remove("has-scroll-paper"));
+    const art = document.createElement("img"); art.className = "scroll-menu-art"; art.alt = ""; art.decoding = "sync"; art.setAttribute("aria-hidden", "true");
     // Closed navigation must not download the expanded paper during Scene loading.
     const paper = document.createElement("span"); paper.className = "scroll-menu-paper"; paper.setAttribute("aria-hidden", "true");
-    const sheet = document.createElement("img"); sheet.className = "scroll-menu-paper-art"; sheet.alt = "";
+    const sheet = document.createElement("img"); sheet.className = "scroll-menu-paper-art"; sheet.alt = ""; sheet.decoding = "sync";
     paper.append(sheet); panel.prepend(art, paper);
     panel.classList.add("scroll-menu-panel");
+    let openArtFailed = false, openArtRequested = false;
+    const warmOpenArt = () => {
+      if (openArtRequested) return;
+      openArtRequested = true;
+      art.src = openSource;
+      sheet.src = openSource;
+    };
+    const markOpenArtReady = () => {
+      panel.classList.remove("is-scroll-pending");
+      panel.classList.add("has-scroll-paper");
+      sync();
+    };
+    art.addEventListener("load", () => {
+      if (typeof art.decode === "function") art.decode().then(markOpenArtReady, markOpenArtReady);
+      else markOpenArtReady();
+    });
+    art.addEventListener("error", () => {
+      openArtFailed = true;
+      panel.classList.remove("is-scroll-pending", "has-scroll-paper");
+      sync();
+    });
+    const scheduleWarm = () => {
+      if (openArtRequested) return;
+      if (typeof window.requestIdleCallback === "function") window.requestIdleCallback(warmOpenArt, { timeout: 1200 });
+      else setTimeout(warmOpenArt, 300);
+    };
+    if (document.readyState === "complete") scheduleWarm();
+    else window.addEventListener("load", scheduleWarm, { once: true });
+    button.addEventListener("pointerenter", warmOpenArt, { once: true, passive: true });
+    button.addEventListener("focus", warmOpenArt, { once: true });
+    button.addEventListener("touchstart", warmOpenArt, { once: true, passive: true });
     const sync = () => {
-      const open = panel.classList.contains("is-open");
-      if (open && !art.hasAttribute("src")) { art.src = openSource; sheet.src = openSource; }
+      const open = panel.classList.contains("is-open"), ready = panel.classList.contains("has-scroll-paper");
+      if (open && !openArtRequested) warmOpenArt();
+      panel.classList.toggle("is-scroll-pending", open && !ready && !openArtFailed);
       [...content.children].filter(node => node.matches("a, button")).forEach(formatBilingualMenuLabel);
       if (panel.id === "sitePrimaryNav") panel.style.setProperty("--scroll-menu-rows", String([...content.children].filter(node => node.matches("a, button") && !node.hidden).length || 6));
-      button.classList.toggle("is-scroll-menu-open", open && panel.classList.contains("has-scroll-paper"));
+      button.classList.toggle("is-scroll-menu-open", open && ready);
       button.setAttribute("aria-label", open ? siteBrand.system.closeMenuLabel : siteBrand.system.openMenuLabel);
       if (!button.querySelector(".scroll-menu-icon")) {
         button.replaceChildren(document.createTextNode(open ? "×" : "☰"));
-        const icon = document.createElement("img"); icon.className = "scroll-menu-icon"; icon.alt = ""; icon.setAttribute("aria-hidden", "true");
+        const icon = document.createElement("img"); icon.className = "scroll-menu-icon"; icon.alt = ""; icon.decoding = "sync"; icon.setAttribute("aria-hidden", "true");
         // Reserve the final icon geometry before loading; never paint legacy bars.
         button.classList.add("has-scroll-icon"); icon.style.visibility = "hidden";
         icon.addEventListener("load", () => { icon.style.visibility = ""; });
@@ -164,9 +194,10 @@ function applyScrollMenus() {
         button.append(icon);
       }
       const icon = button.querySelector(".scroll-menu-icon");
-      const source = open && panel.classList.contains("has-scroll-paper") ? openSource : closedSource;
-      if (icon && icon.getAttribute("src") !== source) icon.src = source;
+      // Keep closed artwork pinned on the toggle button; never swap src on open/close to prevent flicker.
+      if (icon && icon.getAttribute("src") !== closedSource) icon.src = closedSource;
     };
+    button._syncScrollMenu = sync;
     const observer = new MutationObserver(sync);
     observer.observe(panel, { attributes: true, attributeFilter: ["class"] });
     observer.observe(content, { childList: true });
@@ -207,6 +238,7 @@ if (siteHeader) {
     menuButton.setAttribute("aria-expanded", "false");
     menuButton.setAttribute("aria-label", siteBrand.system.openMenuLabel);
     if (!menuButton.querySelector(".scroll-menu-icon")) menuButton.textContent = "☰";
+    menuButton._syncScrollMenu?.();
   };
   const openMenu = () => {
     window.dispatchEvent(new Event("shigai:navigation-open"));
@@ -214,6 +246,7 @@ if (siteHeader) {
     menuButton.setAttribute("aria-expanded", "true");
     menuButton.setAttribute("aria-label", siteBrand.system.closeMenuLabel);
     if (!menuButton.querySelector(".scroll-menu-icon")) menuButton.textContent = "×";
+    menuButton._syncScrollMenu?.();
   };
   menuButton.addEventListener("click", () => navigation.classList.contains("is-open") ? closeMenu() : openMenu());
   siteHeader.ownerDocument.addEventListener('pointerdown',event=>{if(navigation.classList.contains('is-open')&&!siteHeader.contains(event.target))closeMenu();},{signal:siteHeader._menuAbort.signal});

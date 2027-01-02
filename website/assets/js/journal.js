@@ -45,6 +45,7 @@ function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLangua
   }
   function entryCard(work) {
     const article = document.createElement("article"); article.className = "journal-entry";
+    if (!mediaSource(work)) article.classList.add("is-text-only");
     appendText(article, "p", "journal-date", dateLabel(work.publishDate || work.createDate));
     renderMedia(article, work);
     appendText(article, "h2", "", work.title || work.id);
@@ -54,7 +55,10 @@ function bindPageNotice(node,value){if(window.ShiGaiLanguage)window.ShiGaiLangua
     article.append(meta);
     const links = document.createElement("div"); links.className = "journal-entry-links";
     const journalLink = document.createElement("a"); journalLink.className = "journal-detail-link"; journalLink.href = `journal.html?id=${encodeURIComponent(work.id)}`; journalLink.textContent = copy.readLabel; links.append(journalLink);
-    const workLink = document.createElement("a"); workLink.className = "journal-detail-link"; workLink.href = `work.html?id=${encodeURIComponent(work.id)}`; workLink.textContent = copy.workLabel; links.append(workLink);
+    const hasVisualWork = work.type !== "text" && (Boolean(mediaSource(work)) || (work.externalMedia || []).some((item) => item?.platform === "youtube"));
+    if (hasVisualWork) {
+      const workLink = document.createElement("a"); workLink.className = "journal-detail-link"; workLink.href = `work.html?id=${encodeURIComponent(work.id)}`; workLink.textContent = copy.workLabel; links.append(workLink);
+    }
     article.append(links);
     return article;
   }

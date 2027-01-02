@@ -1,14 +1,191 @@
-/* Shi-Gai Characters Gallery styles. */
+/* Shi-Gai Characters Exhibition Hall: dark salon wallpaper + staggered portrait frames + double-border nameplates. */
 .characters-main { width: 100%; min-height: 100vh; margin: 0; padding: 0; }
-.characters-wall { min-height: 100vh; padding: clamp(24px, 4vw, 68px) clamp(12px, 3vw, 50px) clamp(100px, 12vw, 170px); background: linear-gradient(rgba(42,29,21,.04), rgba(42,29,21,.17)); }
+.characters-wall {
+  min-height: 100vh;
+  padding: clamp(32px, 5vw, 64px) clamp(12px, 3vw, 48px) clamp(104px, 12vw, 160px);
+  background: linear-gradient(rgba(34, 22, 15, .1), rgba(34, 22, 15, .24));
+}
+
+.characters-header {
+  max-width: 780px;
+  margin: 0 auto clamp(24px, 4vw, 40px);
+  text-align: center;
+  color: #fff4dd;
+}
+.characters-header-title {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 14px;
+  font-size: clamp(26px, 4.2vw, 40px);
+  font-weight: 900;
+  letter-spacing: .04em;
+  color: #fff4dd;
+  text-shadow: 0 2px 10px rgba(24, 14, 7, .55);
+}
+.characters-header-title::before,
+.characters-header-title::after {
+  content: "";
+  display: inline-block;
+  flex: none;
+  width: 20px;
+  height: 18px;
+  margin: 0 9px;
+  background:
+    linear-gradient(38deg, transparent 38%, #f2b75c 40% 60%, transparent 62%) 0 1px / 7px 12px no-repeat,
+    linear-gradient(14deg, transparent 38%, #f2b75c 40% 60%, transparent 62%) 10px 6px / 7px 11px no-repeat;
+}
+.characters-header-title::after { transform: scaleX(-1); }
+
+.character-quick-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 0 auto;
+}
+.character-quick-filters[hidden] { display: none; }
+.character-quick-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 6px 15px;
+  border: 1.8px solid #c5a170;
+  border-radius: 999px;
+  background: rgba(255, 250, 238, .92);
+  color: #493527;
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.2;
+  box-shadow: 0 3px 8px rgba(20, 11, 6, .24);
+  cursor: pointer;
+  transition: background-color .14s, transform .12s;
+}
+.character-quick-pill:hover { background: #fffdf6; transform: translateY(-1px); }
+.character-quick-pill[aria-pressed="true"] {
+  background: #6db3e8;
+  color: #fffdf6;
+  border-color: #493527;
+  text-shadow: 0 1px 0 #31699866;
+}
+
 .characters-menu-button { position: fixed; z-index: 42; top: max(16px, env(safe-area-inset-top)); right: max(16px, env(safe-area-inset-right)); display: grid; width: 52px; height: 52px; place-items: center; color: #f9f2e5; background: rgba(48,35,27,.82); border: 1px solid rgba(255,255,255,.35); border-radius: 18px; box-shadow: 0 7px 22px rgba(0,0,0,.22); font-size: 25px; backdrop-filter: blur(10px); }
 .characters-menu { position: fixed; z-index: 41; top: max(78px, calc(env(safe-area-inset-top) + 74px)); right: max(16px, env(safe-area-inset-right)); display: none; width: min(390px, calc(100vw - 32px)); padding: 18px; flex-direction: column; gap: 13px; background: rgba(250,246,237,.96); border: 1px solid rgba(89,65,46,.25); border-radius: 16px; box-shadow: 0 18px 46px rgba(0,0,0,.25); backdrop-filter: blur(14px); }
-.characters-menu.is-open { display: flex; }.characters-menu .character-search { width: 100%; margin: 0; }.characters-menu .result-summary { min-height: 0; margin: 0; font-size: 12px; }
-.characters-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; gap: clamp(4px, .8vw, 14px); }
-.character-card { display: block; overflow: visible; color: inherit; background: transparent; border: 0; border-radius: 0; box-shadow: none; text-decoration: none; transition: transform var(--transition-standard); }.character-card:nth-child(4n + 2), .character-card:nth-child(5n + 4) { margin-top: clamp(18px, 4vw, 70px); }.character-card:hover, .character-card:focus-visible { z-index: 2; transform: scale(1.035); box-shadow: none; }
-.character-card-media { --character-frame-width: clamp(18px, 3.4vw, 54px); --character-opening-inset: calc(var(--character-frame-width) * .54); position: relative; display: block; overflow: hidden; background: transparent; filter: drop-shadow(0 8px 9px rgba(27,17,11,.34)) drop-shadow(0 18px 20px rgba(27,17,11,.2)); }.character-card-media::after { position: absolute; z-index: 2; inset: 0; border: var(--character-frame-width) solid transparent; border-image-source: var(--salon-frame); border-image-slice: 28%; border-image-width: 1; border-image-repeat: stretch; content: ""; pointer-events: none; }.character-frame-opening { display: grid; aspect-ratio: 4 / 5; margin: var(--character-opening-inset); overflow: hidden; place-items: center; background: #292117; }.character-frame-opening img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.character-art-placeholder { display: grid; width: 88px; height: 88px; place-items: center; color: #fff; border-radius: 50% 48% 52% 46%; box-shadow: 7px 7px 0 rgba(255, 213, 79, .86); font-size: 39px; font-weight: 800; }.character-card-content { display: block; width: fit-content; max-width: 88%; margin: 7px auto 0; padding: 5px 9px; color: #46382e; background: rgba(246,240,228,.94); border: 1px solid rgba(102,76,52,.28); box-shadow: 0 4px 9px rgba(35,22,13,.16); text-align: center; }.character-card-name { display: block; margin: 0; font-size: clamp(13px, 1.3vw, 18px); font-weight: 800; }.character-card-description { display: none; }.character-work-count { display: block; color: #796b61; font-size: 9px; font-weight: 750; }
-.character-filter-redirect { display: grid; min-height: 100dvh; place-items: center; color: #667b88; }
+.characters-menu.is-open { display: flex; }
+.characters-menu .character-search { width: 100%; margin: 0; }
+.characters-menu .result-summary { min-height: 0; margin: 0; font-size: 12px; }
+
+.characters-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  align-items: start;
+  gap: clamp(8px, 1.2vw, 18px);
+}
+.character-card {
+  display: block;
+  overflow: visible;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  text-decoration: none;
+  transition: transform var(--transition-standard);
+}
+.character-card:nth-child(4n + 2),
+.character-card:nth-child(5n + 4) { margin-top: clamp(18px, 3.6vw, 62px); }
+.character-card:hover,
+.character-card:focus-visible { z-index: 2; transform: scale(1.035); box-shadow: none; }
+.character-card:hover .character-card-media {
+  filter: drop-shadow(0 0 14px rgba(255, 224, 150, .42)) drop-shadow(0 12px 18px rgba(20, 11, 6, .36));
+}
+
+.character-card-media {
+  --character-frame-width: clamp(18px, 3.4vw, 52px);
+  --character-opening-inset: calc(var(--character-frame-width) * .54);
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: transparent;
+  filter: drop-shadow(0 8px 9px rgba(27, 17, 11, .34)) drop-shadow(0 18px 20px rgba(27, 17, 11, .2));
+  transition: filter .2s ease;
+}
+.character-card-media::after {
+  position: absolute;
+  z-index: 2;
+  inset: 0;
+  border: var(--character-frame-width) solid transparent;
+  border-image-source: var(--salon-frame);
+  border-image-slice: 28%;
+  border-image-width: 1;
+  border-image-repeat: stretch;
+  content: "";
+  pointer-events: none;
+}
+.character-frame-opening {
+  display: grid;
+  aspect-ratio: 4 / 5;
+  margin: var(--character-opening-inset);
+  overflow: hidden;
+  place-items: center;
+  background: #292117;
+}
+.character-frame-opening img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.character-art-placeholder {
+  display: grid;
+  width: 88px;
+  height: 88px;
+  place-items: center;
+  color: #fff;
+  border-radius: 50% 48% 52% 46%;
+  box-shadow: 7px 7px 0 rgba(255, 213, 79, .86);
+  font-size: 39px;
+  font-weight: 800;
+}
+
+/* Cream double-border museum nameplate below each portrait frame. */
+.character-card-content {
+  display: block;
+  width: fit-content;
+  min-width: 68%;
+  max-width: 92%;
+  margin: 8px auto 0;
+  padding: 7px 12px 6px;
+  color: #493527;
+  background: #fffdf6;
+  border: 1.8px solid #8b663e;
+  border-radius: 10px;
+  box-shadow: inset 0 0 0 2.5px #fff9ed, inset 0 0 0 3.5px #d4b88d, 0 5px 12px rgba(20, 11, 6, .28);
+  text-align: center;
+}
+.character-card-name { display: block; margin: 0; font-size: clamp(13px, 1.3vw, 17px); font-weight: 850; line-height: 1.25; }
+.character-card-description { display: none; }
+.character-work-count { display: block; margin-top: 2px; color: #7e644a; font-size: 10.5px; font-weight: 750; }
+.character-filter-redirect { display: grid; min-height: 100dvh; place-items: center; color: #fff4dd; }
+
 @media (min-width: 1600px) { .characters-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
 @media (max-width: 1000px) { .characters-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
-@media (max-width: 767px) { .characters-wall { padding: 22px 3px 90px; }.characters-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; }.character-card:nth-child(4n + 2), .character-card:nth-child(5n + 4) { margin-top: 24px; }.character-card-media { --character-frame-width: clamp(24px, 8vw, 38px); }.character-card-content { margin-top: 3px; padding: 3px 5px; }.character-card-name { font-size: 11px; }.character-work-count { font-size: 7px; } }
+@media (max-width: 767px) {
+  .characters-wall { padding: 66px 8px 96px; }
+  .characters-header { margin-bottom: 18px; }
+  .characters-header-title { font-size: 25px; margin-bottom: 10px; }
+  .characters-header-title::before,
+  .characters-header-title::after {
+    width: 14px;
+    height: 13px;
+    margin: 0 5px;
+    background-size: 5px 9px, 5px 8px;
+    background-position: 0 1px, 7px 4px;
+  }
+  .character-quick-filters { gap: 6px; }
+  .character-quick-pill { min-height: 34px; padding: 5px 12px; font-size: 12.5px; }
+  .characters-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px 4px; }
+  .character-card:nth-child(4n + 2),
+  .character-card:nth-child(5n + 4) { margin-top: 20px; }
+  .character-card-media { --character-frame-width: clamp(20px, 6.5vw, 32px); }
+  .character-card-content { min-width: 82%; margin-top: 4px; padding: 5px 6px 4px; border-radius: 8px; }
+  .character-card-name { font-size: 11.5px; }
+  .character-work-count { font-size: 9px; }
+}

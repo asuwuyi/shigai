@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "releaseTarget": "production",
-  "createdAt": "2027-01-01T14:25:55.028Z",
+  "createdAt": "2027-01-02T09:04:30.708Z",
   "entry": "website/index.html",
   "counts": {
     "works": 1285,
@@ -9,12 +9,12 @@
     "categories": 5,
     "tags": 0,
     "scenes": 3,
-    "games": 6,
-    "spotDifferenceLevels": 2,
-    "assets": 1501,
-    "files": 1720
+    "games": 0,
+    "spotDifferenceLevels": 0,
+    "assets": 1493,
+    "files": 1669
   },
-  "bytes": 216246388,
+  "bytes": 207930856,
   "imageDelivery": [
     {
       "preset": "lossless-animation-v1",
@@ -47,14 +47,6 @@
     "assets/characters/images/fish-1787911269317.jpg",
     "assets/characters/images/penguin-1787844397632.jpg",
     "assets/characters/images/shi-gai-1787911101272.jpg",
-    "assets/games/icons/memory-demo.svg",
-    "assets/games/icons/minesweeper-demo.svg",
-    "assets/games/icons/wheel-demo.svg",
-    "assets/games/spot-difference/level-001/modified.jpg",
-    "assets/games/spot-difference/level-001/original.jpg",
-    "assets/games/spot-difference/level-002/modified-1788461712393-a615ec2e.jpg",
-    "assets/games/spot-difference/level-002/original-1788461712389-8324886c.jpg",
-    "assets/games/spot-difference/ui/mascot-1788507876341-6e6b001f.png",
     "assets/published/characters/penguin/primary-v1.webp",
     "assets/published/delivery/3a9c4ec1076ab265c6ce6a6e76251f7cee585276b8116ff6d5f715f7e64f5a51.webp",
     "assets/published/scenes/asset-0ac2d27d800b76c5bf1695c7/primary-v1.webp",

@@ -201,8 +201,8 @@
       "journal": true,
       "works": true,
       "characters": true,
-      "games": true,
-      "tools": true,
+      "games": false,
+      "tools": false,
       "about": true
     },
     "analytics": {
@@ -776,8 +776,8 @@
       "journalNavigation": true,
       "worksNavigation": true,
       "charactersNavigation": true,
-      "gamesNavigation": true,
-      "toolsNavigation": true,
+      "gamesNavigation": false,
+      "toolsNavigation": false,
       "aboutNavigation": true,
       "worksMenu": true,
       "worksFirstPage": true,

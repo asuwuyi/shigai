@@ -7,7 +7,8 @@ const elements = {
   grid: document.getElementById("charactersGrid"), template: document.getElementById("characterCardTemplate"),
   search: document.getElementById("characterSearch"), summary: document.getElementById("characterSummary"),
   empty: document.getElementById("emptyCharacters"), error: document.getElementById("characterLoadError"),
-  menu: document.getElementById("characterMenu"), menuButton: document.getElementById("characterMenuButton")
+  menu: document.getElementById("characterMenu"), menuButton: document.getElementById("characterMenuButton"),
+  wallHeading: document.getElementById("charactersWallHeading"), quickFilters: document.getElementById("characterQuickFilters")
 };
 const exhibitionWallpapers = ["burgundy-01", "sage-02", "navy-03", "ochre-04"];
 
@@ -34,10 +35,13 @@ function characterColor(name) {
   return palette[hash % palette.length];
 }
 
-function characterWorks(name) { return window.ShiGaiWorkOrder.newestFirst(state.works.filter((work) => (work.characters || []).includes(name))); }
+function isVisualWork(work) { return Boolean(work && work.type !== "text" && (work.file || (work.externalMedia || []).some((item) => item?.platform === "youtube"))); }
+
+function characterWorks(name) { return window.ShiGaiWorkOrder.newestFirst(state.works.filter((work) => isVisualWork(work) && (work.characters || []).includes(name))); }
 
 function representativeArtwork(works) {
-  return works.find((work) => work.type === "image" || work.type === "gif") || works[0] || null;
+  const visual = works.filter(isVisualWork);
+  return visual.find((work) => work.type === "image" || work.type === "gif") || visual[0] || null;
 }
 
 function artworkUrl(work) { const youtube = work.externalMedia?.find((item) => item.platform === "youtube")?.url.match(/[?&]v=([A-Za-z0-9_-]{11})/)?.[1]; return youtube ? `https://i.ytimg.com/vi/${youtube}/hqdefault.jpg` : new URL(`../${work.thumbnail || work.file}`, document.baseURI).href; }
@@ -90,7 +94,33 @@ function characterDetailUrl(character) {
   return `character.html?${query.toString()}`;
 }
 
+function renderQuickFilters() {
+  if (!elements.quickFilters) return;
+  const top = [...state.characters]
+    .map((character) => ({ name: character.name || "", count: characterWorks(character.name).length }))
+    .filter((item) => item.name)
+    .sort((a, b) => b.count - a.count || a.name.localeCompare(b.name, "zh-Hant"))
+    .slice(0, 6);
+  if (top.length < 2) { elements.quickFilters.hidden = true; return; }
+  const current = elements.search.value.trim();
+  const makePill = (label, value) => {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.className = "character-quick-pill";
+    button.textContent = label;
+    button.setAttribute("aria-pressed", String(current === value));
+    button.addEventListener("click", () => {
+      elements.search.value = value;
+      renderCharacters();
+    });
+    return button;
+  };
+  elements.quickFilters.replaceChildren(makePill("全部", ""), ...top.map((item) => makePill(item.name, item.name)));
+  elements.quickFilters.hidden = false;
+}
+
 function renderCharacters() {
+  renderQuickFilters();
   const characters = filteredCharacters();
   elements.grid.replaceChildren();
   elements.summary.textContent = state.characters.length ? copyTemplate(state.copy.summaryLabel, { count: characters.length }) : "";
@@ -127,6 +157,10 @@ async function loadCharacters() {
     state.copy = { ...characterCopyDefaults, ...(settings?.websiteBrand?.characters || {}) };
     document.title = `${state.copy.pageTitle} · ${settings?.websiteBrand?.siteName || "Shi-Gai"}`;
     document.getElementById("pageTitle").textContent = state.copy.pageTitle;
+    if (elements.wallHeading) {
+      elements.wallHeading.textContent = state.copy.pageTitle;
+      window.ShiGaiVisualText?.apply(elements.wallHeading, state.copy.pageTitle, settings?.websiteBrand?.visualTitles?.characters);
+    }
     let menuTitle = document.getElementById("characterMenuTitle");
     if (!menuTitle) { menuTitle = document.createElement("h2"); menuTitle.id = "characterMenuTitle"; elements.menu.prepend(menuTitle); }
     window.ShiGaiVisualText?.apply(menuTitle, state.copy.pageTitle, settings?.websiteBrand?.visualTitles?.characters);

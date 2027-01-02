@@ -303,11 +303,15 @@ function syncPagination(pageCount) {
   elements.menuNextPage.disabled = state.page >= pageCount;
   const pageOptionsChanged = elements.pageSelect.options.length !== pageCount;
   if (pageOptionsChanged) {
-    elements.pageSelect.replaceChildren(...Array.from({ length: pageCount }, (_, index) => new Option(String(index + 1), String(index + 1))));
+    elements.pageSelect.replaceChildren(...Array.from({ length: pageCount }, (_, index) => new Option(`第 ${index + 1} 頁`, String(index + 1))));
   }
   if (elements.menuPageSelect.options.length !== pageCount) {
-    elements.menuPageSelect.replaceChildren(...Array.from({ length: pageCount }, (_, index) => new Option(String(index + 1), String(index + 1))));
+    elements.menuPageSelect.replaceChildren(...Array.from({ length: pageCount }, (_, index) => new Option(`第 ${index + 1} 頁`, String(index + 1))));
   }
+  elements.previousPage.textContent = "←";
+  elements.previousPage.setAttribute("aria-label", "上一頁");
+  elements.nextPage.textContent = "→";
+  elements.nextPage.setAttribute("aria-label", "下一頁");
   elements.pageSelect.value = String(state.page);
   elements.menuPageSelect.value = String(state.page);
   elements.pageSelect.setAttribute("aria-label", `選擇作品頁碼，目前第 ${state.page} 頁，共 ${pageCount} 頁`);
@@ -390,7 +394,8 @@ async function loadWebsiteData() {
     const [worksResponse,framesResponse,settings]=await Promise.all([fetch('../database/website/works.json'),fetch('../database/website/frames.json'),settingsReady]);
     if(!worksResponse.ok)throw Error('Website export data could not be loaded.');
     const [works,frames]=await Promise.all([worksResponse.json(),framesResponse.ok?framesResponse.json():[]]);
-    state.works=Array.isArray(works)?works:[];state.frames=Array.isArray(frames)?frames:[];
+    const isVisualWork=w=>Boolean(w&&w.type!=='text'&&(w.file||(w.externalMedia||[]).some(item=>item?.platform==='youtube')));
+    state.works=Array.isArray(works)?works.filter(isVisualWork):[];state.frames=Array.isArray(frames)?frames:[];
     state.characters=[...new Set(state.works.flatMap(w=>w.characters||[]))].map(name=>({name}));state.categories=[...new Set(state.works.map(w=>w.category).filter(Boolean))];
     let scenes=[];discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
     const controls = settings?.websiteBrand?.controls || {};

@@ -31,9 +31,11 @@
   <header class="site-header" data-site-header></header>
   <main id="works" class="works-exhibition-main">
     <h1 id="pageTitle" class="visually-hidden">作品 Works</h1>
-    <button id="mobileSearchButton" class="page-browse-toggle" type="button" aria-controls="worksBrowsePanel" aria-label="尋找作品" aria-expanded="false">尋找作品</button>
-    <button id="worksExhibitsButton" class="page-browse-toggle works-exhibits-toggle" type="button" hidden>主題小展</button>
-    <p id="activeExhibit" class="active-exhibit" hidden></p>
+    <div class="works-bottom-actions">
+      <button id="mobileSearchButton" class="page-browse-toggle" type="button" aria-controls="worksBrowsePanel" aria-label="尋找作品" aria-expanded="false">尋找作品</button>
+      <button id="worksExhibitsButton" class="page-browse-toggle works-exhibits-toggle" type="button" hidden>主題小展</button>
+    </div>
+    <div id="activeExhibit" class="active-exhibit" hidden></div>
     <section id="worksBrowsePanel" class="browse-panel page-browse-panel" aria-label="作品搜尋與篩選">
       <div class="works-menu-header"><div><span>SHI-GAI ARCHIVE</span><strong>作品瀏覽</strong></div><button id="closeWorksMenu" type="button" aria-label="關閉作品選單">×</button></div>
       <p class="works-menu-section-label" data-browse-label="search">尋找作品</p>

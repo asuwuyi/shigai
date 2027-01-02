@@ -1,6 +1,6 @@
-/* Excavated presentation; Scene, Work/Frame and original Game SSOT stay unchanged. */
-.home-main > .home-living-sections { --soil-scene-overlap: 0px; position: relative; isolation: isolate; margin-top: 0; padding: 0 0 56px !important; background: #9c623c; }
-.home-living-sections::before,.home-living-sections::after { content: none; }
+/* Excavated underground presentation; Top Scene, Work/Frame & original Game SSOT stay unchanged. */
+.home-main > .home-living-sections { --soil-scene-overlap: 0px; position: relative; isolation: isolate; margin-top: 0; padding: 0 0 64px !important; background: #9c623c; }
+.home-living-sections::before, .home-living-sections::after { content: none; }
 .home-underground-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; overflow: hidden; }
 .home-stage-seam { height: 80px; width: 100%; pointer-events: none; }
 /* The old paper at this seam is replaced visually; its Studio data remains intact. */
@@ -8,35 +8,170 @@
 .home-level-connection { display: none; }
 .home-ground-strip { position: relative; height: 180px; width: 100%; margin-top: 24px; pointer-events: none; overflow: hidden; }
 .home-ground-object { position: absolute; width: 160px; left: var(--ground-desktop-x); top: var(--ground-desktop-y); opacity: var(--ground-desktop-opacity); transform: translate(-50%,-50%) rotate(var(--ground-desktop-rotation)) scale(var(--ground-desktop-scale)) scaleX(var(--ground-desktop-flip)); pointer-events: none; }
-.home-ground-object img,.home-ground-object video { display: block; width: 100%; height: auto; max-height: 160px; object-fit: contain; filter: drop-shadow(0 2px 2px rgba(45,30,20,.25)); }
+.home-ground-object img, .home-ground-object video { display: block; width: 100%; height: auto; max-height: 160px; object-fit: contain; filter: drop-shadow(0 2px 2px rgba(45,30,20,.25)); }
+
 .home-living-section[data-home-section] { position: relative; box-sizing: border-box; margin: 0; padding: 44px 32px 68px !important; border: 0; background: transparent; }
 .home-living-section::before { content: none; }
-.home-living-section .home-living-heading { position: relative; z-index: 1; width: min(100%,1160px); margin: 0 auto 46px; border: 0; color: #fff0ce; }
-.home-main .home-living-section .home-living-heading h2,.home-main .home-living-section .home-living-heading p,.home-main .home-living-section .home-living-more { color: #fff0ce; text-shadow: 0 2px 3px #30261c; }
-.home-living-section .home-living-more { background: transparent; padding: 0; }
-.home-living-section .home-journal-entry,.home-living-section .home-archive-entry { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; gap: 0; width: min(100%,540px); margin: 0 auto; padding: 0; overflow: visible; }
-.home-living-section .home-journal-entry::before,.home-living-section .home-archive-entry::before,.home-game-embed::before { content: none; }
-.home-living-section .home-journal-media,.home-living-section .home-archive-media { position: relative; z-index: 2; width: 100%; padding: 0; margin: 0; min-height: 0; background: transparent; border: 0; box-shadow: none; }
-.home-living-section .home-journal-artwork { width: 100%; max-width: 540px; }
-.home-living-section[data-home-section] .home-journal-copy,.home-living-section[data-home-section] .home-archive-copy { position: relative; z-index: 1; box-sizing: border-box; width: min(calc(100% - 28px),490px); margin: -22px auto 0; padding: 42px 32px 28px; border: 0; border-radius: 0; background: linear-gradient(rgba(65,43,24,.17),transparent 32px),#e4c68c; box-shadow: 0 4px 12px rgba(42,25,15,.16); clip-path: polygon(0 0,100% 0,100% calc(100% - 7px),94% calc(100% - 3px),87% calc(100% - 8px),78% calc(100% - 4px),68% calc(100% - 2px),58% calc(100% - 7px),49% 100%,40% calc(100% - 5px),30% calc(100% - 8px),20% calc(100% - 3px),10% calc(100% - 6px),0 calc(100% - 4px)); }
-.home-living-section .home-journal-copy::before,.home-living-section .home-archive-copy::before { display: none; }
-.home-journal-body,.home-archive-body { max-width: 44ch; }
-.home-game-embed { position: relative; isolation: isolate; width: min(100%,1160px); margin: 0 auto; overflow: visible; background: transparent; }
-.home-game-embed-intro { color: #fff0ce; padding: 0 0 20px; text-shadow: 0 1px 3px #30261c; }
+.home-living-section .home-living-heading { position: relative; z-index: 1; width: min(100%, 1160px); margin: 0 auto 40px; padding-bottom: 16px; border: 0; border-bottom: 1px solid rgba(255, 240, 206, .24); color: #fff0ce; }
+.home-main .home-living-section .home-living-heading h2,
+.home-main .home-living-section .home-living-heading p,
+.home-main .home-living-section .home-living-more { color: #fff0ce; text-shadow: 0 2px 4px rgba(48, 30, 18, .65); }
+.home-living-section .home-living-more { display: inline-flex; align-items: center; min-height: 40px; padding: 6px 14px; border: 1.5px solid rgba(255, 240, 206, .55); border-radius: 999px; background: rgba(54, 31, 17, .24); text-decoration: none; font-size: 14px; font-weight: 750; transition: background-color .15s; }
+.home-living-section .home-living-more:hover { background: rgba(54, 31, 17, .42); }
+
+.home-living-section .home-journal-entry,
+.home-living-section .home-archive-entry { position: relative; isolation: isolate; display: flex; flex-direction: column; align-items: center; gap: 0; width: min(100%, 560px); margin: 0 auto; padding: 0; overflow: visible; }
+.home-living-section .home-journal-entry::before,
+.home-living-section .home-archive-entry::before,
+.home-game-embed::before { content: none; }
+.home-living-section .home-journal-media,
+.home-living-section .home-archive-media { position: relative; z-index: 2; width: 100%; padding: 0; margin: 0; min-height: 0; background: transparent; border: 0; box-shadow: none; }
+.home-living-section .home-journal-artwork { width: 100%; max-width: 560px; }
+
+.home-living-section[data-home-section] .home-journal-copy,
+.home-living-section[data-home-section] .home-archive-copy {
+  position: relative;
+  z-index: 1;
+  box-sizing: border-box;
+  width: min(calc(100% - 24px), 500px);
+  margin: -22px auto 0;
+  padding: 42px 32px 34px;
+  border: 0;
+  border-radius: 0;
+  background-color: #f3e2be;
+  background-image:
+    linear-gradient(rgba(65, 43, 24, .16), transparent 34px),
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(124, 88, 52, .08) 31px 32px),
+    url("../../games/common/game-paper.svg");
+  background-size: 100% 100%, 100% 32px, 200px 200px;
+  box-shadow: 0 10px 24px rgba(34, 19, 10, .24);
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 7px), 94% calc(100% - 3px), 87% calc(100% - 8px), 78% calc(100% - 4px), 68% calc(100% - 2px), 58% calc(100% - 7px), 49% 100%, 40% calc(100% - 5px), 30% calc(100% - 8px), 20% calc(100% - 3px), 10% calc(100% - 6px), 0 calc(100% - 4px));
+}
+
+/* Pure-text journal letter-paper card inside the underground basement. */
+.home-living-section[data-home-section] .home-journal-entry.is-text-only .home-journal-copy {
+  margin-top: 10px;
+  padding: 36px 34px 36px;
+  align-items: center;
+  text-align: center;
+  background-color: #fbf4e3;
+  background-image:
+    repeating-linear-gradient(0deg, transparent 0 31px, rgba(132, 95, 56, .11) 31px 32px),
+    url("../../games/common/game-paper.svg");
+  background-size: 100% 32px, 200px 200px;
+  border-top: 4px solid #d5b27a;
+}
+.home-living-section .home-journal-copy::before,
+.home-living-section .home-archive-copy::before { display: none; }
+
+.home-living-section .home-living-card-date {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 12px;
+  padding: 3px 12px;
+  border: 1.5px solid rgba(164, 79, 54, .55);
+  border-radius: 999px;
+  background: rgba(255, 250, 239, .8);
+  color: #96452d;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: .08em;
+}
+.home-living-section .home-journal-entry h3,
+.home-living-section .home-archive-entry h3 { color: #493527; font-weight: 850; }
+.home-journal-body, .home-archive-body { max-width: 44ch; color: #5b4534; }
+
+.home-living-section .home-journal-link,
+.home-living-section .home-archive-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  margin-top: 18px;
+  padding: 7px 18px;
+  border: 2px solid #7d5b3a;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #493527;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 3px 0 rgba(73, 53, 39, .18);
+  transition: background-color .14s, transform .12s;
+}
+.home-living-section .home-journal-link:hover,
+.home-living-section .home-archive-link:hover { background: #faf0d8; }
+.home-living-section .home-archive-actions { gap: 10px 12px; margin-top: 18px; }
+.home-living-section .home-archive-actions .home-archive-link { margin-top: 0; }
+.home-living-section .home-archive-refresh {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 7px 18px;
+  color: #493527;
+  background: #f8d463;
+  border: 2px solid #493527;
+  border-radius: 999px;
+  box-shadow: 0 3px 0 rgba(73, 53, 39, .24);
+  font-size: 14px;
+  font-weight: 800;
+}
+.home-living-section .home-archive-refresh:hover:enabled { background: #f5c948; }
+
+/* Daily Game storybook card nested cleanly inside the underground basement. */
+.home-game-embed {
+  position: relative;
+  isolation: isolate;
+  width: min(100%, 740px);
+  margin: 0 auto;
+  padding: clamp(22px, 4vw, 34px);
+  overflow: visible;
+  color: #493527;
+  background-color: #fffdf6;
+  background-image: url("../../games/common/game-paper.svg");
+  background-size: 200px 200px;
+  border: 2px solid #5e4129;
+  border-radius: 28px 24px 28px 24px;
+  box-shadow: inset 0 0 0 5px #fff9edcc, inset 0 0 0 6.5px #d4b88d, 0 14px 30px rgba(34, 19, 10, .28);
+}
+.home-game-embed-intro { color: #664e3c; padding: 0 0 18px; text-shadow: none; }
 .home-game-frame-stage { display: flex; flex-direction: column; width: 100%; margin: 0; }
 .home-game-activate { position: static; order: -1; width: fit-content; height: auto; min-height: 44px; margin: 0 0 12px; padding: 8px 16px; align-self: flex-end; }
-.home-game-frame { width: 100%; aspect-ratio: 16 / 9; border-radius: 4px; }
-.home-game-embed-controls { padding: 16px 0 0; background: transparent; }
-.home-game-full { color: #fff0ce; text-shadow: 0 1px 3px #30261c; }
+.home-game-frame { width: 100%; aspect-ratio: 16 / 9; border-radius: 16px; }
+.home-game-embed-controls { padding: 10px 0 0; background: transparent; }
+.home-game-full {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 2px solid #7d5b3a;
+  border-radius: 999px;
+  background: #fffdf6;
+  color: #493527;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  text-shadow: none;
+  box-shadow: 0 3px 0 rgba(73, 53, 39, .18);
+}
+.home-game-full:hover { background: #faf0d8; }
+
 @media (max-width: 779px) {
- .home-ground-strip { height: 160px; }
- .home-ground-object { width: 112px; left: var(--ground-mobile-x); top: var(--ground-mobile-y); opacity: var(--ground-mobile-opacity); transform: translate(-50%,-50%) rotate(var(--ground-mobile-rotation)) scale(var(--ground-mobile-scale)) scaleX(var(--ground-mobile-flip)); }
- .home-ground-object img,.home-ground-object video { max-height: 140px; }
- .home-stage-seam { height: 55px; }
- .home-living-section[data-home-section] { padding: 36px 24px 56px !important; }
- .home-living-section .home-living-heading { margin-bottom: 38px; }
- .home-living-section .home-journal-entry,.home-living-section .home-archive-entry { width: min(100%,320px); }
- .home-living-section .home-journal-artwork { max-width: 320px; }
- .home-living-section[data-home-section] .home-journal-copy,.home-living-section[data-home-section] .home-archive-copy { width: min(calc(100% - 28px),292px); margin-top: -18px; padding: 36px 22px 24px; }
- .home-game-frame { aspect-ratio: 9 / 16; }
+  .home-ground-strip { height: 150px; }
+  .home-ground-object { width: 112px; left: var(--ground-mobile-x); top: var(--ground-mobile-y); opacity: var(--ground-mobile-opacity); transform: translate(-50%,-50%) rotate(var(--ground-mobile-rotation)) scale(var(--ground-mobile-scale)) scaleX(var(--ground-mobile-flip)); }
+  .home-ground-object img, .home-ground-object video { max-height: 132px; }
+  .home-stage-seam { height: 52px; }
+  .home-living-section[data-home-section] { padding: 34px 18px 54px !important; }
+  .home-living-section .home-living-heading { margin-bottom: 28px; padding-bottom: 12px; }
+  .home-living-section .home-journal-entry,
+  .home-living-section .home-archive-entry { width: min(100%, 360px); }
+  .home-living-section .home-journal-artwork { max-width: 360px; }
+  .home-living-section[data-home-section] .home-journal-copy,
+  .home-living-section[data-home-section] .home-archive-copy { width: min(calc(100% - 16px), 344px); margin-top: -16px; padding: 34px 22px 28px; }
+  .home-living-section[data-home-section] .home-journal-entry.is-text-only .home-journal-copy { margin-top: 6px; padding: 28px 22px 30px; }
+  .home-game-embed { padding: 18px 16px 20px; border-radius: 24px 20px 24px 20px; }
+  .home-game-frame { aspect-ratio: 9 / 16; }
 }

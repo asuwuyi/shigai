@@ -496,13 +496,23 @@ async function loadWork() {
     const [works, scenes, frames] = await Promise.all([worksResponse.json(), scenesResponse.ok ? scenesResponse.json() : [], framesResponse.ok ? framesResponse.json() : []]);
     discoveryConfig=window.ShiGaiDiscovery.normalize(settings?.websiteBrand?.discovery);
     elements.back.textContent="← "+discoveryConfig.backLabel;document.getElementById("workDetailsLabel").textContent=discoveryConfig.detailsLabel;
+    const isVisualWork = (work) => Boolean(work && work.type !== "text" && (work.file || (work.externalMedia || []).some((item) => item?.platform === "youtube")));
+    const visualWorks = Array.isArray(works) ? works.filter(isVisualWork) : [];
     const collection=discoveryConfig.collections.find(c=>c.enabled&&c.id===query.get("exhibit"));
-    loadedWorks = collection?window.ShiGaiDiscovery.select(collection,works):works;
+    loadedWorks = collection?window.ShiGaiDiscovery.select(collection,visualWorks):visualWorks;
     loadedFrames = Array.isArray(frames) ? frames : [];
     workDetailControls = settings?.websiteBrand?.controls || {};
     renderWorkDetailUi(scenes);
     const currentWork = works.find((work) => work.id === activeWorkId);
     if (!currentWork) return showError();
+    if (!isVisualWork(currentWork)) {
+      if (currentWork.journal?.enabled === true) {
+        const journalHref = `journal.html?id=${encodeURIComponent(currentWork.id)}`;
+        window.location.replace(window.ShiGaiRoutes?.href(journalHref) || journalHref);
+        return;
+      }
+      return showError();
+    }
     renderWork(currentWork, filteredWorks(loadedWorks));
     elements.loading.hidden = true;
   } catch (error) { showError(); }

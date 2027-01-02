@@ -20,6 +20,8 @@
       p('status','狀態說明','#gameStatus,#status,#feedback'),
       p('hostLeft','左側角色原圖','#gameHostLeft',{image:true,optional:true}),
       p('hostRight','右側角色原圖','#gameHostRight',{image:true,optional:true}),
+      p('cornerLeft','左下角裝飾圖形','#gameCornerLeft',{image:true,optional:true}),
+      p('cornerRight','右下角裝飾圖形','#gameCornerRight',{image:true,optional:true}),
       p('start','開始按鈕','#startButton,#start,#startGame,#draw',{states:['開始','開始挑戰','開始記憶','再翻一頁','再抽一支']}),
       p('pause','暫停／繼續按鈕','#pauseButton,#pause',{states:['暫停','繼續','繼續遊戲','繼續挑戰']}),
       p('restart','重玩按鈕','#restartButton,#restart,#reset,#gameLegacyRestart',{states:['重玩','重玩本關','重新挑戰','重來','重新開始']}),
@@ -48,7 +50,7 @@
     ];
     for(const [key,label]of [['level','關卡'],['score','分數'],['time','時間'],['lives','生命'],['moves','步數'],['progress','進度'],['hints','提示']])all.push(p('metric'+key[0].toUpperCase()+key.slice(1),label+'指標','[data-ui-metric="'+key+'"]',{labelText:true}));
     const iconKeys=new Set(['options','start','pause','restart','next','hint','undo','confirm','question','history','copy','reveal','flag']);for(const spec of all){if(iconKeys.has(spec.key)||spec.labelText)spec.icon=true;if(id==='memory'&&spec.key==='metricMoves'||['catch','breakout'].includes(id)&&spec.key==='metricTime')spec.optional=true;}
-    if(id==='goddess')return all.filter(x=>['decoration','title','back','help','helpPanel','stage','restart','hostLeft','hostRight','controls','status'].includes(x.key));
+    if(id==='goddess')return all.filter(x=>['decoration','title','back','help','helpPanel','stage','restart','hostLeft','hostRight','cornerLeft','cornerRight','controls','status'].includes(x.key));
     return all;
   }
   const numeric=Object.freeze({x:[-1200,1200,0],y:[-1200,1200,0],width:[0,1600,0],height:[0,1600,0],fontSize:[0,96,0],opacity:[.1,1,1],imageSize:[10,300,100]});

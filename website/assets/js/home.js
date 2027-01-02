@@ -528,12 +528,15 @@ function homeWorkDate(work) {
   const time = Date.parse(value);
   return Number.isNaN(time) ? null : time;
 }
+function isVisualHomeWork(work) {
+  return Boolean(work && work.type !== "text" && (work.file || (work.externalMedia || []).some((item) => item?.platform === "youtube")));
+}
 function latestWorks(works) {
-  const published = works.filter((work) => work.status === "published");
+  const published = works.filter((work) => work.status === "published" && isVisualHomeWork(work));
   return window.ShiGaiWorkOrder.newestFirst(published).slice(0, 6);
 }
-function homeCharacterWorks(works, name) { return works.filter((work) => (work.characters || []).includes(name)); }
-function representativeArtwork(works) { return works.find((work) => work.type === "image" || work.type === "gif") || works[0] || null; }
+function homeCharacterWorks(works, name) { return works.filter((work) => isVisualHomeWork(work) && (work.characters || []).includes(name)); }
+function representativeArtwork(works) { const visual = works.filter(isVisualHomeWork); return visual.find((work) => work.type === "image" || work.type === "gif") || visual[0] || null; }
 function createHomeMedia(work) {
   const media = document.createElement(work.type === "video" ? "video" : "img");
   media.src = work.type === "video" ? new URL(`../${work.file}`, document.baseURI).href : homeMediaUrl(work);
